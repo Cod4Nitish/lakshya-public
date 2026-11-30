@@ -1,0 +1,2 @@
+# pack bytes are signed + hashed: never let git change line endings
+* -text

@@ -1,0 +1,46 @@
+{
+ "schema": "lakshya-public/story-lines/v1",
+ "about": "Kal ki kahani: aakhri slide + subah ka notification + music tip. Slots: {n} = companion naam, {name} = user ka naam (khali ho to hat jaata hai), {pct} {artist} {min} {count}.",
+ "closing": {
+  "good": [
+   "{n}: kal aapne kamaal kiya, {name}! Aaj bas wahi raftaar rakhiye ✨",
+   "{n}: kal ka din badhiya tha. Aaj ek chhota kadam aur 💪",
+   "{n}: shabaash {name}! Kal jaisa hi aaj bhi ho jaye 🌟"
+  ],
+  "gentle": [
+   "{n}: kal thoda halka raha - koi baat nahi. Aaj 25 minute se shuru karte hain 🌱",
+   "{n}: har din ek jaisa nahi hota, {name}. Aaj naya din hai ☀️",
+   "{n}: kal se seekh lekar aaj thoda behtar - bas itna hi chahiye 🙂"
+  ],
+  "any": [
+   "{n}: aaj ka din aapka hai, {name}. Chaliye shuru karte hain ☀️",
+   "{n}: ek kadam aaj, ek kadam kal - aise hi lakshya tak 🎯"
+  ]
+ },
+ "ready": [
+  "{n}: kal ki kahani ready hai - 30 second me dekh lijiye 📖",
+  "{n}: good morning! Kal kaisa raha, ek nazar dekhiye ✨",
+  "{n}: aapki kal ki kahani aa gayi - swipe karke dekhiye 📖"
+ ],
+ "music_tip": {
+  "instrumental": [
+   "{n}: jab aap instrumental {g:sunti|sunte} hain, padhai {pct}% zyada lambi chalti hai 🎧",
+   "{n}: instrumental / lofi ke saath aapki padhai {pct}% lambi chalti hai 🎧"
+  ],
+  "songs": [
+   "{n}: gaano ke saath aapki padhai {pct}% zyada lambi chalti hai 🎵"
+  ],
+  "music": [
+   "{n}: music ke saath aapki padhai {pct}% zyada lambi chalti hai 🎧"
+  ],
+  "artist": [
+   "{n}: {artist} sunte waqt aapki padhai {pct}% zyada lambi chalti hai 🎧"
+  ],
+  "no_music": [
+   "{n}: bina music ke aapki padhai {pct}% zyada lambi chalti hai - shaanti aapke liye kaam karti hai 🤫"
+  ],
+  "completion": [
+   "{n}: {group} ke saath aapke focus timer {pct}% zyada baar poore hote hain ⏱"
+  ]
+ }
+}

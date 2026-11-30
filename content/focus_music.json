@@ -1,0 +1,125 @@
+{
+ "schema": "lakshya-public/focus-music/v1",
+ "about": "Padhai ke liye music ke SUGGESTIONS: sirf naam + YouTube / YouTube Music SEARCH link. Koi gaana / audio is pack me nahi hai.",
+ "instrumental_words": [
+  "lofi",
+  "lo-fi",
+  "instrumental",
+  "piano",
+  "beats",
+  "ambient",
+  "study music",
+  "focus music",
+  "chill",
+  "bgm",
+  "flute",
+  "bansuri",
+  "sitar",
+  "santoor",
+  "violin",
+  "guitar",
+  "classical",
+  "meditation",
+  "rain",
+  "white noise",
+  "brown noise",
+  "binaural",
+  "jazz",
+  "ost",
+  "soundtrack",
+  "karaoke",
+  "relaxing",
+  "music only",
+  "no copyright"
+ ],
+ "items": [
+  {
+   "id": "lofi_study",
+   "title": "Lofi study beats",
+   "kind": "lofi",
+   "note": {
+    "hi": "Halki beat, bina bol - lambi padhai ke liye",
+    "en": "Soft beats, no lyrics - for long study blocks"
+   },
+   "yt": "https://www.youtube.com/results?search_query=lofi+study+beats",
+   "ytm": "https://music.youtube.com/search?q=lofi+study+beats"
+  },
+  {
+   "id": "lofi_hindi",
+   "title": "Hindi lofi (slowed)",
+   "kind": "lofi",
+   "note": {
+    "hi": "Jaane-pehchaane gaane, dheemi beat - revision ke liye",
+    "en": "Familiar songs, slow beat - for revision"
+   },
+   "yt": "https://www.youtube.com/results?search_query=hindi+lofi+slowed+reverb",
+   "ytm": "https://music.youtube.com/search?q=hindi+lofi+slowed+reverb"
+  },
+  {
+   "id": "piano_focus",
+   "title": "Piano for focus",
+   "kind": "instrumental",
+   "note": {
+    "hi": "Sirf piano - maths / coding ke liye accha",
+    "en": "Piano only - good for maths / coding"
+   },
+   "yt": "https://www.youtube.com/results?search_query=piano+music+for+studying",
+   "ytm": "https://music.youtube.com/search?q=piano+music+for+studying"
+  },
+  {
+   "id": "flute_calm",
+   "title": "Bansuri (flute) calm",
+   "kind": "instrumental",
+   "note": {
+    "hi": "Shaant bansuri - subah ki padhai",
+    "en": "Calm bansuri - morning study"
+   },
+   "yt": "https://www.youtube.com/results?search_query=indian+flute+relaxing+music",
+   "ytm": "https://music.youtube.com/search?q=indian+flute+relaxing+music"
+  },
+  {
+   "id": "sitar_focus",
+   "title": "Sitar instrumental",
+   "kind": "classical",
+   "note": {
+    "hi": "Raag-based, bina bol",
+    "en": "Raga-based, no lyrics"
+   },
+   "yt": "https://www.youtube.com/results?search_query=sitar+instrumental+study",
+   "ytm": "https://music.youtube.com/search?q=sitar+instrumental+study"
+  },
+  {
+   "id": "rain_sounds",
+   "title": "Baarish ki awaaz",
+   "kind": "nature",
+   "note": {
+    "hi": "Shor wali jagah pe dhyan ke liye",
+    "en": "For focus in a noisy place"
+   },
+   "yt": "https://www.youtube.com/results?search_query=rain+sounds+for+studying",
+   "ytm": "https://music.youtube.com/search?q=rain+sounds+for+studying"
+  },
+  {
+   "id": "white_noise",
+   "title": "White / brown noise",
+   "kind": "nature",
+   "note": {
+    "hi": "Bas ek halki awaaz - koi dhun nahi",
+    "en": "A plain soft sound - no tune"
+   },
+   "yt": "https://www.youtube.com/results?search_query=brown+noise+focus",
+   "ytm": "https://music.youtube.com/search?q=brown+noise+focus"
+  },
+  {
+   "id": "study_with_me",
+   "title": "Study with me (pomodoro)",
+   "kind": "instrumental",
+   "note": {
+    "hi": "25/5 timer ke saath saath padhai",
+    "en": "Study along with a 25/5 timer"
+   },
+   "yt": "https://www.youtube.com/results?search_query=study+with+me+pomodoro+25+5+lofi",
+   "ytm": "https://music.youtube.com/search?q=study+with+me+pomodoro+25+5+lofi"
+  }
+ ]
+}

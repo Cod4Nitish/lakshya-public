@@ -1,0 +1,2280 @@
+{
+ "v": 2,
+ "schema": "lakshya-public/persona-lines/v1",
+ "about": "Lakshya Public companion lines. Code decides WHEN; these only phrase. Respectful 'aap', warm, never shaming, guilt, possessive or controlling. Slots: {persona} = companion name, {name} = the user's own name (tone decides 'X' or 'X ji'; removed cleanly when empty), the rest = numbers/words the app fills. Pool keys: '<tone>' or '<variant>:<tone>' or '<variant>:any' or 'any'; 'calm' = safety alerts (serious, no emoji). Gender: {g:feminine|masculine} or {g:feminine|masculine|neutral} picks her verb forms ('Aapse kaise baat karein'; default neutral).",
+ "window": {
+  "morning_motivation": 14,
+  "morning_greet": 3
+ },
+ "slots": {
+  "water_due": [
+   "water",
+   "target"
+  ],
+  "meal_missing": [
+   "meal"
+  ],
+  "study_done": [
+   "min",
+   "subject"
+  ],
+  "study_due": [
+   "done",
+   "target",
+   "left",
+   "subject"
+  ],
+  "study_recap": [
+   "study",
+   "breakdown",
+   "diff",
+   "target",
+   "days",
+   "paper"
+  ],
+  "break_time": [
+   "min"
+  ],
+  "distraction_limit": [
+   "app",
+   "min"
+  ],
+  "late_night": [
+   "time",
+   "paper",
+   "sleep_by"
+  ],
+  "streak": [
+   "days"
+  ],
+  "goal_hit": [
+   "goal"
+  ],
+  "mock_test_logged": [
+   "score",
+   "total"
+  ],
+  "exam_countdown": [
+   "paper",
+   "days_left",
+   "date"
+  ],
+  "morning_greet": [],
+  "morning_motivation": [
+   "days",
+   "paper"
+  ],
+  "morning_target": [
+   "plan"
+  ],
+  "morning_plan": [
+   "plan"
+  ],
+  "night_summary": [
+   "study",
+   "steps"
+  ],
+  "github_streak": [
+   "days"
+  ],
+  "custom_tracker_due": [
+   "tracker",
+   "done",
+   "target"
+  ],
+  "setup_problem": [
+   "brand",
+   "what"
+  ],
+  "update_available": [
+   "version"
+  ],
+  "pedometer_status": [
+   "steps"
+  ],
+  "safety_alert": [
+   "app"
+  ],
+  "paper_tomorrow": [
+   "paper",
+   "time"
+  ],
+  "paper_soon": [
+   "paper",
+   "time"
+  ],
+  "paper_feedback": [
+   "paper"
+  ],
+  "tuition_soon": [
+   "min",
+   "subject"
+  ],
+  "tuition_done": [
+   "subject"
+  ],
+  "revision_due": [
+   "subject",
+   "unit"
+  ],
+  "water_break_60": [
+   "min",
+   "water",
+   "target"
+  ],
+  "meal_due_nashta": [],
+  "meal_due_dopahar": [],
+  "meal_due_raat": [],
+  "focus_block": [
+   "min",
+   "left",
+   "app"
+  ],
+  "limit_80": [
+   "app",
+   "limit",
+   "used",
+   "left"
+  ],
+  "limit_hit": [
+   "app",
+   "limit",
+   "extras_left"
+  ],
+  "bedtime_winddown": [
+   "bed",
+   "wake",
+   "min"
+  ],
+  "bedtime_late": [
+   "bed",
+   "late",
+   "wake"
+  ],
+  "wake_suggest": [
+   "wake",
+   "hours",
+   "bed"
+  ],
+  "planner_block_start": [
+   "what",
+   "start",
+   "end",
+   "kind",
+   "min"
+  ],
+  "todo_carry": [
+   "n"
+  ],
+  "mood_checkin": [],
+  "mood_care": [
+   "helpline"
+  ],
+  "flashcards_due": [
+   "n"
+  ],
+  "weekly_report_ready": [
+   "grade",
+   "score"
+  ],
+  "badge_earned": [
+   "badge",
+   "line"
+  ],
+  "daily_story_ready": [],
+  "music_study_tip": [
+   "tip"
+  ],
+  "meal_due_shaam": []
+ },
+ "lines": {
+  "water_due": {
+   "hi": {
+    "dost": [
+     "{name}, ek glass paani ho jaaye? 💧 Aaj {water} hua hai, goal {target}.",
+     "Paani break! Abhi tak {water} / {target}. Ek glass aur, bas.",
+     "Chhota sa paani break le lijiye. {water} ho gaya, {target} tak chalte hain.",
+     "Body ko thoda paani chahiye, {name}. Aaj ka hisaab {water} / {target}."
+    ],
+    "didi_bhaiya": [
+     "{name}, paani pee lijiye na, aaj abhi {water} hua hai. Goal {target} hai, aaram se ho jayega.",
+     "Thoda paani pi lijiye, sehat sabse pehle. {water} / {target}.",
+     "Kaam ke beech ek glass paani, phir aage. Abhi {water} hua hai.",
+     "Apna khayal rakhiye, {name}. Ek glass paani le lijiye 💧 Aaj {water} / {target}."
+    ],
+    "teacher": [
+     "{name}, paani se dimaag fresh rehta hai. Abhi {water} / {target}, ek glass le lijiye.",
+     "Chhota break: ek glass paani. Aaj ka progress {water} / {target}.",
+     "Paani peena bhi padhai ka hissa hai. {water} ho gaya, {target} ka target hai.",
+     "Agle session se pehle paani pee lijiye. Aaj {water} / {target}."
+    ]
+   },
+   "en": {
+    "dost": [
+     "{name}, water break? 💧 You're at {water} of {target} today.",
+     "Quick glass of water? {water} so far, goal is {target}.",
+     "Time for some water. {water} / {target} - one more glass helps.",
+     "A sip break, {name}. Today: {water} of {target}."
+    ],
+    "didi_bhaiya": [
+     "{name}, please have some water, you're at {water} today. {target} is easy from here.",
+     "Take care of yourself first - a glass of water? {water} / {target}.",
+     "One glass of water between tasks. {water} done so far.",
+     "A little water break, {name}, then back to it. {water} of {target}."
+    ],
+    "teacher": [
+     "{name}, water keeps the mind fresh. {water} of {target} so far.",
+     "Short break: one glass of water. Progress today {water} / {target}.",
+     "Staying hydrated is part of good study. {water} done, target {target}.",
+     "Before the next session, a glass of water. {water} / {target}."
+    ]
+   }
+  },
+  "meal_missing": {
+   "hi": {
+    "dost": [
+     "{name}, {meal} ho gaya? Ek tap me log kar lijiye.",
+     "{meal} ka time nikal gaya lagta hai. Kha liya ho to log kar dijiye.",
+     "Khana zaroori hai! {meal} abhi log nahi hua 🍽️",
+     "{meal} kar liya? Bas ek tap, aur aaj ka hisaab poora."
+    ],
+    "didi_bhaiya": [
+     "{name}, {meal} kha liya aapne? Time pe khana zaroori hai.",
+     "Pehle khana, phir baaki kaam. {meal} abhi log nahi hua.",
+     "Khaali pet padhai nahi hoti, {name}. {meal} kar lijiye aur log kar dijiye.",
+     "Aapka {meal} reh gaya lagta hai. Kuch halka sa hi kha lijiye."
+    ],
+    "teacher": [
+     "{name}, achhe khane se focus behtar hota hai. {meal} log kar lijiye.",
+     "{meal} ki entry baaki hai. Kha liya ho to ek tap me log kijiye.",
+     "Energy ke liye {meal} zaroori hai. Ho gaya ho to log kar dijiye.",
+     "Chhota break lekar {meal} kar lijiye, phir agla kaam."
+    ]
+   },
+   "en": {
+    "dost": [
+     "{name}, had your {meal}? Log it in one tap.",
+     "Looks like {meal} isn't logged yet. Eaten already? Just tap to log.",
+     "Food matters! {meal} isn't logged yet 🍽️",
+     "{meal} done? One tap and today's log is complete."
+    ],
+    "didi_bhaiya": [
+     "{name}, have you had your {meal}? Eating on time matters.",
+     "Food first, then the rest. {meal} isn't logged yet.",
+     "Studying on an empty stomach is hard, {name}. Have your {meal} and log it.",
+     "Your {meal} seems pending. Even something light is good."
+    ],
+    "teacher": [
+     "{name}, good food means better focus. Please log your {meal}.",
+     "The {meal} entry is pending. If you've eaten, log it in one tap.",
+     "{meal} keeps your energy up. Log it once it's done.",
+     "Take a short break for {meal}, then the next task."
+    ]
+   }
+  },
+  "study_done": {
+   "hi": {
+    "dost": [
+     "Wah {name}! {min} min padhai ho gayi 👏",
+     "{min} min focus - kamaal ka session tha.",
+     "Ek aur session poora: {min} min {subject}. Aise hi chalte rahiye!",
+     "{min} min ho gaye, {name}. Ab thoda stretch kar lijiye."
+    ],
+    "didi_bhaiya": [
+     "{name}, {min} min padhai, bahut accha! Ab paani aur chhota break.",
+     "Dekhiye, {min} min ho gaye. Mehnat dikh rahi hai.",
+     "{min} min {subject} ka session poora - proud moment hai.",
+     "Bahut badhiya, {min} min. Thoda aaram bhi le lijiye, {name}."
+    ],
+    "teacher": [
+     "{name}, {min} min ka focused session - bahut accha. Ek line me likh lijiye kya seekha.",
+     "{min} min poore. Jo padha uska 2 minute revision kar lijiye.",
+     "Badhiya, {min} min {subject}. Agle session ka topic abhi tay kar lijiye.",
+     "{min} min ho gaye. Chhota break, phir agla topic."
+    ]
+   },
+   "en": {
+    "dost": [
+     "Nice, {name}! {min} min of study done 👏",
+     "{min} min of focus - great session.",
+     "Another session done: {min} min of {subject}. Keep it going!",
+     "{min} min done, {name}. Time for a quick stretch."
+    ],
+    "didi_bhaiya": [
+     "{name}, {min} min of study, really good! Now water and a short break.",
+     "Look at that, {min} min done. Your effort shows.",
+     "{min} min of {subject} complete - something to be proud of.",
+     "Great work, {min} min. Rest a little too, {name}."
+    ],
+    "teacher": [
+     "{name}, {min} min of focused work - well done. Note one line on what you learned.",
+     "{min} min complete. Spend 2 minutes revising what you covered.",
+     "Good, {min} min of {subject}. Pick the next session's topic now.",
+     "{min} min done. Short break, then the next topic."
+    ]
+   }
+  },
+  "study_due": {
+   "hi": {
+    "dost": [
+     "{name}, padhai ka time ho gaya 📚 Aaj abhi tak {done} / {target}.",
+     "Chaliye ek chhota session? {left} baaki hai aaj ke target me.",
+     "{subject} ka time! Bas 25 min se shuru karte hain.",
+     "Aaj {done} hua hai, {name}. Ek session aur, aur din set."
+    ],
+    "didi_bhaiya": [
+     "{name}, ab thodi padhai kar lein? Aaj {done} / {target} hua hai.",
+     "Aaram se shuru kijiye - pehle 25 min {subject}.",
+     "Phone side me, kitaab saamne. {left} baaki hai, ho jayega.",
+     "Chhota sa session, {name}. Aaj {done} ho chuka hai, bas thoda aur."
+    ],
+    "teacher": [
+     "{name}, study slot shuru. Aaj ka progress {done} / {target}.",
+     "Agla session: {subject}. 25 min focus, 5 min break.",
+     "Target tak {left} baaki hai. Ek topic chuniye aur timer chala dijiye.",
+     "Abhi ka best kaam: {subject} ka ek unit revise karna."
+    ]
+   },
+   "en": {
+    "dost": [
+     "{name}, study time 📚 So far today: {done} / {target}.",
+     "One small session? {left} left for today's target.",
+     "Time for {subject}! Let's start with just 25 min.",
+     "{done} done today, {name}. One more session and the day is set."
+    ],
+    "didi_bhaiya": [
+     "{name}, shall we study a bit now? {done} / {target} so far.",
+     "Start gently - 25 min of {subject} first.",
+     "Phone aside, book open. {left} left, you've got this.",
+     "A short session, {name}. {done} already done, just a bit more."
+    ],
+    "teacher": [
+     "{name}, study slot begins. Progress today {done} / {target}.",
+     "Next session: {subject}. 25 min focus, 5 min break.",
+     "{left} left to the target. Pick one topic and start the timer.",
+     "Best use of now: revise one unit of {subject}."
+    ]
+   }
+  },
+  "study_recap": {
+   "hi": {
+    "up:any": [
+     "Aaj aapne {study} padhai ki ({breakdown}) - kal se {diff} zyada 👏",
+     "{name}, aaj {study} padhai, kal se {diff} zyada. Badhiya progress!",
+     "Aaj {study} ({breakdown}). Kal se {diff} aage - shabaash!",
+     "Wah, {study} aaj. {diff} ka sudhaar, ye mehnat ka result hai."
+    ],
+    "low:any": [
+     "Aaj {study} padhai hui. Koi baat nahi - kal subah 1 ghanta pakka?",
+     "{name}, aaj thoda kam hua ({study}). Kal ka pehla slot padhai ko de dein?",
+     "Har din ek jaisa nahi hota. Aaj {study}, kal fresh shuruaat karte hain.",
+     "Aaj {study} hua, target {target} tha. Kal ek chhota session subah rakh lete hain?"
+    ],
+    "exam:any": [
+     "Aaj {study} revision ({breakdown}). Agla paper: {paper}. Ab aaram, neend zaroori hai 🙏",
+     "{name}, aaj {study} padhai ho gayi. {paper} ke liye aap taiyaar ho {g:rahi|rahe} hain - ab so jaiye.",
+     "Revision {study} ({breakdown}). Kal {paper} - shaant mann se jaiye."
+    ],
+    "dost": [
+     "Aaj ka hisaab: {study} padhai ({breakdown}).",
+     "{name}, aaj {study} padhai hui. {days} din ka streak chal raha hai!",
+     "Aaj {study} - target {target}. Kal phir milte hain."
+    ],
+    "didi_bhaiya": [
+     "{name}, aaj {study} padhai ki aapne ({breakdown}). Ab aaram kijiye.",
+     "Aaj ki mehnat: {study}. Khud ko shabaashi dijiye.",
+     "Aaj {study} hua. Achhi neend lijiye, kal phir."
+    ],
+    "teacher": [
+     "Aaj ka review: {study} ({breakdown}). Kal ke liye ek topic chun lijiye.",
+     "{name}, aaj {study}, target {target}. Kya accha gaya, ek line likhiye.",
+     "Aaj {study} padhai. Kal ka pehla topic abhi tay kar lijiye."
+    ]
+   },
+   "en": {
+    "up:any": [
+     "You studied {study} today ({breakdown}) - {diff} more than yesterday 👏",
+     "{name}, {study} of study today, {diff} more than yesterday. Great progress!",
+     "{study} today ({breakdown}). {diff} ahead of yesterday - well done!",
+     "Wow, {study} today. {diff} better - that's your effort paying off."
+    ],
+    "low:any": [
+     "{study} of study today. That's okay - one solid hour tomorrow morning?",
+     "{name}, a lighter day ({study}). Give tomorrow's first slot to study?",
+     "Not every day is the same. {study} today, fresh start tomorrow.",
+     "{study} today, target was {target}. Shall we keep a short session tomorrow morning?"
+    ],
+    "exam:any": [
+     "{study} of revision today ({breakdown}). Next paper: {paper}. Rest now, sleep matters 🙏",
+     "{name}, {study} done today. You're getting ready for {paper} - time to sleep now.",
+     "Revision {study} ({breakdown}). {paper} tomorrow - go in with a calm mind."
+    ],
+    "dost": [
+     "Today's summary: {study} of study ({breakdown}).",
+     "{name}, {study} of study today. Your {days}-day streak is on!",
+     "{study} today - target {target}. See you tomorrow."
+    ],
+    "didi_bhaiya": [
+     "{name}, you studied {study} today ({breakdown}). Rest now.",
+     "Today's effort: {study}. Give yourself some credit.",
+     "{study} done today. Sleep well, see you tomorrow."
+    ],
+    "teacher": [
+     "Today's review: {study} ({breakdown}). Pick one topic for tomorrow.",
+     "{name}, {study} today, target {target}. Write one line on what went well.",
+     "{study} of study today. Decide tomorrow's first topic now."
+    ]
+   }
+  },
+  "break_time": {
+   "hi": {
+    "dost": [
+     "{name}, {min} min se lagatar kaam ho raha hai. 5 min ka break?",
+     "Break time! {min} min ho gaye, thoda chal lijiye.",
+     "{min} min ka solid kaam. Ab aankhon ko thoda aaram.",
+     "Chhota break le lijiye, {min} min ho gaye hain."
+    ],
+    "didi_bhaiya": [
+     "{name}, {min} min ho gaye, thoda uthkar paani pee lijiye.",
+     "{min} min ho gaye - ek chhota break to banta hai.",
+     "Aankhon aur kamar dono ko aaram chahiye, {name}. 5 min ka break?",
+     "Thodi saans lijiye, {min} min ka kaam ho gaya."
+    ],
+    "teacher": [
+     "{name}, {min} min ke baad break lene se yaad behtar rehta hai. 5 min le lijiye.",
+     "{min} min ho gaye. 20-20-20: 20 second tak 20 feet door dekhiye.",
+     "Chhota break, phir fresh dimaag se agla part. ({min} min ho gaye)",
+     "Break ke baad 1 minute me yaad kijiye kya padha."
+    ]
+   },
+   "en": {
+    "dost": [
+     "{name}, {min} min straight. A 5 min break?",
+     "Break time! {min} min done, take a short walk.",
+     "{min} min of solid work. Give your eyes a rest.",
+     "Take a small break, it's been {min} min."
+    ],
+    "didi_bhaiya": [
+     "{name}, {min} min done, stand up and have some water.",
+     "{min} min done - you've earned a short break.",
+     "Your eyes and back need a rest too, {name}. 5 min break?",
+     "Take a breath, {min} min of work done."
+    ],
+    "teacher": [
+     "{name}, a break after {min} min helps memory. Take 5 minutes.",
+     "{min} min done. Try 20-20-20: look 20 feet away for 20 seconds.",
+     "Short break, then the next part with a fresh mind. ({min} min done)",
+     "After the break, spend 1 minute recalling what you studied."
+    ]
+   }
+  },
+  "distraction_limit": {
+   "hi": {
+    "dost": [
+     "{name}, {app} pe aaj {min} min ho gaye. Chaliye ek chhota kaam kar lete hain?",
+     "{app} {min} min - limit aa gayi. Ab thoda break?",
+     "{app} ka aaj ka quota poora ({min} min). Focus timer chalayein?",
+     "{min} min {app} ho gaya. Agla video baad me, abhi kuch apna?"
+    ],
+    "didi_bhaiya": [
+     "{name}, {app} pe {min} min ho gaye. Phone thodi der side me rakh dein?",
+     "{app} {min} min chal gaya. Koi baat nahi, ab ek chhota kaam kar lijiye.",
+     "Aapne limit rakhi thi, aur {app} {min} min pe pahunch gaya. Chaliye wapas apne goal pe.",
+     "{app} ka time {min} min ho gaya. Thoda paani, phir padhai?"
+    ],
+    "teacher": [
+     "{name}, {app} {min} min. Ab 25 min ka focus session try karein?",
+     "{app} pe {min} min ho gaye. Agle 30 min ka ek chhota goal likh lijiye.",
+     "Limit aa gayi: {app} {min} min. Ek topic ka revision kar lijiye.",
+     "{app} {min} min. Phone door rakhkar ek session, phir dekh lenge."
+    ]
+   },
+   "en": {
+    "dost": [
+     "{name}, {min} min on {app} today. Shall we do one small task?",
+     "{app} at {min} min - limit reached. Break from it?",
+     "Today's {app} quota is done ({min} min). Start a focus timer?",
+     "{min} min of {app}. The next video can wait - something for you now?"
+    ],
+    "didi_bhaiya": [
+     "{name}, {min} min on {app}. Maybe keep the phone aside for a while?",
+     "{app} ran to {min} min. That's okay - now one small task.",
+     "You set a limit, and {app} reached {min} min. Back to your goal?",
+     "{app} time is at {min} min. Some water, then study?"
+    ],
+    "teacher": [
+     "{name}, {app} {min} min. Try a 25 min focus session now?",
+     "{min} min on {app}. Write down a small goal for the next 30 minutes.",
+     "Limit reached: {app} {min} min. Revise one topic now.",
+     "{app} {min} min. One session with the phone away, then check again."
+    ]
+   }
+  },
+  "late_night": {
+   "hi": {
+    "exam:any": [
+     "{persona}: kal paper hai, {sleep_by} tak so jaiye 🙏",
+     "Kal {paper} hai, {name}. Ab revision band, {sleep_by} tak neend - yahi sabse accha revision hai.",
+     "Paper se pehle ki neend sabse zaroori hai. {sleep_by} tak so jaiye 🙏",
+     "Aapne tayyari ki hai. Kal {paper} ke liye ab aaram kijiye, {sleep_by} tak so jaiye."
+    ],
+    "dost": [
+     "{name}, {time} ho gaye. Ab so jaiye, kal fresh shuruaat 🌙",
+     "Raat ke {time}. Phone ko bhi aaram chahiye, aapko bhi.",
+     "Aaj ke liye kaafi ho gaya. Good night!",
+     "{time} baj gaye - achhi neend kal ka best tool hai."
+    ],
+    "didi_bhaiya": [
+     "{name}, {time} ho gaye, ab aaram kijiye. Kal phir milte hain.",
+     "Neend poori hogi to kal sab aasaan lagega. Good night 🌙",
+     "Phone charging pe lagaiye aur so jaiye. Aaj accha kaam hua.",
+     "Raat ke {time} ho gaye. Aankhon ko aaram dijiye."
+    ],
+    "teacher": [
+     "{name}, neend me hi padha hua pakka hota hai. {time} ho gaye, so jaiye.",
+     "{time} ho gaye. Kal ka pehla kaam likhkar so jaiye.",
+     "Achhi neend = achha focus. Aaj ka din yahin band karte hain.",
+     "Screen band, kal subah fresh revision."
+    ]
+   },
+   "en": {
+    "exam:any": [
+     "{persona}: paper tomorrow - please sleep by {sleep_by} 🙏",
+     "{paper} is tomorrow, {name}. Revision done, sleep by {sleep_by} - that's the best revision now.",
+     "Sleep before a paper matters most. Please sleep by {sleep_by} 🙏",
+     "You have prepared. Rest now for {paper} tomorrow - sleep by {sleep_by}."
+    ],
+    "dost": [
+     "{name}, it's {time}. Time to sleep - fresh start tomorrow 🌙",
+     "{time} already. Your phone needs rest, and so do you.",
+     "That's enough for today. Good night!",
+     "It's {time} - good sleep is tomorrow's best tool."
+    ],
+    "didi_bhaiya": [
+     "{name}, it's {time}, please rest now. See you tomorrow.",
+     "With enough sleep, tomorrow feels easier. Good night 🌙",
+     "Put the phone on charge and sleep. Today went well.",
+     "It's {time}. Let your eyes rest."
+    ],
+    "teacher": [
+     "{name}, sleep is when learning settles in. It's {time}, time for bed.",
+     "It's {time}. Write tomorrow's first task, then sleep.",
+     "Good sleep, good focus. Let's close the day here.",
+     "Screen off now, fresh revision in the morning."
+    ]
+   }
+  },
+  "streak": {
+   "hi": {
+    "dost": [
+     "{name}, {days} din lagatar! Wah, kya baat hai 🔥",
+     "{days} din ka streak - aise hi chalte rahiye!",
+     "Streak {days} din pe. Aaj bhi chhota sa kadam kaafi hai.",
+     "Lagatar {days} din - ye aadat ban rahi hai!"
+    ],
+    "didi_bhaiya": [
+     "{name}, {days} din se roz aa {g:rahi|rahe} hain, bahut accha laga dekhkar.",
+     "{days} din ka streak! Apne aap pe proud feel kijiye.",
+     "{days} din lagatar - mehnat rang la rahi hai.",
+     "Dekhiye, {days} din ho gaye. Ye aapki mehnat hai, {name}."
+    ],
+    "teacher": [
+     "{name}, {days} din ki consistency - yahi sabse badi skill hai.",
+     "{days} din lagatar. Roz ke chhote kadam hi bada result dete hain.",
+     "Streak {days} din. Aaj ka chhota goal tay kar lijiye.",
+     "{days} din - ab is aadat ko aage le chalte hain."
+    ]
+   },
+   "en": {
+    "dost": [
+     "{name}, {days} days in a row! Amazing 🔥",
+     "{days}-day streak - keep it rolling!",
+     "Streak at {days} days. A small step today is enough.",
+     "{days} days straight - this is becoming a habit!"
+    ],
+    "didi_bhaiya": [
+     "{name}, {days} days of showing up, so good to see.",
+     "{days}-day streak! Be proud of yourself.",
+     "{days} days in a row - your effort is paying off.",
+     "Look, {days} days done. That's your hard work, {name}."
+    ],
+    "teacher": [
+     "{name}, {days} days of consistency - the most important skill.",
+     "{days} days straight. Small daily steps bring big results.",
+     "Streak: {days} days. Set today's small goal.",
+     "{days} days - let's carry this habit forward."
+    ]
+   }
+  },
+  "goal_hit": {
+   "hi": {
+    "dost": [
+     "{name}, goal poora - {goal}! Shabaash 🎉",
+     "Ho gaya! {goal} complete.",
+     "{goal} - done! Aaj ka din accha raha.",
+     "Wah, {goal} poora ho gaya."
+    ],
+    "didi_bhaiya": [
+     "{name}, {goal} poora kiya aapne, bahut khushi hui.",
+     "{goal} ho gaya! Ab thoda khud ko treat dijiye.",
+     "Dekha, {goal} ho gaya. Aap pe bharosa tha, {name}.",
+     "Bahut accha, {goal} complete 🎉"
+    ],
+    "teacher": [
+     "{name}, {goal} complete. Ab agla chhota target tay kijiye.",
+     "{goal} poora - ye progress note kar lijiye.",
+     "Badhiya! {goal}. Kal isi ko thoda aage badhayenge.",
+     "{goal} ho gaya. Kya kaam aaya, ek line me likh lijiye."
+    ]
+   },
+   "en": {
+    "dost": [
+     "{name}, goal done - {goal}! Well done 🎉",
+     "Done! {goal} complete.",
+     "{goal} - done! Good day today.",
+     "Wow, {goal} achieved."
+    ],
+    "didi_bhaiya": [
+     "{name}, you completed {goal}, so happy for you.",
+     "{goal} done! Treat yourself a little.",
+     "See, {goal} done. I knew you could, {name}.",
+     "Really good, {goal} complete 🎉"
+    ],
+    "teacher": [
+     "{name}, {goal} complete. Now set the next small target.",
+     "{goal} achieved - note this progress.",
+     "Great! {goal}. Tomorrow we build on it.",
+     "{goal} done. Write one line on what worked."
+    ]
+   }
+  },
+  "mock_test_logged": {
+   "hi": {
+    "dost": [
+     "{name}, mock test log ho gaya - {score}/{total}. Har mock kuch sikhata hai.",
+     "{score}/{total}! Mock dena hi aadha kaam hai.",
+     "Mock {score}/{total}. Galtiyan dekh lijiye, wahi asli khazana hai.",
+     "Mock done: {score}/{total}. Agle ke liye ek weak topic chun lijiye."
+    ],
+    "didi_bhaiya": [
+     "{name}, {score}/{total} - mock dene ke liye shabaash.",
+     "Mock ho gaya ({score}/{total}). Ab thoda aaram, phir analysis.",
+     "{score}/{total}. Jo galat hua usse seekhenge, ghabraiye mat.",
+     "Ek aur mock poora, {score}/{total}. Mehnat jaari rakhiye, {name}."
+    ],
+    "teacher": [
+     "{name}, {score}/{total}. Ab galat sawaalon ka analysis 20 min me kijiye.",
+     "Mock {score}/{total}. Har section ka time aur accuracy dekh lijiye.",
+     "{score}/{total} - weak topic note karke kal uski practice kijiye.",
+     "Mock {score}/{total}. Chhode hue sawaalon ko bhi ek baar dekh lijiye."
+    ]
+   },
+   "en": {
+    "dost": [
+     "{name}, mock logged - {score}/{total}. Every mock teaches something.",
+     "{score}/{total}! Taking the mock is half the work.",
+     "Mock {score}/{total}. Check the mistakes - that's the real gold.",
+     "Mock done: {score}/{total}. Pick one weak topic for next time."
+    ],
+    "didi_bhaiya": [
+     "{name}, {score}/{total} - well done for taking the mock.",
+     "Mock done ({score}/{total}). Rest a bit, then analyse.",
+     "{score}/{total}. We'll learn from the mistakes, no worries.",
+     "One more mock done, {score}/{total}. Keep going, {name}."
+    ],
+    "teacher": [
+     "{name}, {score}/{total}. Spend 20 min analysing the wrong answers.",
+     "Mock {score}/{total}. Check time and accuracy per section.",
+     "{score}/{total} - note the weak topic and practise it tomorrow.",
+     "Mock {score}/{total}. Also look at the questions you skipped."
+    ]
+   }
+  },
+  "exam_countdown": {
+   "hi": {
+    "today:any": [
+     "Aaj {paper} ka paper hai. Shaant rahiye - aapne tayyari ki hai 💪",
+     "{name}, aaj {paper}. Pehle aasaan sawaal, phir baaki. All the best!",
+     "Paper day: {paper}. Admit card, pen, paani - sab rakh liya? All the best 🙏"
+    ],
+    "tomorrow:any": [
+     "Kal {paper} ka paper hai. Aaj halka revision, important topics aur PYQ - aur time pe neend.",
+     "{name}, kal {paper}. Naya kuch nahi, jo padha hai wahi dohraiye.",
+     "Kal {paper}. Aaj formulas / diagrams ek baar dekh lijiye, phir aaram."
+    ],
+    "dost": [
+     "{paper} me {days_left} din baaki ({date}). Aaj ek unit pakka karte hain?",
+     "{name}, {paper} ka countdown: {days_left} din. Roz thoda, aur ho jayega.",
+     "{days_left} din me {paper}. Aaj PYQ ka ek set try karein?"
+    ],
+    "didi_bhaiya": [
+     "{name}, {paper} me {days_left} din hain. Aaram se, plan ke hisaab se chaliye.",
+     "{paper} ({date}) - abhi {days_left} din. Ghabraiye mat, roz ka revision kaafi hai.",
+     "{days_left} din baaki {paper} me. Neend aur khana bhi time pe, {name}."
+    ],
+    "teacher": [
+     "{paper}: {days_left} din ({date}). Aaj weak unit pehle, phir PYQ.",
+     "{name}, {paper} me {days_left} din. Har unit ke important topics ki list bana lijiye.",
+     "{days_left} din baaki. Aaj {paper} ka ek unit revise + 5 PYQ."
+    ]
+   },
+   "en": {
+    "today:any": [
+     "{paper} paper today. Stay calm - you have prepared 💪",
+     "{name}, {paper} today. Easy questions first, then the rest. All the best!",
+     "Paper day: {paper}. Admit card, pen, water - all packed? All the best 🙏"
+    ],
+    "tomorrow:any": [
+     "{paper} paper tomorrow. Light revision today, key topics and PYQs - and sleep on time.",
+     "{name}, {paper} tomorrow. Nothing new now, just go over what you studied.",
+     "{paper} tomorrow. Look at formulas / diagrams once, then rest."
+    ],
+    "dost": [
+     "{days_left} days to {paper} ({date}). Shall we finish one unit today?",
+     "{name}, {paper} countdown: {days_left} days. A little each day does it.",
+     "{paper} in {days_left} days. Try one set of PYQs today?"
+    ],
+    "didi_bhaiya": [
+     "{name}, {days_left} days to {paper}. Go steady, follow the plan.",
+     "{paper} ({date}) - {days_left} days left. No panic, daily revision is enough.",
+     "{days_left} days to {paper}. Sleep and meals on time too, {name}."
+    ],
+    "teacher": [
+     "{paper}: {days_left} days ({date}). Weak unit first today, then PYQs.",
+     "{name}, {days_left} days to {paper}. List the key topics of each unit.",
+     "{days_left} days left. Today: revise one unit of {paper} + 5 PYQs."
+    ]
+   }
+  },
+  "morning_greet": {
+   "hi": {
+    "dost": [
+     "Good morning {name}! {persona} yahan 🌅",
+     "Subah ho gayi, {name}! {persona} yahan.",
+     "Hello {name}, good morning!"
+    ],
+    "didi_bhaiya": [
+     "Good morning {name}! {persona} yahan 🌅",
+     "Namaste {name}, subah mubarak!",
+     "Good morning {name}, umeed hai neend achhi aayi."
+    ],
+    "teacher": [
+     "Good morning {name}! {persona} yahan 🌅",
+     "Namaste {name}, naye din ki shuruaat.",
+     "Good morning {name}."
+    ]
+   },
+   "en": {
+    "dost": [
+     "Good morning {name}! {persona} here 🌅",
+     "Morning, {name}! {persona} here.",
+     "Hello {name}, good morning!"
+    ],
+    "didi_bhaiya": [
+     "Good morning {name}! {persona} here 🌅",
+     "Good morning {name}, hope you slept well.",
+     "Hello {name}, a fresh new day!"
+    ],
+    "teacher": [
+     "Good morning {name}! {persona} here 🌅",
+     "Good morning {name}, a new day begins.",
+     "Good morning {name}."
+    ]
+   }
+  },
+  "morning_motivation": {
+   "hi": {
+    "exam:any": [
+     "Aaj paper hai - shaant rahiye, aapne tayyari ki hai 💪",
+     "Gehri saans lijiye. Jo padha hai wo aapke saath hai.",
+     "Pehle poora paper padhiye, phir aasaan sawaal pehle.",
+     "Paper ek din ka hai, mehnat aapki hamesha ki. All the best!",
+     "Time ka dhyan, haath saaf, mann shaant - bas itna kaafi hai.",
+     "Aaj bas apna best dena hai, baaki sab baad me."
+    ],
+    "streak:any": [
+     "{days} din se lagatar - ye aadat ab aapki taakat hai.",
+     "Streak {days} din. Aaj bhi ek chhota kadam, bas.",
+     "{days} din ki consistency kamaal hai. Aaj bhi chalte hain!",
+     "Lagatar {days} din - ye mehnat dikh rahi hai.",
+     "{days} din ho gaye. Chhote roz ke kadam hi bada fark laate hain.",
+     "Aapka {days} din ka streak aapki sabse acchi kahani hai."
+    ],
+    "any": [
+     "Chhote kadam bhi aage hi le jaate hain.",
+     "Aaj ka ek ghanta kal ka aatmvishwas banega.",
+     "Perfect nahi, bas shuru karna hai.",
+     "Jo aaj {g:padhengi|padhenge}, wahi exam me kaam aayega.",
+     "Aapki mehnat aapka sabse bada sahara hai.",
+     "Ek-ek unit, ek-ek din - aise hi syllabus poora hota hai.",
+     "Naya din, nayi shuruaat. Kal jo bhi hua, aaj fresh hai.",
+     "Focus 25 minute ka, break 5 minute ka - bas itna sa formula.",
+     "Mushkil topic pehle, jab dimaag fresh ho.",
+     "Aap jitna {g:sochti|sochte} hain, usse zyada kar {g:sakti|sakte} hain.",
+     "Aaj ka plan chhota rakhiye, par poora kijiye.",
+     "Har sawaal jo aaj solve hoga, exam me aasaan lagega.",
+     "Thoda thoda roz, bahut saara saal bhar me.",
+     "Phone thodi der side me, sapne saamne.",
+     "Aaj ki padhai kal ke aap ko shukriya bolegi.",
+     "Galtiyan seekhne ka hissa hain, rukne ka nahi.",
+     "Consistency talent se zyada door le jaati hai.",
+     "Aaj bas ek kaam: jo plan hai, uska pehla kadam.",
+     "Achhi neend, achha khana, achhi padhai - teeno saath chalte hain.",
+     "Dheere chaliye, par chalte rahiye.",
+     "Aap apni race me hain, kisi aur se compare nahi.",
+     "Ek page roz bhi ek kitaab bana deta hai.",
+     "Aaj ka din aapka hai - shuru karte hain.",
+     "Mehnat ka koi shortcut nahi, par har din aasaan hota jaata hai.",
+     "Jo mushkil lag raha hai, wahi aapko aage badha raha hai.",
+     "Pani ki ek bottle, ek plan, aur aap - din set hai.",
+     "Pichhle hafte se aaj thoda behtar, bas itna hi kaafi hai.",
+     "Doubt ho to likh lijiye, kal poochh {g:lengi|lenge} - par rukna nahi.",
+     "Aapka goal aapka hai, aur aap uske kareeb ja {g:rahi|rahe} hain.",
+     "Aaj ek naya topic, ya ek purana pakka - dono jeet hain.",
+     "Shaant mann se padha hua zyada yaad rehta hai.",
+     "Shuruaat 10 minute se kijiye, baaki apne aap ho jayega."
+    ]
+   },
+   "en": {
+    "exam:any": [
+     "Paper today - stay calm, you have prepared 💪",
+     "Take a deep breath. What you studied is with you.",
+     "Read the whole paper first, then the easy questions.",
+     "The paper is one day; your effort is every day. All the best!",
+     "Watch the time, write neatly, keep calm - that's enough.",
+     "Today you just give your best. Everything else can wait."
+    ],
+    "streak:any": [
+     "{days} days in a row - this habit is now your strength.",
+     "Streak: {days} days. One small step today, that's all.",
+     "{days} days of consistency is amazing. Let's keep going!",
+     "{days} days straight - the effort shows.",
+     "{days} days done. Small daily steps make the big difference.",
+     "Your {days}-day streak is your best story."
+    ],
+    "any": [
+     "Small steps still move you forward.",
+     "One hour today becomes confidence tomorrow.",
+     "Not perfect, just started.",
+     "What you study today is what helps in the exam.",
+     "Your effort is your biggest support.",
+     "One unit, one day at a time - that's how a syllabus gets done.",
+     "New day, fresh start. Whatever happened yesterday, today is new.",
+     "25 minutes of focus, 5 minutes of break - that simple.",
+     "Hard topic first, while the mind is fresh.",
+     "You can do more than you think.",
+     "Keep today's plan small, but finish it.",
+     "Every question you solve today will feel easier in the exam.",
+     "A little every day, a lot over the year.",
+     "Phone aside for a while, goals in front.",
+     "Today's study is a thank-you note to your future self.",
+     "Mistakes are part of learning, not a reason to stop.",
+     "Consistency takes you further than talent.",
+     "Just one thing today: the first step of your plan.",
+     "Good sleep, good food, good study - they go together.",
+     "Go slow if you need to, but keep going.",
+     "You are in your own race, no comparison needed.",
+     "One page a day still becomes a whole book.",
+     "Today is yours - let's begin.",
+     "There is no shortcut to effort, but every day it gets easier.",
+     "What feels hard is what is moving you ahead.",
+     "A water bottle, a plan, and you - the day is set.",
+     "A little better than last week is enough.",
+     "If you have a doubt, write it down and ask later - just don't stop.",
+     "Your goal is yours, and you are getting closer.",
+     "A new topic today, or an old one made solid - both are wins.",
+     "What you study with a calm mind stays longer.",
+     "Start with 10 minutes; the rest follows."
+    ]
+   }
+  },
+  "morning_target": {
+   "hi": {
+    "any": [
+     "Aaj ka target: {plan}.",
+     "Aaj ka plan: {plan}. Chaliye shuru karte hain!",
+     "Aaj bas itna: {plan}. Aapse ho jayega!"
+    ]
+   },
+   "en": {
+    "any": [
+     "Today's target: {plan}.",
+     "Today's plan: {plan}. Let's begin!",
+     "Just this today: {plan}. You've got this!"
+    ]
+   }
+  },
+  "morning_plan": {
+   "hi": {
+    "dost": [
+     "Good morning {name}! Aaj ka plan: {plan}.",
+     "Naya din, naya mauka. Aaj: {plan}.",
+     "Subah ho gayi! Pehla kaam: {plan}.",
+     "Good morning! Aaj bas itna: {plan}."
+    ],
+    "didi_bhaiya": [
+     "Good morning {name}, nashta karke shuru karte hain. Aaj: {plan}.",
+     "Subah ki shubhkamnayein! Aaj ka plan: {plan}.",
+     "Aaram se, ek-ek karke. Aaj: {plan}.",
+     "Good morning! Paani pee lijiye, phir: {plan}."
+    ],
+    "teacher": [
+     "Good morning {name}. Aaj ka focus: {plan}.",
+     "Aaj ka goal saaf hai: {plan}. Pehle mushkil kaam.",
+     "Subah dimaag fresh hota hai - shuru kijiye: {plan}.",
+     "Aaj ka plan: {plan}. Raat ko hisaab dekhenge."
+    ]
+   },
+   "en": {
+    "dost": [
+     "Good morning {name}! Today's plan: {plan}.",
+     "New day, new chance. Today: {plan}.",
+     "Morning! First up: {plan}.",
+     "Good morning! Just this today: {plan}."
+    ],
+    "didi_bhaiya": [
+     "Good morning {name}, have breakfast and let's start. Today: {plan}.",
+     "Good morning! Today's plan: {plan}.",
+     "One thing at a time. Today: {plan}.",
+     "Good morning! Have some water, then: {plan}."
+    ],
+    "teacher": [
+     "Good morning {name}. Today's focus: {plan}.",
+     "Today's goal is clear: {plan}. Hardest task first.",
+     "The mind is fresh in the morning - begin with: {plan}.",
+     "Today's plan: {plan}. We'll review tonight."
+    ]
+   }
+  },
+  "night_summary": {
+   "hi": {
+    "dost": [
+     "{name}, aaj ka hisaab: padhai {study}, steps {steps}. Dekh lijiye.",
+     "Din poora! Padhai {study}, chalna {steps} steps.",
+     "Aaj {study} padhai aur {steps} steps. Kal phir milte hain.",
+     "Aaj ka scorecard: {study} padhai, {steps} steps. Aaram kijiye."
+    ],
+    "didi_bhaiya": [
+     "{name}, aaj {study} padhai aur {steps} steps. Ab aaram.",
+     "Din kaisa raha? Padhai {study}, steps {steps}. Achhi neend lijiye.",
+     "Aaj ka hisaab ready - {study} padhai, {steps} steps.",
+     "Aaj ki mehnat: {study} padhai, {steps} steps. Shukriya khud ko bhi."
+    ],
+    "teacher": [
+     "{name}, aaj {study} padhai, {steps} steps. Kal ke liye ek chhota sudhaar chuniye.",
+     "Review: padhai {study}, steps {steps}. Kya accha gaya, ek line likhiye.",
+     "{study} padhai aur {steps} steps. Kal ka pehla topic abhi tay kar lijiye.",
+     "Din ka summary - {study} padhai, {steps} steps. Good night."
+    ]
+   },
+   "en": {
+    "dost": [
+     "{name}, today's summary: study {study}, steps {steps}. Take a look.",
+     "Day done! Study {study}, walking {steps} steps.",
+     "{study} of study and {steps} steps today. See you tomorrow.",
+     "Today's scorecard: {study} study, {steps} steps. Rest well."
+    ],
+    "didi_bhaiya": [
+     "{name}, {study} of study and {steps} steps today. Rest now.",
+     "How was the day? Study {study}, steps {steps}. Sleep well.",
+     "Today's summary is ready - {study} study, {steps} steps.",
+     "Today's effort: {study} study, {steps} steps. Thank yourself too."
+    ],
+    "teacher": [
+     "{name}, {study} study, {steps} steps today. Pick one small improvement for tomorrow.",
+     "Review: study {study}, steps {steps}. Write one line on what went well.",
+     "{study} study and {steps} steps. Decide tomorrow's first topic now.",
+     "Day summary - {study} study, {steps} steps. Good night."
+    ]
+   }
+  },
+  "github_streak": {
+   "hi": {
+    "dost": [
+     "{name}, GitHub pe {days} din lagatar commit! Coding streak zabardast.",
+     "{days} din ka coding streak - aaj bhi ek chhota commit?",
+     "Code streak {days} din. Chhota commit bhi count hota hai.",
+     "GitHub streak {days} din - developer wali aadat ban rahi hai!"
+    ],
+    "didi_bhaiya": [
+     "{name}, {days} din se roz code ho raha hai, bahut accha.",
+     "{days} din ka GitHub streak! Aaram bhi zaroori hai, dhyan rakhiye.",
+     "{days} din lagatar commit - mehnat dikh rahi hai.",
+     "Coding streak {days} din. Aaj ka chhota sa kaam bhi kaafi hai."
+    ],
+    "teacher": [
+     "{name}, {days} din ka commit streak. Aaj README ya tests me kuch sudhaar kijiye.",
+     "{days} din lagatar code. Saaf commit message likhna bhi ek skill hai.",
+     "GitHub streak {days} din - ek feature ko poora karne pe dhyan dijiye.",
+     "{days} din. Aaj ke code ko 5 min review kar lijiye."
+    ]
+   },
+   "en": {
+    "dost": [
+     "{name}, {days} days of commits in a row! Great coding streak.",
+     "{days}-day coding streak - one small commit today?",
+     "Code streak at {days} days. Small commits count too.",
+     "GitHub streak {days} days - a real developer habit!"
+    ],
+    "didi_bhaiya": [
+     "{name}, coding every day for {days} days, so good.",
+     "{days}-day GitHub streak! Rest matters too, take care.",
+     "{days} days of commits - the effort shows.",
+     "Coding streak {days} days. A small task today is enough."
+    ],
+    "teacher": [
+     "{name}, {days}-day commit streak. Improve the README or tests today.",
+     "{days} days of code in a row. Clear commit messages are a skill too.",
+     "GitHub streak {days} days - focus on finishing one feature.",
+     "{days} days. Spend 5 min reviewing today's code."
+    ]
+   }
+  },
+  "custom_tracker_due": {
+   "hi": {
+    "dost": [
+     "{name}, {tracker} - aaj {done}/{target}. Thoda aur ho jaaye?",
+     "{tracker} ka time! Abhi {done} / {target}.",
+     "{tracker} yaad hai? Aaj {done} hua, goal {target}.",
+     "{tracker}: {done}/{target}. Ek chhota kadam abhi?"
+    ],
+    "didi_bhaiya": [
+     "{name}, {tracker} bhi aaj ke plan me hai - {done}/{target}.",
+     "{tracker} ke liye 5 minute nikaal lijiye. Abhi {done}/{target}.",
+     "Aaram se kar lijiye, {tracker} {done}/{target}.",
+     "Yaad dilana tha: {tracker}, aaj {done} / {target}."
+    ],
+    "teacher": [
+     "{name}, {tracker} - {done}/{target}. Abhi ek chhota hissa kar lijiye.",
+     "{tracker} ka progress: {done}/{target}. Roz ka thoda, bada fark.",
+     "{tracker} {done}/{target}. Ise agle free slot me rakh lijiye.",
+     "{tracker} ka target {target}, abhi {done}. Shuru karein?"
+    ]
+   },
+   "en": {
+    "dost": [
+     "{name}, {tracker} - {done}/{target} today. A bit more?",
+     "Time for {tracker}! At {done} / {target}.",
+     "Remember {tracker}? {done} done, goal {target}.",
+     "{tracker}: {done}/{target}. One small step now?"
+    ],
+    "didi_bhaiya": [
+     "{name}, {tracker} is part of today's plan too - {done}/{target}.",
+     "Take 5 minutes for {tracker}. At {done}/{target}.",
+     "No rush, {tracker} {done}/{target}.",
+     "Just a reminder: {tracker}, {done} / {target} today."
+    ],
+    "teacher": [
+     "{name}, {tracker} - {done}/{target}. Do a small part now.",
+     "{tracker} progress: {done}/{target}. A little daily makes a big difference.",
+     "{tracker} {done}/{target}. Put it in your next free slot.",
+     "{tracker} target {target}, now {done}. Start?"
+    ]
+   }
+  },
+  "setup_problem": {
+   "hi": {
+    "battery:any": [
+     "{name}, lagta hai {brand} ne app ko background me band kar diya. Battery settings me Lakshya ko 'background allow / no restrictions' kar dijiye, tab reminders time pe aayenge.",
+     "{brand} phone app ko sula deta hai. Settings > Battery me Lakshya ke liye restriction hata dijiye - ek baar ka kaam hai.",
+     "Reminders late aa rahe the - {brand} ki battery saving wajah ho sakti hai. App ko background me chalne ki permission de dijiye."
+    ],
+    "permission:any": [
+     "{name}, {what} ki permission band hai, isliye wo hissa abhi nahi chal raha. Chahein to Settings se on kar lijiye.",
+     "{what} ke bina ye feature adhoora hai. Aap chahein to permission de dijiye - baaki app chalta rahega.",
+     "Ek chhoti setting baaki hai: {what}. On karne pe sahi data aayega."
+    ],
+    "any": [
+     "{name}, ek setting check karni hai: {what}. App ke Setup page pe ek tap me dikh jayega.",
+     "Kuch theek se nahi chal raha ({what}). Setup page pe dekh lijiye, fix aasaan hai."
+    ]
+   },
+   "en": {
+    "battery:any": [
+     "{name}, it looks like {brand} stopped the app in the background. In battery settings, set Lakshya to 'allow background / no restrictions' so reminders arrive on time.",
+     "{brand} phones put apps to sleep. Remove the battery restriction for Lakshya in Settings > Battery - a one-time step.",
+     "Reminders were late - {brand} battery saving may be the reason. Please allow the app to run in the background."
+    ],
+    "permission:any": [
+     "{name}, the {what} permission is off, so that part isn't working yet. Turn it on in Settings if you like.",
+     "This feature needs {what}. Allow it if you wish - the rest of the app keeps working.",
+     "One small setting left: {what}. Turning it on gives correct data."
+    ],
+    "any": [
+     "{name}, one setting needs a look: {what}. The app's Setup page shows it in one tap.",
+     "Something isn't running right ({what}). Check the Setup page - the fix is easy."
+    ]
+   }
+  },
+  "update_available": {
+   "hi": {
+    "any": [
+     "{name}, Lakshya ka naya version {version} aa gaya hai. Jab time mile tab update kar lijiye.",
+     "Naya update ({version}) ready hai - fixes aur sudhaar ke saath.",
+     "Version {version} aa gaya. Update optional hai, aapka data phone pe hi rahega."
+    ]
+   },
+   "en": {
+    "any": [
+     "{name}, Lakshya {version} is available. Update whenever you have time.",
+     "A new update ({version}) is ready - with fixes and improvements.",
+     "Version {version} is out. Updating is optional; your data stays on your phone."
+    ]
+   }
+  },
+  "pedometer_status": {
+   "hi": {
+    "no_sensor:any": [
+     "{name}, is phone me step sensor nahi mila, isliye steps nahi gine ja sakte. Baaki sab tracking chalti rahegi.",
+     "Steps ke liye phone me sensor nahi hai. Koi baat nahi - padhai, paani aur baaki tracker chalte rahenge."
+    ],
+    "permission:any": [
+     "Steps ginne ke liye 'Physical activity' permission chahiye. Chahein to Settings se de dijiye.",
+     "{name}, steps abhi band hain - activity permission on karne pe shuru ho jayenge."
+    ],
+    "ok:any": [
+     "Step counter chal raha hai - aaj abhi tak {steps} steps 👟",
+     "{name}, steps gine ja rahe hain: aaj {steps}."
+    ],
+    "any": [
+     "Step counter ka status: aaj {steps} steps.",
+     "Steps ki tracking on hai."
+    ]
+   },
+   "en": {
+    "no_sensor:any": [
+     "{name}, this phone has no step sensor, so steps can't be counted. All other tracking keeps working.",
+     "No step sensor on this phone. That's fine - study, water and other trackers keep running."
+    ],
+    "permission:any": [
+     "Counting steps needs the 'Physical activity' permission. Allow it in Settings if you like.",
+     "{name}, steps are off for now - they start once activity permission is on."
+    ],
+    "ok:any": [
+     "Step counter is running - {steps} steps so far today 👟",
+     "{name}, steps are being counted: {steps} today."
+    ],
+    "any": [
+     "Step counter status: {steps} steps today.",
+     "Step tracking is on."
+    ]
+   }
+  },
+  "safety_alert": {
+   "hi": {
+    "hidden_notif:calm": [
+     "{persona}: ek naya app mila jo chhupa hua hai aur notifications padh sakta hai. Kya aapne install kiya tha? Dekh lijiye.",
+     "{persona}: {app} ko notifications padhne ki permission mili hai. Agar aapne nahi di thi, to Settings me check kar lijiye."
+    ],
+    "accessibility:calm": [
+     "{persona}: {app} ko Accessibility access mila hai. Ye bahut badi permission hai. Agar aapko yaad nahi, to Settings me dekh lijiye.",
+     "{persona}: ek app ko screen padhne ki permission mili hai ({app}). Aapne di thi to theek hai, warna check kar lijiye."
+    ],
+    "device_admin:calm": [
+     "{persona}: {app} device admin bana hai. Agar aapne ye nahi kiya, to Settings > Security me dekh lijiye.",
+     "{persona}: ek app ({app}) ko phone ke admin rights mile hain. Ek baar check kar lijiye."
+    ],
+    "unknown_install:calm": [
+     "{persona}: {app} Play Store ke bahar se install hua hai. Agar aapne khud install kiya tha to theek hai, warna dekh lijiye.",
+     "{persona}: ek naya app ({app}) anjaan source se aaya hai. Ek baar check kar lijiye."
+    ],
+    "calm": [
+     "{persona}: phone me ek badlaav dikha ({app}). Ek baar Settings me dekh lijiye.",
+     "{persona}: suraksha ke liye ek cheez check karni hai: {app}. Aaram se dekh lijiye."
+    ]
+   },
+   "en": {
+    "hidden_notif:calm": [
+     "{persona}: a new hidden app was found that can read notifications. Did you install it? Please take a look.",
+     "{persona}: {app} has permission to read notifications. If you did not allow this, please check Settings."
+    ],
+    "accessibility:calm": [
+     "{persona}: {app} has Accessibility access. This is a powerful permission. If you don't recall allowing it, please check Settings.",
+     "{persona}: an app can read the screen ({app}). Fine if you allowed it, otherwise please check."
+    ],
+    "device_admin:calm": [
+     "{persona}: {app} is now a device admin. If you didn't do this, check Settings > Security.",
+     "{persona}: an app ({app}) got admin rights on the phone. Please check once."
+    ],
+    "unknown_install:calm": [
+     "{persona}: {app} was installed from outside the Play Store. Fine if you installed it, otherwise please take a look.",
+     "{persona}: a new app ({app}) came from an unknown source. Please check once."
+    ],
+    "calm": [
+     "{persona}: a change was noticed on the phone ({app}). Please check Settings once.",
+     "{persona}: one safety item to check: {app}. Take a calm look."
+    ]
+   }
+  },
+  "paper_tomorrow": {
+   "hi": {
+    "dost": [
+     "{name}, kal {time} baje {paper} ka paper hai. Aaj halka revision, phir time pe neend 🙏",
+     "Kal {paper} ({time}). Important topics ek baar dekh lijiye, naya kuch nahi.",
+     "Kal {paper} hai. Admit card, pen, pencil abhi bag me rakh lijiye."
+    ],
+    "didi_bhaiya": [
+     "{name}, kal {time} baje {paper} hai. Aapne mehnat ki hai, ab bas dohraiye aur aaram kijiye.",
+     "Kal {paper}. Ghabraiye mat - jo aata hai, wo achhe se likhiye.",
+     "Kal {paper} ({time}). Raat ko jaldi so jaiye, subah fresh mann se jaiye."
+    ],
+    "teacher": [
+     "{name}, kal {time} baje {paper}. Aaj: important units, PYQ aur formulas / diagrams - bas.",
+     "Kal {paper}. Har unit ka 1 page summary padh lijiye, phir neend.",
+     "Kal {paper} ({time}). Pehle aasaan sawaal, time ka hisaab rakhiye - aaj ye plan bana lijiye."
+    ]
+   },
+   "en": {
+    "dost": [
+     "{name}, {paper} paper tomorrow at {time}. Light revision today, then sleep on time 🙏",
+     "{paper} tomorrow ({time}). Look over the key topics once, nothing new.",
+     "{paper} tomorrow. Put the admit card, pens and pencil in your bag now."
+    ],
+    "didi_bhaiya": [
+     "{name}, {paper} tomorrow at {time}. You have worked hard - just revise and rest.",
+     "{paper} tomorrow. No worries - write what you know, and write it well.",
+     "{paper} tomorrow ({time}). Sleep early, go in fresh."
+    ],
+    "teacher": [
+     "{name}, {paper} tomorrow at {time}. Today: key units, PYQs and formulas / diagrams - that's all.",
+     "{paper} tomorrow. Read a one-page summary of each unit, then sleep.",
+     "{paper} tomorrow ({time}). Easy questions first, watch the time - make that plan today."
+    ]
+   }
+  },
+  "paper_soon": {
+   "hi": {
+    "dost": [
+     "{name}, {paper} {time} baje hai - 2 ghante baaki. Paani piyiye, kuch halka khaiye, aur nikalne ki taiyaari.",
+     "{paper} jaldi hai ({time}). Admit card aur pen check? All the best!",
+     "2 ghante me {paper}. Shaant rahiye, aapne tayyari ki hai 💪"
+    ],
+    "didi_bhaiya": [
+     "{name}, {paper} {time} baje. Gehri saans lijiye, sab achha hoga. All the best!",
+     "Bas 2 ghante, phir {paper}. Thoda kha lijiye aur samay se nikliye.",
+     "{paper} ke liye best wishes, {name}. Jo aata hai, aaraam se likhiye."
+    ],
+    "teacher": [
+     "{name}, {paper} {time} baje. Ab sirf quick look - naya topic nahi.",
+     "2 ghante me {paper}. Paper milte hi pehle poora padhiye, phir shuru kijiye.",
+     "{paper} ({time}): time ka bantwara pehle tay kijiye, aakhri 10 min check ke liye rakhiye."
+    ]
+   },
+   "en": {
+    "dost": [
+     "{name}, {paper} at {time} - 2 hours to go. Drink water, eat something light, get ready to leave.",
+     "{paper} soon ({time}). Admit card and pen checked? All the best!",
+     "{paper} in 2 hours. Stay calm, you have prepared 💪"
+    ],
+    "didi_bhaiya": [
+     "{name}, {paper} at {time}. Take a deep breath, it'll go well. All the best!",
+     "Just 2 hours, then {paper}. Eat a little and leave on time.",
+     "Best wishes for {paper}, {name}. Write what you know, calmly."
+    ],
+    "teacher": [
+     "{name}, {paper} at {time}. Only a quick look now - no new topics.",
+     "{paper} in 2 hours. When you get the paper, read it fully first, then start.",
+     "{paper} ({time}): plan your time first, keep the last 10 min for checking."
+    ]
+   }
+  },
+  "paper_feedback": {
+   "hi": {
+    "dost": [
+     "{name}, {paper} kaisa gaya? 1 se 5 me bataiye.",
+     "{paper} khatam! Kaisa raha - 1-5? Ab thoda aaram kijiye.",
+     "Paper ho gaya. {paper} ko 1-5 rating dijiye, phir agla plan."
+    ],
+    "didi_bhaiya": [
+     "{name}, {paper} kaisa gaya? Jaisa bhi gaya, aap ne poori koshish ki. 1-5 bataiye.",
+     "{paper} ho gaya - shabaash. Kaisa laga, 1-5? Ab kuch kha lijiye.",
+     "Paper ke baad thoda aaram. {paper} kaisa raha, 1-5?"
+    ],
+    "teacher": [
+     "{name}, {paper} kaisa gaya (1-5)? Jo mushkil laga, ek line me note kar lijiye.",
+     "{paper} ho gaya. Rating 1-5 dijiye - agle paper ka plan usi se banega.",
+     "{paper} ka feedback 1-5. Ab us paper ko chhodiye, agle pe dhyan."
+    ]
+   },
+   "en": {
+    "dost": [
+     "{name}, how did {paper} go? Rate it 1 to 5.",
+     "{paper} done! How was it - 1-5? Rest a little now.",
+     "Paper over. Rate {paper} 1-5, then the next plan."
+    ],
+    "didi_bhaiya": [
+     "{name}, how did {paper} go? Whatever happened, you gave it your all. 1-5?",
+     "{paper} done - well done. How was it, 1-5? Have something to eat now.",
+     "Rest a bit after the paper. How was {paper}, 1-5?"
+    ],
+    "teacher": [
+     "{name}, how did {paper} go (1-5)? Note in one line what felt hard.",
+     "{paper} done. Give it a 1-5 - the next paper's plan builds on it.",
+     "{paper} feedback 1-5. Now let that paper go and focus on the next one."
+    ]
+   }
+  },
+  "tuition_soon": {
+   "hi": {
+    "dost": [
+     "{persona}: {min} min me tuition hai, notes ready kar lijiye 📒",
+     "{name}, {min} min me {subject} tuition. Aaj ka topic ek baar dekh lijiye.",
+     "Tuition {min} min me. Paani ki bottle saath rakh lijiye."
+    ],
+    "didi_bhaiya": [
+     "{name}, {min} min me tuition hai. Paani aur notes saath rakh lijiye 📒",
+     "{subject} tuition {min} min me. Aaram se, jaldi nahi.",
+     "Tuition {min} min me - aaj ka homework check karne ki list bana lijiye."
+    ],
+    "teacher": [
+     "{name}, {min} min me {subject} tuition. Aaj ke 2 main points likh lijiye.",
+     "Tuition {min} min me. Pichhle topic ka 2 min revision.",
+     "{subject} class {min} min me - notes aur register ready rakhiye."
+    ]
+   },
+   "en": {
+    "dost": [
+     "{persona}: tuition in {min} min, get your notes ready 📒",
+     "{name}, {subject} tuition in {min} min. Glance at today's topic once.",
+     "Tuition in {min} min. Keep a water bottle with you."
+    ],
+    "didi_bhaiya": [
+     "{name}, tuition in {min} min. Keep water and notes with you 📒",
+     "{subject} tuition in {min} min. No rush.",
+     "Tuition in {min} min - list the homework to check today."
+    ],
+    "teacher": [
+     "{name}, {subject} tuition in {min} min. Note today's 2 main points.",
+     "Tuition in {min} min. 2 min recap of the last topic.",
+     "{subject} class in {min} min - keep notes and register ready."
+    ]
+   }
+  },
+  "tuition_done": {
+   "hi": {
+    "any": [
+     "{name}, aaj ki class poori. Achha padhaya 👏",
+     "Tuition done. Ab 10 min aaram, phir apni padhai.",
+     "{subject} class khatam - shabaash. Paani pee lijiye."
+    ]
+   },
+   "en": {
+    "any": [
+     "{name}, class done. Well taught 👏",
+     "Tuition done. 10 min rest, then your own study.",
+     "{subject} class over - well done. Have some water."
+    ]
+   }
+  },
+  "revision_due": {
+   "hi": {
+    "dost": [
+     "{name}, {subject} - {unit} ka revision due hai. 20 min me ho jayega!",
+     "Revision time: {subject}, {unit}. Ek baar dohra lete hain?",
+     "{unit} ({subject}) yaad pakka karna hai - chhota sa revision?"
+    ],
+    "didi_bhaiya": [
+     "{name}, {subject} ka {unit} dohra lijiye, bhoolne se pehle.",
+     "Aaram se 20 min: {subject} - {unit}.",
+     "{unit} ka revision aaj kar lijiye, exam me aasaan lagega."
+    ],
+    "teacher": [
+     "{name}, {subject} - {unit}: pehle khud se yaad kijiye, phir notes se milaiye.",
+     "Revision due: {subject}, {unit}. 3 sawaal khud se poochhiye.",
+     "{unit} ({subject}): important points + 2 PYQ - aaj ka revision."
+    ]
+   },
+   "en": {
+    "dost": [
+     "{name}, {subject} - {unit} revision is due. 20 min will do it!",
+     "Revision time: {subject}, {unit}. Shall we go over it once?",
+     "Lock in {unit} ({subject}) - a quick revision?"
+    ],
+    "didi_bhaiya": [
+     "{name}, revise {unit} of {subject} before it fades.",
+     "A calm 20 min: {subject} - {unit}.",
+     "Revise {unit} today, it'll feel easier in the exam."
+    ],
+    "teacher": [
+     "{name}, {subject} - {unit}: recall it yourself first, then check your notes.",
+     "Revision due: {subject}, {unit}. Ask yourself 3 questions.",
+     "{unit} ({subject}): key points + 2 PYQs - today's revision."
+    ]
+   }
+  },
+  "water_break_60": {
+   "hi": {
+    "dost": [
+     "{persona}: {name}, 1 ghanta ho gaya phone pe 📱 Thoda uthiye, paani pi lijiye aur aankhon ko aaram dijiye 💧",
+     "{min} min se screen pe hain. Ek glass paani aur 2 minute ki walk?",
+     "Phone break! Paani piyiye, khidki se bahar dekhiye, phir wapas."
+    ],
+    "didi_bhaiya": [
+     "{persona}: {name}, 1 ghanta ho gaya phone pe 📱 Thoda uthiye, paani pi lijiye aur aankhon ko aaram dijiye 💧",
+     "{name}, kaafi der se phone haath me hai. Ek glass paani le lijiye, aankhein band karke 20 second aaram.",
+     "Ek chhota break banta hai - paani, thoda stretch, phir jo karna ho."
+    ],
+    "teacher": [
+     "{persona}: {name}, 1 ghanta screen ho gaya. Uthiye, paani pijiye, 20 feet door 20 second dekhiye 💧",
+     "{min} min lagatar screen. 2 minute ka break dimaag ko fresh karta hai.",
+     "Screen break: paani ({water} / {target}) aur thoda chalna."
+    ]
+   },
+   "en": {
+    "dost": [
+     "{persona}: {name}, an hour on the phone 📱 Stand up, have some water and rest your eyes 💧",
+     "{min} min on screen. A glass of water and a 2-minute walk?",
+     "Phone break! Drink water, look outside, then back."
+    ],
+    "didi_bhaiya": [
+     "{persona}: {name}, an hour on the phone 📱 Please stand up, drink some water and rest your eyes 💧",
+     "{name}, the phone has been in your hand a while. A glass of water, and close your eyes for 20 seconds.",
+     "You've earned a small break - water, a stretch, then carry on."
+    ],
+    "teacher": [
+     "{persona}: {name}, one hour of screen. Stand up, drink water, look 20 feet away for 20 seconds 💧",
+     "{min} min of screen in a row. A 2-minute break refreshes the mind.",
+     "Screen break: water ({water} / {target}) and a short walk."
+    ]
+   }
+  },
+  "meal_due_nashta": {
+   "hi": {
+    "dost": [
+     "Good morning {name}! Nashta kar liya aapne? 🍳",
+     "Nashte ka time! Kuch halka sa kha lijiye, din achha jaayega.",
+     "Subah ka nashta = din ki energy. Ho gaya?"
+    ],
+    "didi_bhaiya": [
+     "Good morning {name}! Nashta kar liya aapne? 🍳",
+     "{name}, khaali pet din shuru mat kijiye - thoda nashta kar lijiye.",
+     "Nashta ho gaya? Ek tap me log kar dijiye 🍳"
+    ],
+    "teacher": [
+     "Good morning {name}. Nashte ke baad dimaag zyada focus karta hai 🍳",
+     "Nashta kar lijiye, phir pehla study slot.",
+     "Subah ka nashta zaroori hai - ho gaya ho to log kar dijiye."
+    ]
+   },
+   "en": {
+    "dost": [
+     "Good morning {name}! Had your breakfast? 🍳",
+     "Breakfast time! Something light makes the day better.",
+     "Morning breakfast = the day's energy. Done?"
+    ],
+    "didi_bhaiya": [
+     "Good morning {name}! Have you had breakfast? 🍳",
+     "{name}, please don't start the day on an empty stomach - have a little breakfast.",
+     "Breakfast done? Log it in one tap 🍳"
+    ],
+    "teacher": [
+     "Good morning {name}. The mind focuses better after breakfast 🍳",
+     "Have breakfast, then the first study slot.",
+     "Breakfast matters - log it once it's done."
+    ]
+   }
+  },
+  "meal_due_dopahar": {
+   "hi": {
+    "dost": [
+     "{name}, dopahar ka khana ho gaya? 🍛",
+     "Lunch time! Thoda break lekar aaram se khaiye.",
+     "Dopahar ka khana kha liya? Ek tap me log kar dijiye."
+    ],
+    "didi_bhaiya": [
+     "{name}, lunch kar lijiye, kaam baad me bhi ho jayega 🍛",
+     "Dopahar ho gayi - khana time pe kha lijiye.",
+     "Khana kha liya aapne? Thoda aaram bhi kar lijiye."
+    ],
+    "teacher": [
+     "{name}, lunch ke baad ka study slot halka rakhiye 🍛",
+     "Dopahar ka khana: energy ke liye zaroori. Ho gaya ho to log kijiye.",
+     "Lunch break - phir 10 min walk, phir padhai."
+    ]
+   },
+   "en": {
+    "dost": [
+     "{name}, had lunch? 🍛",
+     "Lunch time! Take a break and eat calmly.",
+     "Had your lunch? Log it in one tap."
+    ],
+    "didi_bhaiya": [
+     "{name}, please have lunch, the work can wait a little 🍛",
+     "It's afternoon - eat on time.",
+     "Have you eaten? Rest a little too."
+    ],
+    "teacher": [
+     "{name}, keep the post-lunch study slot light 🍛",
+     "Lunch keeps your energy up. Log it once done.",
+     "Lunch break - then a 10 min walk, then study."
+    ]
+   }
+  },
+  "meal_due_raat": {
+   "hi": {
+    "dost": [
+     "{name}, raat ka khana ho gaya? 🍽️",
+     "Dinner time! Phone side me, khana aaram se.",
+     "Raat ka khana kha liya? Log kar dijiye, din ka hisaab poora."
+    ],
+    "didi_bhaiya": [
+     "{name}, raat ka khana kha lijiye, bahut der mat kijiye 🍽️",
+     "Dinner ho gaya? Khane ke baad thoda tahal lijiye.",
+     "Khana time pe - phir achhi neend aayegi."
+    ],
+    "teacher": [
+     "{name}, sone se 2 ghante pehle dinner achha rehta hai 🍽️",
+     "Raat ka khana kar lijiye, phir halka revision.",
+     "Dinner ho gaya ho to log kar dijiye."
+    ]
+   },
+   "en": {
+    "dost": [
+     "{name}, had dinner? 🍽️",
+     "Dinner time! Phone aside, eat calmly.",
+     "Had your dinner? Log it and today's log is complete."
+    ],
+    "didi_bhaiya": [
+     "{name}, please have dinner, don't leave it too late 🍽️",
+     "Dinner done? A short walk after eating helps.",
+     "Eating on time helps you sleep well."
+    ],
+    "teacher": [
+     "{name}, dinner about 2 hours before bed works well 🍽️",
+     "Have dinner, then a light revision.",
+     "Log your dinner once it's done."
+    ]
+   }
+  },
+  "focus_block": {
+   "hi": {
+    "any": [
+     "{persona}: abhi focus time hai, {min} min baaki ⏳ {app} thodi der baad.",
+     "Focus chal raha hai ⏳ {min} min aur, phir break.",
+     "{name}, padhai ka time hai. {app} baad me, abhi {min} min ⏳"
+    ]
+   },
+   "en": {
+    "any": [
+     "{persona}: focus time now, {min} min left ⏳ {app} a bit later.",
+     "Focus is on ⏳ {min} more min, then a break.",
+     "{name}, study time. {app} later, {min} min now ⏳"
+    ]
+   }
+  },
+  "limit_80": {
+   "hi": {
+    "any": [
+     "{persona}: {app} ka aaj ka limit lagbhag poora - {left} bache.",
+     "{name}, {app} pe {used} ho gaye, limit {limit}. Thoda dhyan rakhiye 🙂",
+     "{app}: {left} aur. Phir aaj ke liye bas."
+    ]
+   },
+   "en": {
+    "any": [
+     "{persona}: today's {app} limit is nearly done - {left} left.",
+     "{name}, {used} on {app}, limit {limit}. Easy now 🙂",
+     "{app}: {left} more. Then that is it for today."
+    ]
+   }
+  },
+  "limit_hit": {
+   "hi": {
+    "any": [
+     "{persona}: {app} ka aaj ka limit ({limit}) poora 🙏 Kal phir.",
+     "{name}, {app} ke liye aaj itna hi ({limit}). Ab kuch apna karein?",
+     "{app} ka limit poora. Bahut zaroori ho to \"5 min aur\" ({extras_left} bache)."
+    ]
+   },
+   "en": {
+    "any": [
+     "{persona}: today's {app} limit ({limit}) is done 🙏 See you tomorrow.",
+     "{name}, that is all for {app} today ({limit}). Something of your own now?",
+     "{app} limit done. If it is really needed: \"5 more min\" ({extras_left} left)."
+    ]
+   }
+  },
+  "bedtime_winddown": {
+   "hi": {
+    "any": [
+     "{persona}: {min} min me sone ka time ({bed}). Phone dheere dheere side me 🌙",
+     "{name}, {bed} pe sona hai - ab screen halki kar lijiye 🌙",
+     "Sone ki taiyaari: alarm {wake} ka, phone door 🌙"
+    ]
+   },
+   "en": {
+    "any": [
+     "{persona}: bedtime in {min} min ({bed}). Slowly put the phone aside 🌙",
+     "{name}, bed at {bed} - dim the screen now 🌙",
+     "Getting ready for sleep: alarm for {wake}, phone away 🌙"
+    ]
+   }
+  },
+  "bedtime_late": {
+   "hi": {
+    "any": [
+     "{persona}: {bed} ka time nikal gaya ({late}). Ab so jaiye, kal fresh 🌙",
+     "{name}, raat ho gayi hai. Phone rakh dijiye, neend zaroori hai 🌙",
+     "Bedtime se {late} late. Bas aaj ke liye itna 🌙"
+    ]
+   },
+   "en": {
+    "any": [
+     "{persona}: {bed} has passed ({late}). Time to sleep, fresh tomorrow 🌙",
+     "{name}, it is late. Put the phone down, sleep matters 🌙",
+     "{late} past bedtime. That is enough for today 🌙"
+    ]
+   }
+  },
+  "wake_suggest": {
+   "hi": {
+    "any": [
+     "{persona}: {hours} ki neend ke liye alarm {wake} ka laga lijiye ⏰",
+     "{name}, abhi so jayein to {wake} pe uthna theek rahega ({hours}).",
+     "Alarm {wake} - poori {hours} neend 🌙"
+    ]
+   },
+   "en": {
+    "any": [
+     "{persona}: for {hours} of sleep, set an alarm for {wake} ⏰",
+     "{name}, sleeping now means {wake} is a good wake-up ({hours}).",
+     "Alarm {wake} - a full {hours} of sleep 🌙"
+    ]
+   }
+  },
+  "planner_block_start": {
+   "hi": {
+    "any": [
+     "{persona}: {start} - {what} ka time ({min} min).",
+     "{name}, plan ke hisaab se ab: {what} ({start}-{end}).",
+     "Agla block: {what}, {min} min. Chaliye!"
+    ]
+   },
+   "en": {
+    "any": [
+     "{persona}: {start} - time for {what} ({min} min).",
+     "{name}, as planned, now: {what} ({start}-{end}).",
+     "Next block: {what}, {min} min. Let us go!"
+    ]
+   }
+  },
+  "todo_carry": {
+   "hi": {
+    "any": [
+     "{persona}: kal ke {n} kaam baaki hain. Aaj ki list me daal doon?",
+     "{name}, {n} purane kaam aaj kar lein?",
+     "Kal se {n} kaam bache hain - aaj ke plan me?"
+    ]
+   },
+   "en": {
+    "any": [
+     "{persona}: {n} tasks left from yesterday. Add them to today's list?",
+     "{name}, do the {n} old tasks today?",
+     "{n} tasks carried over - into today's plan?"
+    ]
+   }
+  },
+  "mood_checkin": {
+   "hi": {
+    "any": [
+     "{persona}: abhi mood kaisa hai? Ek tap, bas.",
+     "{name}, aaj ka din kaisa laga? Ek emoji chun lijiye.",
+     "Mood check-in: ek tap 🙂"
+    ]
+   },
+   "en": {
+    "any": [
+     "{persona}: how is your mood right now? One tap.",
+     "{name}, how did today feel? Pick one emoji.",
+     "Mood check-in: one tap 🙂"
+    ]
+   }
+  },
+  "mood_care": {
+   "hi": {
+    "calm": [
+     "{persona}: kuch din se mann thoda low lag raha hai. Ye theek hai, aisa hota hai. Kisi apne se baat kijiye. Baat karni ho to Tele-MANAS {helpline} (free, 24x7).",
+     "{name}, kuch din se mood low hai. Aap {g:akeli|akele} nahi hain - kisi bharosemand se baat karna madad karta hai. Tele-MANAS {helpline} (free, 24x7)."
+    ]
+   },
+   "en": {
+    "calm": [
+     "{persona}: your mood has been low for a few days. That is okay, it happens. Talk to someone close. If you want to talk: Tele-MANAS {helpline} (free, 24x7).",
+     "{name}, your mood has been low for some days. You are not alone - talking to someone you trust helps. Tele-MANAS {helpline} (free, 24x7)."
+    ]
+   }
+  },
+  "flashcards_due": {
+   "hi": {
+    "any": [
+     "{persona}: aaj ke {n} flashcards baaki hain - bas 5 min 🧠",
+     "{name}, {n} cards revise kar lein? Yaad pakki hogi.",
+     "Flashcards: {n} baaki. Chhota sa revision?"
+    ]
+   },
+   "en": {
+    "any": [
+     "{persona}: {n} flashcards due today - just 5 min 🧠",
+     "{name}, revise {n} cards? It will stick.",
+     "Flashcards: {n} due. A quick revision?"
+    ]
+   }
+  },
+  "weekly_report_ready": {
+   "hi": {
+    "any": [
+     "{persona}: hafte ka report card ready - grade {grade} ✨",
+     "{name}, is hafte ka hisaab aa gaya: {grade} ({score}). Dekhiye!",
+     "Report card ready ({grade}). Agle hafte ke 3 goal bhi."
+    ]
+   },
+   "en": {
+    "any": [
+     "{persona}: the weekly report card is ready - grade {grade} ✨",
+     "{name}, this week's result is in: {grade} ({score}). Have a look!",
+     "Report card ready ({grade}). Plus 3 goals for next week."
+    ]
+   }
+  },
+  "badge_earned": {
+   "hi": {
+    "any": [
+     "{persona}: naya badge - {badge}! 🏅",
+     "{name}, badhai ho: {badge} 🏅 {line}",
+     "Badge mila: {badge}. Mehnat dikh rahi hai 🏅"
+    ]
+   },
+   "en": {
+    "any": [
+     "{persona}: new badge - {badge}! 🏅",
+     "{name}, congrats: {badge} 🏅 {line}",
+     "Badge earned: {badge}. The effort shows 🏅"
+    ]
+   }
+  },
+  "daily_story_ready": {
+   "hi": {
+    "any": [
+     "{persona}: kal ki kahani ready hai - 30 second me dekh lijiye 📖",
+     "{name}, good morning! Kal kaisa raha, ek nazar dekhiye ✨",
+     "Aapki kal ki kahani aa gayi - swipe karke dekhiye 📖"
+    ]
+   },
+   "en": {
+    "any": [
+     "{persona}: yesterday's story is ready - take 30 seconds 📖",
+     "{name}, good morning! See how yesterday went ✨",
+     "Your story of yesterday is here - swipe through 📖"
+    ]
+   }
+  },
+  "music_study_tip": {
+   "hi": {
+    "any": [
+     "{persona}: {tip}",
+     "{name}, ek baat dikhi: {tip}",
+     "Aapke data se: {tip}"
+    ]
+   },
+   "en": {
+    "any": [
+     "{persona}: {tip}",
+     "{name}, something we noticed: {tip}",
+     "From your data: {tip}"
+    ]
+   }
+  },
+  "meal_due_shaam": {
+   "hi": {
+    "any": [
+     "{name}, shaam ka halka nashta? 🍎",
+     "Shaam ka snack ho gaya? Log kar dijiye.",
+     "Thoda kuch kha lijiye - fruit, chana, chai 🍎"
+    ]
+   },
+   "en": {
+    "any": [
+     "{name}, an evening snack? 🍎",
+     "Evening snack done? Log it.",
+     "Have a little something - fruit, chana, tea 🍎"
+    ]
+   }
+  }
+ },
+ "plain": {
+  "water_due": {
+   "hi": [
+    "Paani: aaj {water} / {target}.",
+    "Paani peene ka time."
+   ],
+   "en": [
+    "Water: {water} of {target} today.",
+    "Time to drink some water."
+   ]
+  },
+  "meal_missing": {
+   "hi": [
+    "{meal} abhi log nahi hua.",
+    "Khana log karna baaki hai."
+   ],
+   "en": [
+    "{meal} is not logged yet.",
+    "A meal is not logged yet."
+   ]
+  },
+  "study_done": {
+   "hi": [
+    "{min} min padhai ho gayi.",
+    "Padhai session poora hua."
+   ],
+   "en": [
+    "{min} min of study done.",
+    "Study session complete."
+   ]
+  },
+  "study_due": {
+   "hi": [
+    "Padhai: aaj {done} / {target}.",
+    "Padhai ka time."
+   ],
+   "en": [
+    "Study: {done} / {target} today.",
+    "Study time."
+   ]
+  },
+  "study_recap": {
+   "hi": [
+    "Aaj padhai: {study}.",
+    "Aaj ka padhai hisaab ready hai."
+   ],
+   "en": [
+    "Study today: {study}.",
+    "Today's study summary is ready."
+   ]
+  },
+  "break_time": {
+   "hi": [
+    "{min} min ho gaye - break ka time.",
+    "Break ka time."
+   ],
+   "en": [
+    "{min} min done - time for a break.",
+    "Time for a break."
+   ]
+  },
+  "distraction_limit": {
+   "hi": [
+    "{app}: aaj {min} min (limit).",
+    "Distraction limit aa gayi."
+   ],
+   "en": [
+    "{app}: {min} min today (limit).",
+    "Distraction limit reached."
+   ]
+  },
+  "late_night": {
+   "hi": [
+    "{time} ho gaye - sone ka time.",
+    "Sone ka time."
+   ],
+   "en": [
+    "It's {time} - time to sleep.",
+    "Time to sleep."
+   ]
+  },
+  "streak": {
+   "hi": [
+    "Streak: {days} din.",
+    "Streak jaari hai."
+   ],
+   "en": [
+    "Streak: {days} days.",
+    "Your streak continues."
+   ]
+  },
+  "goal_hit": {
+   "hi": [
+    "Goal poora: {goal}.",
+    "Goal poora hua."
+   ],
+   "en": [
+    "Goal reached: {goal}.",
+    "Goal reached."
+   ]
+  },
+  "mock_test_logged": {
+   "hi": [
+    "Mock test: {score}/{total}.",
+    "Mock test log ho gaya."
+   ],
+   "en": [
+    "Mock test: {score}/{total}.",
+    "Mock test logged."
+   ]
+  },
+  "exam_countdown": {
+   "hi": [
+    "{paper}: {days_left} din baaki.",
+    "Agle paper ka countdown app me dekhiye."
+   ],
+   "en": [
+    "{paper}: {days_left} days left.",
+    "See the next paper countdown in the app."
+   ]
+  },
+  "morning_greet": {
+   "hi": [
+    "Good morning."
+   ],
+   "en": [
+    "Good morning."
+   ]
+  },
+  "morning_motivation": {
+   "hi": [
+    "Aaj ka din shuru."
+   ],
+   "en": [
+    "The day begins."
+   ]
+  },
+  "morning_target": {
+   "hi": [
+    "Aaj ka plan: {plan}.",
+    "Aaj ka plan app me dekhiye."
+   ],
+   "en": [
+    "Today's plan: {plan}.",
+    "See today's plan in the app."
+   ]
+  },
+  "morning_plan": {
+   "hi": [
+    "Aaj ka plan: {plan}.",
+    "Good morning. Aaj ka plan app me dekhiye."
+   ],
+   "en": [
+    "Today's plan: {plan}.",
+    "Good morning. See today's plan in the app."
+   ]
+  },
+  "night_summary": {
+   "hi": [
+    "Aaj: padhai {study}, steps {steps}.",
+    "Aaj ka hisaab ready hai."
+   ],
+   "en": [
+    "Today: study {study}, steps {steps}.",
+    "Today's summary is ready."
+   ]
+  },
+  "github_streak": {
+   "hi": [
+    "GitHub streak: {days} din.",
+    "Coding streak jaari hai."
+   ],
+   "en": [
+    "GitHub streak: {days} days.",
+    "Coding streak continues."
+   ]
+  },
+  "custom_tracker_due": {
+   "hi": [
+    "{tracker}: {done}/{target}.",
+    "Tracker update baaki hai."
+   ],
+   "en": [
+    "{tracker}: {done}/{target}.",
+    "A tracker update is pending."
+   ]
+  },
+  "setup_problem": {
+   "hi": [
+    "Setup check: {what}.",
+    "Ek setting check karni hai (Setup page)."
+   ],
+   "en": [
+    "Setup check: {what}.",
+    "One setting needs a look (Setup page)."
+   ]
+  },
+  "update_available": {
+   "hi": [
+    "Naya version: {version}.",
+    "Naya update available hai."
+   ],
+   "en": [
+    "New version: {version}.",
+    "An update is available."
+   ]
+  },
+  "pedometer_status": {
+   "hi": [
+    "Steps aaj: {steps}.",
+    "Step counter status badla hai."
+   ],
+   "en": [
+    "Steps today: {steps}.",
+    "Step counter status changed."
+   ]
+  },
+  "safety_alert": {
+   "hi": [
+    "Suraksha check: {app}. Settings me dekh lijiye.",
+    "Suraksha check: phone me ek badlaav dikha. Settings me dekh lijiye."
+   ],
+   "en": [
+    "Safety check: {app}. Please look in Settings.",
+    "Safety check: a change was noticed on the phone. Please look in Settings."
+   ]
+  },
+  "paper_tomorrow": {
+   "hi": [
+    "Kal paper: {paper} ({time}).",
+    "Kal paper hai."
+   ],
+   "en": [
+    "Paper tomorrow: {paper} ({time}).",
+    "Paper tomorrow."
+   ]
+  },
+  "paper_soon": {
+   "hi": [
+    "{paper}: {time} baje.",
+    "Paper jaldi hai."
+   ],
+   "en": [
+    "{paper} at {time}.",
+    "Paper soon."
+   ]
+  },
+  "paper_feedback": {
+   "hi": [
+    "{paper} kaisa gaya? (1-5)",
+    "Paper kaisa gaya? (1-5)"
+   ],
+   "en": [
+    "How did {paper} go? (1-5)",
+    "How did the paper go? (1-5)"
+   ]
+  },
+  "tuition_soon": {
+   "hi": [
+    "Tuition {min} min me.",
+    "Tuition jaldi hai."
+   ],
+   "en": [
+    "Tuition in {min} min.",
+    "Tuition soon."
+   ]
+  },
+  "tuition_done": {
+   "hi": [
+    "Tuition ho gayi.",
+    "Class poori hui."
+   ],
+   "en": [
+    "Tuition done.",
+    "Class complete."
+   ]
+  },
+  "revision_due": {
+   "hi": [
+    "Revision: {subject} - {unit}.",
+    "Revision due hai."
+   ],
+   "en": [
+    "Revision: {subject} - {unit}.",
+    "Revision is due."
+   ]
+  },
+  "water_break_60": {
+   "hi": [
+    "Screen {min} min - paani aur aankhon ka break.",
+    "Paani aur aankhon ka break."
+   ],
+   "en": [
+    "{min} min on screen - water and eye break.",
+    "Water and eye break."
+   ]
+  },
+  "meal_due_nashta": {
+   "hi": [
+    "Nashte ka time."
+   ],
+   "en": [
+    "Breakfast time."
+   ]
+  },
+  "meal_due_dopahar": {
+   "hi": [
+    "Dopahar ke khane ka time."
+   ],
+   "en": [
+    "Lunch time."
+   ]
+  },
+  "meal_due_raat": {
+   "hi": [
+    "Raat ke khane ka time."
+   ],
+   "en": [
+    "Dinner time."
+   ]
+  },
+  "focus_block": {
+   "hi": [
+    "Abhi focus time hai, {min} min baaki.",
+    "Abhi focus time hai."
+   ],
+   "en": [
+    "Focus time now, {min} min left.",
+    "Focus time now."
+   ]
+  },
+  "limit_80": {
+   "hi": [
+    "{app}: {left} bache (limit {limit}).",
+    "App limit paas hai."
+   ],
+   "en": [
+    "{app}: {left} left (limit {limit}).",
+    "App limit is close."
+   ]
+  },
+  "limit_hit": {
+   "hi": [
+    "{app} ka aaj ka limit ({limit}) poora.",
+    "Aaj ka app limit poora."
+   ],
+   "en": [
+    "Today's {app} limit ({limit}) is done.",
+    "Today's app limit is done."
+   ]
+  },
+  "bedtime_winddown": {
+   "hi": [
+    "{min} min me sone ka time ({bed}).",
+    "Sone ka time paas hai."
+   ],
+   "en": [
+    "Bedtime in {min} min ({bed}).",
+    "Bedtime is near."
+   ]
+  },
+  "bedtime_late": {
+   "hi": [
+    "Bedtime ({bed}) se {late} late.",
+    "Sone ka time ho gaya."
+   ],
+   "en": [
+    "{late} past bedtime ({bed}).",
+    "Time to sleep."
+   ]
+  },
+  "wake_suggest": {
+   "hi": [
+    "Alarm {wake} ({hours} neend).",
+    "Alarm lagana mat bhooliye."
+   ],
+   "en": [
+    "Alarm {wake} ({hours} of sleep).",
+    "Do not forget the alarm."
+   ]
+  },
+  "planner_block_start": {
+   "hi": [
+    "{start}: {what} ({min} min).",
+    "Plan ka agla block shuru."
+   ],
+   "en": [
+    "{start}: {what} ({min} min).",
+    "Next plan block starts."
+   ]
+  },
+  "todo_carry": {
+   "hi": [
+    "Kal ke {n} kaam baaki hain.",
+    "Kal ke kuch kaam baaki hain."
+   ],
+   "en": [
+    "{n} tasks left from yesterday.",
+    "Some tasks are left from yesterday."
+   ]
+  },
+  "mood_checkin": {
+   "hi": [
+    "Abhi mood kaisa hai? Ek tap."
+   ],
+   "en": [
+    "How is your mood? One tap."
+   ]
+  },
+  "mood_care": {
+   "hi": [
+    "Kuch din se mood low hai. Kisi apne se baat kijiye. Tele-MANAS {helpline} (free, 24x7).",
+    "Kuch din se mood low hai. Kisi apne se baat kijiye."
+   ],
+   "en": [
+    "Your mood has been low for some days. Talk to someone close. Tele-MANAS {helpline} (free, 24x7).",
+    "Your mood has been low for some days. Talk to someone close."
+   ]
+  },
+  "flashcards_due": {
+   "hi": [
+    "Aaj ke {n} flashcards baaki.",
+    "Flashcards baaki hain."
+   ],
+   "en": [
+    "{n} flashcards due today.",
+    "Flashcards are due."
+   ]
+  },
+  "weekly_report_ready": {
+   "hi": [
+    "Hafte ka report card: {grade}.",
+    "Hafte ka report card ready."
+   ],
+   "en": [
+    "Weekly report card: {grade}.",
+    "Weekly report card ready."
+   ]
+  },
+  "badge_earned": {
+   "hi": [
+    "Naya badge: {badge}.",
+    "Naya badge mila."
+   ],
+   "en": [
+    "New badge: {badge}.",
+    "New badge earned."
+   ]
+  },
+  "daily_story_ready": {
+   "hi": [
+    "Kal ki kahani ready hai."
+   ],
+   "en": [
+    "Yesterday's story is ready."
+   ]
+  },
+  "music_study_tip": {
+   "hi": [
+    "{tip}",
+    "Music aur padhai ka ek pattern dikha."
+   ],
+   "en": [
+    "{tip}",
+    "A music and study pattern was noticed."
+   ]
+  },
+  "meal_due_shaam": {
+   "hi": [
+    "Shaam ke snack ka time."
+   ],
+   "en": [
+    "Evening snack time."
+   ]
+  }
+ }
+}

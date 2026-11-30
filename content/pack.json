@@ -1,0 +1,69 @@
+{
+ "schema": "lakshya-public/content-pack/v1",
+ "version": 2,
+ "min_app_version": "1.5.0",
+ "created": "2026-12-01",
+ "key_id": "dc417ae47fbe511d",
+ "parts": [
+  {
+   "name": "yt_channels",
+   "file": "yt_channels.json",
+   "sha256": "d2bcddff1130f165dd8ff3cbfe8e4ffaadf6d6e00a7927b5615e89cb1c57a570",
+   "bytes": 3827
+  },
+  {
+   "name": "persona_lines",
+   "file": "persona_lines.json",
+   "sha256": "47471dafcc7e1bd235f0faff8157864697afa6cf54a3ec13743a69bac6a4d017",
+   "bytes": 77528
+  },
+  {
+   "name": "goal_templates",
+   "file": "goal_templates.json",
+   "sha256": "ef603313df03e5a86af171f2186ab949f1bbd5ed937e1887792e12202c1262aa",
+   "bytes": 61171
+  },
+  {
+   "name": "syllabus_diploma_cs",
+   "file": "syllabus_diploma_cs.json",
+   "sha256": "a017fb643157d4056c7a4b006a0ff31e2da0aa36b5b928a3aba1cc5794104fdb",
+   "bytes": 13248
+  },
+  {
+   "name": "syllabus_bte_delhi_ce",
+   "file": "syllabus_bte_delhi_ce.json",
+   "sha256": "ca97a314b258b602a7f87bf9cb24372156e1c6250358eb0cd04428a29df0ee7e",
+   "bytes": 20515
+  },
+  {
+   "name": "syllabus_govt",
+   "file": "syllabus_govt.json",
+   "sha256": "383663b9c10e200386f1552a08e50f0b96096c40728e7001aaf2a57c3e22f027",
+   "bytes": 10419
+  },
+  {
+   "name": "safety_indicators",
+   "file": "safety_indicators.tsv",
+   "sha256": "aee27d398053c1916a16fce3dedb19dc1ac460dabbf20929df598dfb4973729d",
+   "bytes": 28561
+  },
+  {
+   "name": "focus_music",
+   "file": "focus_music.json",
+   "sha256": "634ce9836b3b7e1fa42093ccdfe90b4d49ffbd367cea0ef8eb4774fe9f9357e4",
+   "bytes": 3468
+  },
+  {
+   "name": "tips",
+   "file": "tips.json",
+   "sha256": "b85ed7d3c10349a278443113ff352b602e0b05257dacf93b6bdd362e29720f67",
+   "bytes": 2419
+  },
+  {
+   "name": "story_lines",
+   "file": "story_lines.json",
+   "sha256": "70aeee548d6d2e3b5ae42f97642acdfe97d76558a4271e6479fca418cd257b37",
+   "bytes": 1815
+  }
+ ]
+}

@@ -1,0 +1,3196 @@
+{
+ "schema": "lakshya-public/goal-templates/v1",
+ "about": "Generic goal templates for Lakshya Public. Numbers are starting suggestions; everything is editable in the app. Level checks use metrics the app measures (tracker:<id>:days7 = days in the last 7 that hit the tracker's daily target).",
+ "templates": [
+  {
+   "id": "fitness",
+   "track": "fitness",
+   "group": "general",
+   "title": {
+    "hi": "Fitness",
+    "en": "Fitness"
+   },
+   "about": {
+    "hi": "Roz chalna, thoda workout, achhi neend aur paani. Koi medical problem ho to pehle doctor se poochh lo.",
+    "en": "Daily walking, a little workout, good sleep and water. If you have a medical condition, ask a doctor first."
+   },
+   "daily": {
+    "steps": 7000,
+    "sleep_min": 450,
+    "water_ml": 2500,
+    "screen_min": 240
+   },
+   "trackers": [
+    {
+     "id": "workout",
+     "label": {
+      "hi": "Workout",
+      "en": "Workout"
+     },
+     "unit": {
+      "hi": "min",
+      "en": "min"
+     },
+     "daily": 20
+    }
+   ],
+   "levels": [
+    {
+     "n": 1,
+     "name": {
+      "hi": "Shuruaat",
+      "en": "Start"
+     },
+     "checks": [
+      {
+       "metric": "steps_avg7",
+       "op": ">=",
+       "target": 4000
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 6.5
+      },
+      {
+       "metric": "tracker:workout:days7",
+       "op": ">=",
+       "target": 2
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": {
+      "hi": "Aadat",
+      "en": "Habit"
+     },
+     "checks": [
+      {
+       "metric": "steps_avg7",
+       "op": ">=",
+       "target": 5500
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 6.5
+      },
+      {
+       "metric": "tracker:workout:days7",
+       "op": ">=",
+       "target": 3
+      },
+      {
+       "metric": "water_l_avg7",
+       "op": ">=",
+       "target": 1.8
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": {
+      "hi": "Raftaar",
+      "en": "Momentum"
+     },
+     "checks": [
+      {
+       "metric": "steps_avg7",
+       "op": ">=",
+       "target": 7000
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 7
+      },
+      {
+       "metric": "tracker:workout:days7",
+       "op": ">=",
+       "target": 4
+      },
+      {
+       "metric": "water_l_avg7",
+       "op": ">=",
+       "target": 2
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": {
+      "hi": "Pakka",
+      "en": "Solid"
+     },
+     "checks": [
+      {
+       "metric": "steps_avg7",
+       "op": ">=",
+       "target": 8500
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 7
+      },
+      {
+       "metric": "tracker:workout:days7",
+       "op": ">=",
+       "target": 5
+      },
+      {
+       "metric": "water_l_avg7",
+       "op": ">=",
+       "target": 2.3
+      },
+      {
+       "metric": "screen_h_avg7",
+       "op": "<=",
+       "target": 4
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": {
+      "hi": "Lakshya",
+      "en": "Goal"
+     },
+     "checks": [
+      {
+       "metric": "steps_avg7",
+       "op": ">=",
+       "target": 10000
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 7.5
+      },
+      {
+       "metric": "tracker:workout:days7",
+       "op": ">=",
+       "target": 5
+      },
+      {
+       "metric": "water_l_avg7",
+       "op": ">=",
+       "target": 2.5
+      },
+      {
+       "metric": "screen_h_avg7",
+       "op": "<=",
+       "target": 3.5
+      },
+      {
+       "metric": "streak_days",
+       "op": ">=",
+       "target": 30
+      }
+     ]
+    }
+   ],
+   "weekly": [
+    {
+     "day": "mon",
+     "hi": "30 min walk + 15 min strength",
+     "en": "30 min walk + 15 min strength"
+    },
+    {
+     "day": "tue",
+     "hi": "Walk + stretching",
+     "en": "Walk + stretching"
+    },
+    {
+     "day": "wed",
+     "hi": "Strength 20 min (squats, push-ups, plank)",
+     "en": "Strength 20 min (squats, push-ups, plank)"
+    },
+    {
+     "day": "thu",
+     "hi": "Walk / cycling 30 min",
+     "en": "Walk / cycling 30 min"
+    },
+    {
+     "day": "fri",
+     "hi": "Strength + core",
+     "en": "Strength + core"
+    },
+    {
+     "day": "sat",
+     "hi": "Lamba walk ya koi khel",
+     "en": "Long walk or a sport"
+    },
+    {
+     "day": "sun",
+     "hi": "Aaram + hafte ka hisaab",
+     "en": "Rest + weekly review"
+    }
+   ],
+   "topics": [
+    {
+     "t": "Walk routine",
+     "h": 6
+    },
+    {
+     "t": "Strength basics",
+     "h": 8
+    },
+    {
+     "t": "Stretching",
+     "h": 4
+    },
+    {
+     "t": "Neend routine",
+     "h": 4
+    },
+    {
+     "t": "Khana + paani",
+     "h": 4
+    }
+   ]
+  },
+  {
+   "id": "padhai",
+   "track": "studies",
+   "group": "general",
+   "title": {
+    "hi": "Padhai (school / college)",
+    "en": "Studies (school / college)"
+   },
+   "about": {
+    "hi": "Roz ka padhai block, revision ki aadat aur practice. Subjects apne hisaab se badlo.",
+    "en": "A daily study block, a revision habit and practice. Change the subjects to yours."
+   },
+   "daily": {
+    "study_min_day": 120,
+    "steps": 6000,
+    "sleep_min": 450,
+    "water_ml": 2000,
+    "screen_min": 240
+   },
+   "trackers": [
+    {
+     "id": "revision",
+     "label": {
+      "hi": "Revision",
+      "en": "Revision"
+     },
+     "unit": {
+      "hi": "min",
+      "en": "min"
+     },
+     "daily": 20
+    }
+   ],
+   "levels": [
+    {
+     "n": 1,
+     "name": {
+      "hi": "Shuruaat",
+      "en": "Start"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 10
+      },
+      {
+       "metric": "focus_days7",
+       "op": ">=",
+       "target": 3
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 1
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": {
+      "hi": "Aadat",
+      "en": "Habit"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 25
+      },
+      {
+       "metric": "focus_days7",
+       "op": ">=",
+       "target": 4
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 2
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 6.5
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": {
+      "hi": "Raftaar",
+      "en": "Momentum"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 50
+      },
+      {
+       "metric": "focus_days7",
+       "op": ">=",
+       "target": 5
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 3
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 6.5
+      },
+      {
+       "metric": "tracker:revision:days7",
+       "op": ">=",
+       "target": 3
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": {
+      "hi": "Pakka",
+      "en": "Solid"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 90
+      },
+      {
+       "metric": "focus_days7",
+       "op": ">=",
+       "target": 5
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 4
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 7
+      },
+      {
+       "metric": "practice_total",
+       "op": ">=",
+       "target": 30
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": {
+      "hi": "Lakshya",
+      "en": "Goal"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 150
+      },
+      {
+       "metric": "focus_days7",
+       "op": ">=",
+       "target": 6
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 6
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 7
+      },
+      {
+       "metric": "practice_total",
+       "op": ">=",
+       "target": 60
+      },
+      {
+       "metric": "screen_h_avg7",
+       "op": "<=",
+       "target": 4
+      }
+     ]
+    }
+   ],
+   "weekly": [
+    {
+     "day": "mon",
+     "hi": "Padhai block + 10 min revision",
+     "en": "Study block + 10 min revision"
+    },
+    {
+     "day": "tue",
+     "hi": "Padhai block + 10 min revision",
+     "en": "Study block + 10 min revision"
+    },
+    {
+     "day": "wed",
+     "hi": "Padhai block + practice sawaal",
+     "en": "Study block + practice questions"
+    },
+    {
+     "day": "thu",
+     "hi": "Padhai block + 10 min revision",
+     "en": "Study block + 10 min revision"
+    },
+    {
+     "day": "fri",
+     "hi": "Padhai block + practice sawaal",
+     "en": "Study block + practice questions"
+    },
+    {
+     "day": "sat",
+     "hi": "Past paper / practice set",
+     "en": "Past paper / practice set"
+    },
+    {
+     "day": "sun",
+     "hi": "Hafte ka revision + agle hafte ka plan",
+     "en": "Weekly revision + next week's plan"
+    }
+   ],
+   "topics": [
+    {
+     "t": "Syllabus list banao",
+     "h": 2
+    },
+    {
+     "t": "Subject 1",
+     "h": 20
+    },
+    {
+     "t": "Subject 2",
+     "h": 20
+    },
+    {
+     "t": "Subject 3",
+     "h": 20
+    },
+    {
+     "t": "Revision",
+     "h": 15
+    },
+    {
+     "t": "Past papers",
+     "h": 12
+    }
+   ]
+  },
+  {
+   "id": "detox",
+   "track": "detox",
+   "group": "general",
+   "title": {
+    "hi": "Digital detox",
+    "en": "Digital detox"
+   },
+   "about": {
+    "hi": "Screen time dheere dheere kam, phone-free samay zyada, neend behtar. Koi pressure nahi, bas chhote kadam.",
+    "en": "Screen time down step by step, more phone-free time, better sleep. No pressure, just small steps."
+   },
+   "daily": {
+    "screen_min": 180,
+    "sleep_min": 450,
+    "steps": 6000,
+    "water_ml": 2000
+   },
+   "trackers": [
+    {
+     "id": "phone_free",
+     "label": {
+      "hi": "Phone-free ghanta",
+      "en": "Phone-free hour"
+     },
+     "unit": {
+      "hi": "ghanta",
+      "en": "hour"
+     },
+     "daily": 1
+    }
+   ],
+   "levels": [
+    {
+     "n": 1,
+     "name": {
+      "hi": "Shuruaat",
+      "en": "Start"
+     },
+     "checks": [
+      {
+       "metric": "screen_h_avg7",
+       "op": "<=",
+       "target": 6
+      },
+      {
+       "metric": "tracker:phone_free:days7",
+       "op": ">=",
+       "target": 2
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 6.5
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": {
+      "hi": "Aadat",
+      "en": "Habit"
+     },
+     "checks": [
+      {
+       "metric": "screen_h_avg7",
+       "op": "<=",
+       "target": 5
+      },
+      {
+       "metric": "tracker:phone_free:days7",
+       "op": ">=",
+       "target": 3
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 6.5
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": {
+      "hi": "Raftaar",
+      "en": "Momentum"
+     },
+     "checks": [
+      {
+       "metric": "screen_h_avg7",
+       "op": "<=",
+       "target": 4
+      },
+      {
+       "metric": "tracker:phone_free:days7",
+       "op": ">=",
+       "target": 4
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 7
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": {
+      "hi": "Pakka",
+      "en": "Solid"
+     },
+     "checks": [
+      {
+       "metric": "screen_h_avg7",
+       "op": "<=",
+       "target": 3
+      },
+      {
+       "metric": "tracker:phone_free:days7",
+       "op": ">=",
+       "target": 5
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 7
+      },
+      {
+       "metric": "steps_avg7",
+       "op": ">=",
+       "target": 5000
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": {
+      "hi": "Lakshya",
+      "en": "Goal"
+     },
+     "checks": [
+      {
+       "metric": "screen_h_avg7",
+       "op": "<=",
+       "target": 2.5
+      },
+      {
+       "metric": "tracker:phone_free:days7",
+       "op": ">=",
+       "target": 6
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 7.5
+      },
+      {
+       "metric": "steps_avg7",
+       "op": ">=",
+       "target": 6000
+      },
+      {
+       "metric": "streak_days",
+       "op": ">=",
+       "target": 21
+      }
+     ]
+    }
+   ],
+   "weekly": [
+    {
+     "day": "mon",
+     "hi": "Notifications saaf karo (sirf zaroori on)",
+     "en": "Clean up notifications (only important ones on)"
+    },
+    {
+     "day": "tue",
+     "hi": "Subah ka pehla 1 ghanta phone-free",
+     "en": "First hour of the morning phone-free"
+    },
+    {
+     "day": "wed",
+     "hi": "Distraction apps ki limit set karo",
+     "en": "Set limits for distraction apps"
+    },
+    {
+     "day": "thu",
+     "hi": "Khane ke time phone door",
+     "en": "Phone away during meals"
+    },
+    {
+     "day": "fri",
+     "hi": "Raat 10 ke baad screen kam",
+     "en": "Less screen after 10 pm"
+    },
+    {
+     "day": "sat",
+     "hi": "Bahar jao / hobby 1 ghanta",
+     "en": "Go outside / hobby for 1 hour"
+    },
+    {
+     "day": "sun",
+     "hi": "Hafte ka screen hisaab dekho",
+     "en": "Look at the week's screen summary"
+    }
+   ],
+   "topics": [
+    {
+     "t": "Phone-free subah",
+     "h": 4
+    },
+    {
+     "t": "Notifications saaf",
+     "h": 1
+    },
+    {
+     "t": "Distraction apps limit",
+     "h": 2
+    },
+    {
+     "t": "Raat ka routine",
+     "h": 4
+    },
+    {
+     "t": "Naya hobby",
+     "h": 10
+    }
+   ]
+  },
+  {
+   "id": "career_sde",
+   "track": "tech",
+   "group": "general",
+   "title": {
+    "hi": "Career: Software developer (SDE)",
+    "en": "Career: Software developer (SDE)"
+   },
+   "about": {
+    "hi": "DSA practice, CS basics, ek achha project, phir applications. Ek language pakki karo.",
+    "en": "DSA practice, CS basics, one good project, then applications. Master one language."
+   },
+   "daily": {
+    "study_min_day": 120,
+    "sleep_min": 420,
+    "steps": 6000,
+    "water_ml": 2000,
+    "screen_min": 300
+   },
+   "trackers": [
+    {
+     "id": "dsa",
+     "label": {
+      "hi": "DSA problems",
+      "en": "DSA problems"
+     },
+     "unit": {
+      "hi": "problems",
+      "en": "problems"
+     },
+     "daily": 2
+    }
+   ],
+   "levels": [
+    {
+     "n": 1,
+     "name": {
+      "hi": "Shuruaat",
+      "en": "Start"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 15
+      },
+      {
+       "metric": "practice_total",
+       "op": ">=",
+       "target": 15
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 2
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": {
+      "hi": "Aadat",
+      "en": "Habit"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 40
+      },
+      {
+       "metric": "practice_total",
+       "op": ">=",
+       "target": 50
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 5
+      },
+      {
+       "metric": "tracker:dsa:days7",
+       "op": ">=",
+       "target": 3
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": {
+      "hi": "Raftaar",
+      "en": "Momentum"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 80
+      },
+      {
+       "metric": "practice_total",
+       "op": ">=",
+       "target": 120
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 9
+      },
+      {
+       "metric": "tracker:dsa:days7",
+       "op": ">=",
+       "target": 4
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 6.5
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": {
+      "hi": "Pakka",
+      "en": "Solid"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 140
+      },
+      {
+       "metric": "practice_total",
+       "op": ">=",
+       "target": 200
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 14
+      },
+      {
+       "metric": "applications",
+       "op": ">=",
+       "target": 10
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 7
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": {
+      "hi": "Lakshya",
+      "en": "Goal"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 220
+      },
+      {
+       "metric": "practice_total",
+       "op": ">=",
+       "target": 300
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 18
+      },
+      {
+       "metric": "applications",
+       "op": ">=",
+       "target": 30
+      },
+      {
+       "metric": "interviews",
+       "op": ">=",
+       "target": 3
+      }
+     ]
+    }
+   ],
+   "weekly": [
+    {
+     "day": "mon",
+     "hi": "2 DSA problems + 1 CS topic",
+     "en": "2 DSA problems + 1 CS topic"
+    },
+    {
+     "day": "tue",
+     "hi": "2 DSA problems + 1 CS topic",
+     "en": "2 DSA problems + 1 CS topic"
+    },
+    {
+     "day": "wed",
+     "hi": "2 DSA problems + project 1 ghanta",
+     "en": "2 DSA problems + project 1 hour"
+    },
+    {
+     "day": "thu",
+     "hi": "2 DSA problems + 1 CS topic",
+     "en": "2 DSA problems + 1 CS topic"
+    },
+    {
+     "day": "fri",
+     "hi": "2 DSA problems + project 1 ghanta",
+     "en": "2 DSA problems + project 1 hour"
+    },
+    {
+     "day": "sat",
+     "hi": "Project pe 2 ghante",
+     "en": "2 hours on the project"
+    },
+    {
+     "day": "sun",
+     "hi": "Revision + 1 mock interview / contest",
+     "en": "Revision + 1 mock interview / contest"
+    }
+   ],
+   "topics": [
+    {
+     "t": "One language well (syntax, OOP, standard library)",
+     "h": 12
+    },
+    {
+     "t": "Complexity (Big-O)",
+     "h": 3
+    },
+    {
+     "t": "Arrays and strings",
+     "h": 8
+    },
+    {
+     "t": "Hashing",
+     "h": 5
+    },
+    {
+     "t": "Two pointers and sliding window",
+     "h": 6
+    },
+    {
+     "t": "Recursion and backtracking",
+     "h": 8
+    },
+    {
+     "t": "Linked list",
+     "h": 5
+    },
+    {
+     "t": "Stack and queue",
+     "h": 5
+    },
+    {
+     "t": "Binary search",
+     "h": 5
+    },
+    {
+     "t": "Trees and BST",
+     "h": 10
+    },
+    {
+     "t": "Heaps",
+     "h": 4
+    },
+    {
+     "t": "Graphs (BFS, DFS)",
+     "h": 10
+    },
+    {
+     "t": "Dynamic programming basics",
+     "h": 12
+    },
+    {
+     "t": "SQL and DBMS",
+     "h": 8
+    },
+    {
+     "t": "OS basics",
+     "h": 6
+    },
+    {
+     "t": "Computer networks basics",
+     "h": 6
+    },
+    {
+     "t": "Git and GitHub",
+     "h": 3
+    },
+    {
+     "t": "One full project",
+     "h": 25
+    },
+    {
+     "t": "Resume + mock interviews",
+     "h": 6
+    }
+   ]
+  },
+  {
+   "id": "diploma_cs",
+   "track": "studies",
+   "group": "diploma",
+   "title": {
+    "hi": "Diploma CS / Computer Engg (generic, polytechnic)",
+    "en": "Diploma CS / Computer Engg (generic, polytechnic)"
+   },
+   "about": {
+    "hi": "Semester-wise generic outline: C, DS, DBMS, OS, CN, Web, OOP, Digital, CO, SE, Maths.",
+    "en": "Semester-wise generic outline: C, DS, DBMS, OS, CN, Web, OOP, Digital, CO, SE, Maths."
+   },
+   "note": {
+    "hi": "Generic hai, apne board ka syllabus check karo.",
+    "en": "Generic - check your own board's syllabus."
+   },
+   "daily": {
+    "study_min_day": 150,
+    "sleep_min": 450,
+    "steps": 5000,
+    "water_ml": 2000,
+    "screen_min": 240
+   },
+   "trackers": [
+    {
+     "id": "programs",
+     "label": {
+      "hi": "Programs likhe",
+      "en": "Programs written"
+     },
+     "unit": {
+      "hi": "programs",
+      "en": "programs"
+     },
+     "daily": 2
+    }
+   ],
+   "syllabus": "syllabus_diploma_cs.json",
+   "levels": [
+    {
+     "n": 1,
+     "name": {
+      "hi": "Shuruaat",
+      "en": "Start"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 15
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 5
+      },
+      {
+       "metric": "tracker:programs:days7",
+       "op": ">=",
+       "target": 3
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": {
+      "hi": "Aadat",
+      "en": "Habit"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 40
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 15
+      },
+      {
+       "metric": "practice_total",
+       "op": ">=",
+       "target": 20
+      },
+      {
+       "metric": "tracker:programs:days7",
+       "op": ">=",
+       "target": 3
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": {
+      "hi": "Raftaar",
+      "en": "Momentum"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 80
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 30
+      },
+      {
+       "metric": "practice_total",
+       "op": ">=",
+       "target": 50
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 6.5
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": {
+      "hi": "Pakka",
+      "en": "Solid"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 130
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 50
+      },
+      {
+       "metric": "practice_total",
+       "op": ">=",
+       "target": 90
+      },
+      {
+       "metric": "mock_tests",
+       "op": ">=",
+       "target": 2
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 6.5
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": {
+      "hi": "Lakshya",
+      "en": "Goal"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 200
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 70
+      },
+      {
+       "metric": "practice_total",
+       "op": ">=",
+       "target": 140
+      },
+      {
+       "metric": "mock_tests",
+       "op": ">=",
+       "target": 5
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 7
+      }
+     ]
+    }
+   ],
+   "weekly": [
+    {
+     "day": "mon",
+     "hi": "Theory subject 1 ghanta + 2 programs",
+     "en": "Theory subject 1 hour + 2 programs"
+    },
+    {
+     "day": "tue",
+     "hi": "Maths / numericals 1 ghanta + revision",
+     "en": "Maths / numericals 1 hour + revision"
+    },
+    {
+     "day": "wed",
+     "hi": "Theory subject + practical file update",
+     "en": "Theory subject + practical file update"
+    },
+    {
+     "day": "thu",
+     "hi": "Programming subject: 2-3 programs",
+     "en": "Programming subject: 2-3 programs"
+    },
+    {
+     "day": "fri",
+     "hi": "Theory subject + chhote notes",
+     "en": "Theory subject + short notes"
+    },
+    {
+     "day": "sat",
+     "hi": "Pichhle saal ka 1 paper (PYQ)",
+     "en": "1 previous year paper (PYQ)"
+    },
+    {
+     "day": "sun",
+     "hi": "Hafte ka revision + agle hafte ka plan",
+     "en": "Weekly revision + next week's plan"
+    }
+   ]
+  },
+  {
+   "id": "bte_delhi_ce_final",
+   "track": "studies",
+   "group": "diploma",
+   "default": true,
+   "exam_mode": true,
+   "title": {
+    "hi": "BTE Delhi - Diploma Computer Engg (final year)",
+    "en": "BTE Delhi - Diploma Computer Engg (final year)"
+   },
+   "about": {
+    "hi": "5th sem exam mode pehle: har paper ka countdown, revision slots, PYQ tracker, neend protected. Exams ke baad: 6th sem + major project + internship + aage ka rasta (LEET / govt job / IT job).",
+    "en": "5th sem exam mode first: per-paper countdown, revision slots, PYQ tracker, protected sleep. After exams: 6th sem + major project + internship + next path (LEET / govt job / IT job)."
+   },
+   "note": {
+    "hi": "Subjects verify karo: purane official BTE Delhi scheme se liye gaye hain, revised scheme me alag ho sakte hain. Apne subjects edit kar lo. Date sheet khud daalo.",
+    "en": "Verify the subjects: taken from an older official BTE Delhi scheme, the revised scheme may differ. Edit your subjects. Enter the date sheet yourself."
+   },
+   "daily": {
+    "study_min_day": 240,
+    "sleep_min": 450,
+    "steps": 4000,
+    "water_ml": 2000,
+    "screen_min": 180
+   },
+   "trackers": [
+    {
+     "id": "pyq",
+     "label": {
+      "hi": "PYQ solved",
+      "en": "PYQ solved"
+     },
+     "unit": {
+      "hi": "paper / sawaal",
+      "en": "papers / questions"
+     },
+     "daily": 1
+    },
+    {
+     "id": "practical",
+     "label": {
+      "hi": "Practical / viva prep",
+      "en": "Practical / viva prep"
+     },
+     "unit": {
+      "hi": "min",
+      "en": "min"
+     },
+     "daily": 20
+    }
+   ],
+   "syllabus": "syllabus_bte_delhi_ce.json",
+   "semesters": [
+    5
+   ],
+   "levels": [
+    {
+     "n": 1,
+     "name": {
+      "hi": "Exam ready",
+      "en": "Exam ready"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 15
+      },
+      {
+       "metric": "tracker:pyq:days7",
+       "op": ">=",
+       "target": 2
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 6.5
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": {
+      "hi": "Revision pakka",
+      "en": "Revision solid"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 40
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 8
+      },
+      {
+       "metric": "tracker:pyq:days7",
+       "op": ">=",
+       "target": 3
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 6.5
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": {
+      "hi": "Project shuru",
+      "en": "Project started"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 70
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 16
+      },
+      {
+       "metric": "pyq_total",
+       "op": ">=",
+       "target": 10
+      },
+      {
+       "metric": "milestones_done",
+       "op": ">=",
+       "target": 2
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 7
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": {
+      "hi": "Final year pakka",
+      "en": "Final year solid"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 110
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 24
+      },
+      {
+       "metric": "milestones_done",
+       "op": ">=",
+       "target": 5
+      },
+      {
+       "metric": "practice_total",
+       "op": ">=",
+       "target": 30
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 7
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": {
+      "hi": "Diploma + aage",
+      "en": "Diploma + next"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 160
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 30
+      },
+      {
+       "metric": "milestones_done",
+       "op": ">=",
+       "target": 10
+      },
+      {
+       "metric": "applications",
+       "op": ">=",
+       "target": 3
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 7
+      }
+     ]
+    }
+   ],
+   "weekly": [
+    {
+     "day": "mon",
+     "hi": "Agla paper: important units revise + 1 PYQ",
+     "en": "Next paper: revise key units + 1 PYQ"
+    },
+    {
+     "day": "tue",
+     "hi": "Agla paper: diagrams / definitions sheet + practical file",
+     "en": "Next paper: diagrams / definitions sheet + practical file"
+    },
+    {
+     "day": "wed",
+     "hi": "Doosra paper: units revise + 1 PYQ",
+     "en": "Second paper: revise units + 1 PYQ"
+    },
+    {
+     "day": "thu",
+     "hi": "Weak unit dobara + viva sawaal",
+     "en": "Weak unit again + viva questions"
+    },
+    {
+     "day": "fri",
+     "hi": "PYQ time laga ke (3 ghante paper jaisa)",
+     "en": "Timed PYQ (like a real paper)"
+    },
+    {
+     "day": "sat",
+     "hi": "Galtiyan dekho + short notes",
+     "en": "Go over mistakes + short notes"
+    },
+    {
+     "day": "sun",
+     "hi": "Halka revision + aaram + agle hafte ki date sheet dekho",
+     "en": "Light revision + rest + check next week's date sheet"
+    }
+   ]
+  },
+  {
+   "id": "govt_ssc",
+   "track": "govt",
+   "group": "govt",
+   "family": "ssc",
+   "exams": [
+    "SSC CGL",
+    "SSC CHSL"
+   ],
+   "title": {
+    "hi": "Govt exam: SSC (CGL / CHSL)",
+    "en": "Govt exam: SSC (CGL / CHSL)"
+   },
+   "about": {
+    "hi": "Quant, Reasoning, English, GK / current affairs, computer basics. Roz sawaal + hafte me mock.",
+    "en": "Quant, reasoning, English, GK / current affairs, computer basics. Daily questions + weekly mock."
+   },
+   "note": {
+    "hi": "Exam pattern, eligibility aur dates badalte rehte hain - official notification check karo. (CGL ke liye graduation chahiye hoti hai.)",
+    "en": "Pattern, eligibility and dates change - check the official notification. (CGL needs graduation.)"
+   },
+   "daily": {
+    "study_min_day": 180,
+    "questions_day": 60,
+    "sleep_min": 420,
+    "steps": 5000,
+    "water_ml": 2000,
+    "screen_min": 240
+   },
+   "trackers": [
+    {
+     "id": "questions",
+     "label": {
+      "hi": "Roz ke sawaal",
+      "en": "Daily questions"
+     },
+     "unit": {
+      "hi": "sawaal",
+      "en": "questions"
+     },
+     "daily": 60
+    },
+    {
+     "id": "current_affairs",
+     "label": {
+      "hi": "Current affairs",
+      "en": "Current affairs"
+     },
+     "unit": {
+      "hi": "min",
+      "en": "min"
+     },
+     "daily": 20
+    }
+   ],
+   "syllabus": "syllabus_govt.json",
+   "levels": [
+    {
+     "n": 1,
+     "name": {
+      "hi": "Shuruaat",
+      "en": "Start"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 15
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 5
+      },
+      {
+       "metric": "tracker:questions:days7",
+       "op": ">=",
+       "target": 3
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": {
+      "hi": "Aadat",
+      "en": "Habit"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 40
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 15
+      },
+      {
+       "metric": "mock_tests",
+       "op": ">=",
+       "target": 2
+      },
+      {
+       "metric": "tracker:questions:days7",
+       "op": ">=",
+       "target": 4
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": {
+      "hi": "Raftaar",
+      "en": "Momentum"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 90
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 30
+      },
+      {
+       "metric": "mock_tests",
+       "op": ">=",
+       "target": 6
+      },
+      {
+       "metric": "questions_total",
+       "op": ">=",
+       "target": 2000
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 6.5
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": {
+      "hi": "Pakka",
+      "en": "Solid"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 150
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 42
+      },
+      {
+       "metric": "mock_tests",
+       "op": ">=",
+       "target": 12
+      },
+      {
+       "metric": "questions_total",
+       "op": ">=",
+       "target": 4000
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 6.5
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": {
+      "hi": "Lakshya",
+      "en": "Goal"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 230
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 50
+      },
+      {
+       "metric": "mock_tests",
+       "op": ">=",
+       "target": 20
+      },
+      {
+       "metric": "mock_avg_pct",
+       "op": ">=",
+       "target": 60
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 7
+      }
+     ]
+    }
+   ],
+   "weekly": [
+    {
+     "day": "mon",
+     "hi": "Quant 1.5 ghante + 30 sawaal",
+     "en": "Quant 1.5 hours + 30 questions"
+    },
+    {
+     "day": "tue",
+     "hi": "Reasoning 1.5 ghante + 30 sawaal",
+     "en": "Reasoning 1.5 hours + 30 questions"
+    },
+    {
+     "day": "wed",
+     "hi": "English 1 ghanta + 20 naye words",
+     "en": "English 1 hour + 20 new words"
+    },
+    {
+     "day": "thu",
+     "hi": "GK / GS 1 ghanta + current affairs",
+     "en": "GK / GS 1 hour + current affairs"
+    },
+    {
+     "day": "fri",
+     "hi": "Quant + reasoning mixed practice",
+     "en": "Quant + reasoning mixed practice"
+    },
+    {
+     "day": "sat",
+     "hi": "Sectional test + galtiyon ka analysis",
+     "en": "Sectional test + mistake analysis"
+    },
+    {
+     "day": "sun",
+     "hi": "Full mock test + analysis",
+     "en": "Full mock test + analysis"
+    }
+   ]
+  },
+  {
+   "id": "govt_bank",
+   "track": "govt",
+   "group": "govt",
+   "family": "bank",
+   "exams": [
+    "IBPS PO",
+    "IBPS Clerk",
+    "SBI PO",
+    "SBI Clerk"
+   ],
+   "title": {
+    "hi": "Govt exam: Banking (IBPS / SBI PO, Clerk)",
+    "en": "Govt exam: Banking (IBPS / SBI PO, Clerk)"
+   },
+   "about": {
+    "hi": "Quant (DI, series), Reasoning (puzzles, seating), English, banking awareness, computer. Speed + accuracy.",
+    "en": "Quant (DI, series), reasoning (puzzles, seating), English, banking awareness, computer. Speed + accuracy."
+   },
+   "note": {
+    "hi": "Exam pattern, eligibility aur dates badalte rehte hain - official notification check karo.",
+    "en": "Pattern, eligibility and dates change - check the official notification."
+   },
+   "daily": {
+    "study_min_day": 180,
+    "questions_day": 80,
+    "sleep_min": 420,
+    "steps": 5000,
+    "water_ml": 2000,
+    "screen_min": 240
+   },
+   "trackers": [
+    {
+     "id": "questions",
+     "label": {
+      "hi": "Roz ke sawaal",
+      "en": "Daily questions"
+     },
+     "unit": {
+      "hi": "sawaal",
+      "en": "questions"
+     },
+     "daily": 80
+    },
+    {
+     "id": "puzzles",
+     "label": {
+      "hi": "Puzzle sets",
+      "en": "Puzzle sets"
+     },
+     "unit": {
+      "hi": "sets",
+      "en": "sets"
+     },
+     "daily": 2
+    }
+   ],
+   "syllabus": "syllabus_govt.json",
+   "levels": [
+    {
+     "n": 1,
+     "name": {
+      "hi": "Shuruaat",
+      "en": "Start"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 15
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 5
+      },
+      {
+       "metric": "tracker:questions:days7",
+       "op": ">=",
+       "target": 3
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": {
+      "hi": "Aadat",
+      "en": "Habit"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 40
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 15
+      },
+      {
+       "metric": "mock_tests",
+       "op": ">=",
+       "target": 2
+      },
+      {
+       "metric": "tracker:puzzles:days7",
+       "op": ">=",
+       "target": 3
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": {
+      "hi": "Raftaar",
+      "en": "Momentum"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 90
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 30
+      },
+      {
+       "metric": "mock_tests",
+       "op": ">=",
+       "target": 8
+      },
+      {
+       "metric": "tracker:puzzles:days7",
+       "op": ">=",
+       "target": 4
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 6.5
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": {
+      "hi": "Pakka",
+      "en": "Solid"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 150
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 42
+      },
+      {
+       "metric": "mock_tests",
+       "op": ">=",
+       "target": 15
+      },
+      {
+       "metric": "questions_total",
+       "op": ">=",
+       "target": 5000
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 6.5
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": {
+      "hi": "Lakshya",
+      "en": "Goal"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 230
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 52
+      },
+      {
+       "metric": "mock_tests",
+       "op": ">=",
+       "target": 25
+      },
+      {
+       "metric": "mock_avg_pct",
+       "op": ">=",
+       "target": 60
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 7
+      }
+     ]
+    }
+   ],
+   "weekly": [
+    {
+     "day": "mon",
+     "hi": "DI + arithmetic 1.5 ghante",
+     "en": "DI + arithmetic 1.5 hours"
+    },
+    {
+     "day": "tue",
+     "hi": "Puzzles + seating 2 sets",
+     "en": "Puzzles + seating 2 sets"
+    },
+    {
+     "day": "wed",
+     "hi": "English: RC + cloze + error",
+     "en": "English: RC + cloze + errors"
+    },
+    {
+     "day": "thu",
+     "hi": "Banking awareness + current affairs",
+     "en": "Banking awareness + current affairs"
+    },
+    {
+     "day": "fri",
+     "hi": "Series, quadratic, inequality - speed practice",
+     "en": "Series, quadratics, inequality - speed practice"
+    },
+    {
+     "day": "sat",
+     "hi": "Sectional tests + computer awareness",
+     "en": "Sectional tests + computer awareness"
+    },
+    {
+     "day": "sun",
+     "hi": "Full mock + analysis",
+     "en": "Full mock + analysis"
+    }
+   ]
+  },
+  {
+   "id": "govt_railway",
+   "track": "govt",
+   "group": "govt",
+   "family": "railway",
+   "exams": [
+    "RRB NTPC",
+    "RRB Group D"
+   ],
+   "title": {
+    "hi": "Govt exam: Railway (RRB NTPC / Group D)",
+    "en": "Govt exam: Railway (RRB NTPC / Group D)"
+   },
+   "about": {
+    "hi": "Maths, reasoning, general awareness, general science. Roz sawaal + PYQ.",
+    "en": "Maths, reasoning, general awareness, general science. Daily questions + PYQs."
+   },
+   "note": {
+    "hi": "Exam pattern, eligibility aur dates badalte rehte hain - official notification check karo.",
+    "en": "Pattern, eligibility and dates change - check the official notification."
+   },
+   "daily": {
+    "study_min_day": 180,
+    "questions_day": 60,
+    "sleep_min": 420,
+    "steps": 5000,
+    "water_ml": 2000,
+    "screen_min": 240
+   },
+   "trackers": [
+    {
+     "id": "questions",
+     "label": {
+      "hi": "Roz ke sawaal",
+      "en": "Daily questions"
+     },
+     "unit": {
+      "hi": "sawaal",
+      "en": "questions"
+     },
+     "daily": 60
+    }
+   ],
+   "syllabus": "syllabus_govt.json",
+   "levels": [
+    {
+     "n": 1,
+     "name": {
+      "hi": "Shuruaat",
+      "en": "Start"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 15
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 5
+      },
+      {
+       "metric": "tracker:questions:days7",
+       "op": ">=",
+       "target": 3
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": {
+      "hi": "Aadat",
+      "en": "Habit"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 40
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 12
+      },
+      {
+       "metric": "mock_tests",
+       "op": ">=",
+       "target": 2
+      },
+      {
+       "metric": "tracker:questions:days7",
+       "op": ">=",
+       "target": 4
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": {
+      "hi": "Raftaar",
+      "en": "Momentum"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 90
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 20
+      },
+      {
+       "metric": "mock_tests",
+       "op": ">=",
+       "target": 6
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 6.5
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": {
+      "hi": "Pakka",
+      "en": "Solid"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 150
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 28
+      },
+      {
+       "metric": "mock_tests",
+       "op": ">=",
+       "target": 12
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 6.5
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": {
+      "hi": "Lakshya",
+      "en": "Goal"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 220
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 34
+      },
+      {
+       "metric": "mock_tests",
+       "op": ">=",
+       "target": 20
+      },
+      {
+       "metric": "mock_avg_pct",
+       "op": ">=",
+       "target": 60
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 7
+      }
+     ]
+    }
+   ],
+   "weekly": [
+    {
+     "day": "mon",
+     "hi": "Maths 1.5 ghante + 30 sawaal",
+     "en": "Maths 1.5 hours + 30 questions"
+    },
+    {
+     "day": "tue",
+     "hi": "Reasoning 1.5 ghante + 30 sawaal",
+     "en": "Reasoning 1.5 hours + 30 questions"
+    },
+    {
+     "day": "wed",
+     "hi": "General science (physics / chemistry)",
+     "en": "General science (physics / chemistry)"
+    },
+    {
+     "day": "thu",
+     "hi": "GK + current affairs",
+     "en": "GK + current affairs"
+    },
+    {
+     "day": "fri",
+     "hi": "General science (biology) + maths mix",
+     "en": "General science (biology) + maths mix"
+    },
+    {
+     "day": "sat",
+     "hi": "PYQ set + galtiyon ka analysis",
+     "en": "PYQ set + mistake analysis"
+    },
+    {
+     "day": "sun",
+     "hi": "Full mock + analysis",
+     "en": "Full mock + analysis"
+    }
+   ]
+  },
+  {
+   "id": "govt_state_psc",
+   "track": "govt",
+   "group": "govt",
+   "family": "psc",
+   "exams": [
+    "State PSC (generic)"
+   ],
+   "title": {
+    "hi": "Govt exam: State PSC (generic)",
+    "en": "Govt exam: State PSC (generic)"
+   },
+   "about": {
+    "hi": "GS (history, polity, geography, economy, science), apne state ka GK, current affairs, aptitude aur mains answer writing.",
+    "en": "GS (history, polity, geography, economy, science), your state's GK, current affairs, aptitude and mains answer writing."
+   },
+   "note": {
+    "hi": "Har state PSC ka pattern alag hota hai aur badalta rehta hai - apne state ki official notification check karo.",
+    "en": "Every state PSC has its own pattern and it changes - check your state's official notification."
+   },
+   "daily": {
+    "study_min_day": 240,
+    "questions_day": 40,
+    "sleep_min": 420,
+    "steps": 5000,
+    "water_ml": 2000,
+    "screen_min": 240
+   },
+   "trackers": [
+    {
+     "id": "current_affairs",
+     "label": {
+      "hi": "Current affairs",
+      "en": "Current affairs"
+     },
+     "unit": {
+      "hi": "min",
+      "en": "min"
+     },
+     "daily": 30
+    },
+    {
+     "id": "answers",
+     "label": {
+      "hi": "Answer writing",
+      "en": "Answer writing"
+     },
+     "unit": {
+      "hi": "answers",
+      "en": "answers"
+     },
+     "daily": 2
+    }
+   ],
+   "syllabus": "syllabus_govt.json",
+   "levels": [
+    {
+     "n": 1,
+     "name": {
+      "hi": "Shuruaat",
+      "en": "Start"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 20
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 4
+      },
+      {
+       "metric": "tracker:current_affairs:days7",
+       "op": ">=",
+       "target": 4
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": {
+      "hi": "Aadat",
+      "en": "Habit"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 60
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 12
+      },
+      {
+       "metric": "tracker:current_affairs:days7",
+       "op": ">=",
+       "target": 5
+      },
+      {
+       "metric": "mock_tests",
+       "op": ">=",
+       "target": 1
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": {
+      "hi": "Raftaar",
+      "en": "Momentum"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 140
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 20
+      },
+      {
+       "metric": "mock_tests",
+       "op": ">=",
+       "target": 5
+      },
+      {
+       "metric": "tracker:answers:days7",
+       "op": ">=",
+       "target": 3
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 6.5
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": {
+      "hi": "Pakka",
+      "en": "Solid"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 250
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 28
+      },
+      {
+       "metric": "mock_tests",
+       "op": ">=",
+       "target": 12
+      },
+      {
+       "metric": "tracker:answers:days7",
+       "op": ">=",
+       "target": 4
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 6.5
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": {
+      "hi": "Lakshya",
+      "en": "Goal"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 400
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 36
+      },
+      {
+       "metric": "mock_tests",
+       "op": ">=",
+       "target": 20
+      },
+      {
+       "metric": "tracker:answers:days7",
+       "op": ">=",
+       "target": 5
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 7
+      }
+     ]
+    }
+   ],
+   "weekly": [
+    {
+     "day": "mon",
+     "hi": "History + 2 answers",
+     "en": "History + 2 answers"
+    },
+    {
+     "day": "tue",
+     "hi": "Polity + current affairs",
+     "en": "Polity + current affairs"
+    },
+    {
+     "day": "wed",
+     "hi": "Geography + state GK",
+     "en": "Geography + state GK"
+    },
+    {
+     "day": "thu",
+     "hi": "Economy + 2 answers",
+     "en": "Economy + 2 answers"
+    },
+    {
+     "day": "fri",
+     "hi": "Science + aptitude practice",
+     "en": "Science + aptitude practice"
+    },
+    {
+     "day": "sat",
+     "hi": "Prelims mock / PYQ + analysis",
+     "en": "Prelims mock / PYQ + analysis"
+    },
+    {
+     "day": "sun",
+     "hi": "Essay + hafte ka revision",
+     "en": "Essay + weekly revision"
+    }
+   ]
+  },
+  {
+   "id": "after_leet",
+   "track": "studies",
+   "group": "after_diploma",
+   "title": {
+    "hi": "Diploma ke baad: Lateral entry B.Tech (Delhi LEET)",
+    "en": "After diploma: Lateral entry B.Tech (Delhi LEET)"
+   },
+   "about": {
+    "hi": "Diploma ke baad B.Tech 2nd year me lateral entry. Delhi me jaise GGSIPU ka lateral entry test aur DTU / NSUT / IGDTUW ka Delhi LEET. Diploma maths + CS core + PYQ.",
+    "en": "Lateral entry into B.Tech 2nd year after the diploma. In Delhi, e.g. GGSIPU's lateral-entry test and the Delhi LEET of DTU / NSUT / IGDTUW. Diploma maths + CS core + PYQs."
+   },
+   "note": {
+    "hi": "Kaun sa exam kaun conduct karta hai, eligibility (diploma marks), syllabus aur dates har saal badal sakte hain - official notification check karo.",
+    "en": "Which body conducts which exam, eligibility (diploma marks), syllabus and dates can change every year - check the official notification."
+   },
+   "daily": {
+    "study_min_day": 150,
+    "sleep_min": 450,
+    "steps": 5000,
+    "water_ml": 2000,
+    "screen_min": 240
+   },
+   "trackers": [
+    {
+     "id": "pyq",
+     "label": {
+      "hi": "PYQ solved",
+      "en": "PYQ solved"
+     },
+     "unit": {
+      "hi": "sawaal",
+      "en": "questions"
+     },
+     "daily": 20
+    }
+   ],
+   "levels": [
+    {
+     "n": 1,
+     "name": {
+      "hi": "Notification + plan",
+      "en": "Notification + plan"
+     },
+     "checks": [
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 1
+      },
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 10
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": {
+      "hi": "Basics",
+      "en": "Basics"
+     },
+     "checks": [
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 2
+      },
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 35
+      },
+      {
+       "metric": "tracker:pyq:days7",
+       "op": ">=",
+       "target": 3
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": {
+      "hi": "Practice",
+      "en": "Practice"
+     },
+     "checks": [
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 4
+      },
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 70
+      },
+      {
+       "metric": "practice_total",
+       "op": ">=",
+       "target": 20
+      },
+      {
+       "metric": "pyq_total",
+       "op": ">=",
+       "target": 200
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": {
+      "hi": "Mocks",
+      "en": "Mocks"
+     },
+     "checks": [
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 5
+      },
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 110
+      },
+      {
+       "metric": "mock_tests",
+       "op": ">=",
+       "target": 5
+      },
+      {
+       "metric": "sleep_h_avg7",
+       "op": ">=",
+       "target": 6.5
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": {
+      "hi": "Exam ready",
+      "en": "Exam ready"
+     },
+     "checks": [
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 7
+      },
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 150
+      },
+      {
+       "metric": "mock_tests",
+       "op": ">=",
+       "target": 10
+      },
+      {
+       "metric": "applications",
+       "op": ">=",
+       "target": 1
+      }
+     ]
+    }
+   ],
+   "weekly": [
+    {
+     "day": "mon",
+     "hi": "Maths 1.5 ghante + 20 sawaal",
+     "en": "Maths 1.5 hours + 20 questions"
+    },
+    {
+     "day": "tue",
+     "hi": "CS core: C / DS",
+     "en": "CS core: C / DS"
+    },
+    {
+     "day": "wed",
+     "hi": "CS core: DBMS / OS",
+     "en": "CS core: DBMS / OS"
+    },
+    {
+     "day": "thu",
+     "hi": "Maths + CN",
+     "en": "Maths + CN"
+    },
+    {
+     "day": "fri",
+     "hi": "Aptitude / jo syllabus me ho",
+     "en": "Aptitude / whatever the syllabus has"
+    },
+    {
+     "day": "sat",
+     "hi": "PYQ set time laga ke",
+     "en": "Timed PYQ set"
+    },
+    {
+     "day": "sun",
+     "hi": "Mock / revision + form aur dates check",
+     "en": "Mock / revision + check forms and dates"
+    }
+   ],
+   "topics": [
+    {
+     "t": "Notification + pichhle papers se apna syllabus list banao",
+     "h": 2
+    },
+    {
+     "t": "Diploma maths revision (calculus, matrices, trigonometry)",
+     "h": 20
+    },
+    {
+     "t": "Diploma CS core: C, Data Structures",
+     "h": 15
+    },
+    {
+     "t": "Diploma CS core: DBMS, OS, Computer Networks",
+     "h": 15
+    },
+    {
+     "t": "Aptitude / reasoning (agar syllabus me ho)",
+     "h": 10
+    },
+    {
+     "t": "Pichhle saal ke papers (PYQ)",
+     "h": 20
+    },
+    {
+     "t": "Counselling + documents (marksheets, certificates)",
+     "h": 3
+    }
+   ]
+  },
+  {
+   "id": "after_govt_jobs",
+   "track": "govt",
+   "group": "after_diploma",
+   "family": "ssc",
+   "title": {
+    "hi": "Diploma ke baad: Govt jobs (diploma holders)",
+    "en": "After diploma: Govt jobs (for diploma holders)"
+   },
+   "about": {
+    "hi": "Jaise DSSSB ki posts, SSC CHSL (graduation ke baad CGL), Railway RRB, PSU / technician / apprentice posts. Quant, reasoning, GK, English + post ka technical part.",
+    "en": "E.g. DSSSB posts, SSC CHSL (CGL after graduation), Railway RRB, PSU / technician / apprentice posts. Quant, reasoning, GK, English + the post's technical part."
+   },
+   "note": {
+    "hi": "Har post ki eligibility (qualification, branch, age) alag hoti hai - eligibility check karo aur official notification hi follow karo.",
+    "en": "Every post has its own eligibility (qualification, branch, age) - check eligibility and follow only the official notification."
+   },
+   "daily": {
+    "study_min_day": 180,
+    "questions_day": 60,
+    "sleep_min": 420,
+    "steps": 5000,
+    "water_ml": 2000,
+    "screen_min": 240
+   },
+   "trackers": [
+    {
+     "id": "questions",
+     "label": {
+      "hi": "Roz ke sawaal",
+      "en": "Daily questions"
+     },
+     "unit": {
+      "hi": "sawaal",
+      "en": "questions"
+     },
+     "daily": 60
+    }
+   ],
+   "syllabus": "syllabus_govt.json",
+   "levels": [
+    {
+     "n": 1,
+     "name": {
+      "hi": "Eligibility + plan",
+      "en": "Eligibility + plan"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 10
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 3
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": {
+      "hi": "Aadat",
+      "en": "Habit"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 40
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 12
+      },
+      {
+       "metric": "tracker:questions:days7",
+       "op": ">=",
+       "target": 4
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": {
+      "hi": "Raftaar",
+      "en": "Momentum"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 90
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 25
+      },
+      {
+       "metric": "mock_tests",
+       "op": ">=",
+       "target": 5
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": {
+      "hi": "Pakka",
+      "en": "Solid"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 150
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 40
+      },
+      {
+       "metric": "mock_tests",
+       "op": ">=",
+       "target": 12
+      },
+      {
+       "metric": "applications",
+       "op": ">=",
+       "target": 2
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": {
+      "hi": "Lakshya",
+      "en": "Goal"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 220
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 50
+      },
+      {
+       "metric": "mock_tests",
+       "op": ">=",
+       "target": 20
+      },
+      {
+       "metric": "applications",
+       "op": ">=",
+       "target": 4
+      }
+     ]
+    }
+   ],
+   "weekly": [
+    {
+     "day": "mon",
+     "hi": "Quant + 30 sawaal",
+     "en": "Quant + 30 questions"
+    },
+    {
+     "day": "tue",
+     "hi": "Reasoning + 30 sawaal",
+     "en": "Reasoning + 30 questions"
+    },
+    {
+     "day": "wed",
+     "hi": "English / Hindi + GK",
+     "en": "English / Hindi + GK"
+    },
+    {
+     "day": "thu",
+     "hi": "Post ka technical part (CS basics)",
+     "en": "The post's technical part (CS basics)"
+    },
+    {
+     "day": "fri",
+     "hi": "Current affairs + computer awareness",
+     "en": "Current affairs + computer awareness"
+    },
+    {
+     "day": "sat",
+     "hi": "Sectional test + analysis",
+     "en": "Sectional test + analysis"
+    },
+    {
+     "day": "sun",
+     "hi": "Mock + naye notifications dekho",
+     "en": "Mock + look for new notifications"
+    }
+   ]
+  },
+  {
+   "id": "after_it_job",
+   "track": "tech",
+   "group": "after_diploma",
+   "title": {
+    "hi": "Diploma ke baad: IT job / apprenticeship",
+    "en": "After diploma: IT job / apprenticeship"
+   },
+   "about": {
+    "hi": "Ek language + web / SQL basics, 2 chhote projects, resume, phir applications. Apprenticeship ke liye NATS portal bhi dekho.",
+    "en": "One language + web / SQL basics, 2 small projects, a resume, then applications. For apprenticeships also see the NATS portal."
+   },
+   "note": {
+    "hi": "Company / apprenticeship ki eligibility aur process alag hoti hai - posting / official portal pe check karo. Kisi job ke liye paise maangne wale se bacho.",
+    "en": "Eligibility and process differ per company / apprenticeship - check the posting / official portal. Avoid anyone asking for money for a job."
+   },
+   "daily": {
+    "study_min_day": 150,
+    "sleep_min": 450,
+    "steps": 5000,
+    "water_ml": 2000,
+    "screen_min": 300
+   },
+   "trackers": [
+    {
+     "id": "coding",
+     "label": {
+      "hi": "Coding practice",
+      "en": "Coding practice"
+     },
+     "unit": {
+      "hi": "min",
+      "en": "min"
+     },
+     "daily": 45
+    }
+   ],
+   "levels": [
+    {
+     "n": 1,
+     "name": {
+      "hi": "Shuruaat",
+      "en": "Start"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 15
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 2
+      },
+      {
+       "metric": "tracker:coding:days7",
+       "op": ">=",
+       "target": 3
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": {
+      "hi": "Skills",
+      "en": "Skills"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 45
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 4
+      },
+      {
+       "metric": "practice_total",
+       "op": ">=",
+       "target": 30
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": {
+      "hi": "Projects",
+      "en": "Projects"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 90
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 6
+      },
+      {
+       "metric": "practice_total",
+       "op": ">=",
+       "target": 60
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": {
+      "hi": "Apply",
+      "en": "Apply"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 130
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 8
+      },
+      {
+       "metric": "applications",
+       "op": ">=",
+       "target": 15
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": {
+      "hi": "Job / training",
+      "en": "Job / training"
+     },
+     "checks": [
+      {
+       "metric": "study_hours_total",
+       "op": ">=",
+       "target": 170
+      },
+      {
+       "metric": "topics_done",
+       "op": ">=",
+       "target": 10
+      },
+      {
+       "metric": "applications",
+       "op": ">=",
+       "target": 40
+      },
+      {
+       "metric": "interviews",
+       "op": ">=",
+       "target": 3
+      }
+     ]
+    }
+   ],
+   "weekly": [
+    {
+     "day": "mon",
+     "hi": "Language practice 1 ghanta",
+     "en": "Language practice 1 hour"
+    },
+    {
+     "day": "tue",
+     "hi": "Web (HTML / CSS / JS) 1 ghanta",
+     "en": "Web (HTML / CSS / JS) 1 hour"
+    },
+    {
+     "day": "wed",
+     "hi": "SQL 30 min + project",
+     "en": "SQL 30 min + project"
+    },
+    {
+     "day": "thu",
+     "hi": "Basic DSA 1 ghanta",
+     "en": "Basic DSA 1 hour"
+    },
+    {
+     "day": "fri",
+     "hi": "Project + GitHub pe push",
+     "en": "Project + push to GitHub"
+    },
+    {
+     "day": "sat",
+     "hi": "5 applications + resume update",
+     "en": "5 applications + resume update"
+    },
+    {
+     "day": "sun",
+     "hi": "Mock interview / communication practice",
+     "en": "Mock interview / communication practice"
+    }
+   ],
+   "topics": [
+    {
+     "t": "1-page resume + GitHub profile",
+     "h": 3
+    },
+    {
+     "t": "One language well (Java / Python / JavaScript)",
+     "h": 25
+    },
+    {
+     "t": "Web basics: HTML, CSS, JavaScript",
+     "h": 20
+    },
+    {
+     "t": "SQL basics",
+     "h": 10
+    },
+    {
+     "t": "Git and GitHub",
+     "h": 4
+    },
+    {
+     "t": "Basic DSA: arrays, strings, sorting, searching",
+     "h": 15
+    },
+    {
+     "t": "Project 1 (small, complete)",
+     "h": 20
+    },
+    {
+     "t": "Project 2 (with a database)",
+     "h": 25
+    },
+    {
+     "t": "Interview practice: basics + communication",
+     "h": 8
+    },
+    {
+     "t": "Apprenticeship: NATS portal registration + applications",
+     "h": 3
+    }
+   ]
+  }
+ ]
+}

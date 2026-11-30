@@ -1,0 +1,53 @@
+{
+"schema": "lakshya-public/yt-channels/v1",
+"about": "Starter list, editable in the app. Matching = normalised channel name (lowercase, only a-z 0-9); match=contains also covers family channels. The user's own override always wins. Not an endorsement - just common study channels.",
+"channels": {
+ "learning": [
+  { "name": "Gate Smashers", "tags": ["diploma_cs"] },
+  { "name": "CodeWithHarry", "aliases": ["Code With Harry"], "tags": ["diploma_cs"] },
+  { "name": "Apna College", "tags": ["diploma_cs"] },
+  { "name": "Jenny's Lectures CS IT", "aliases": ["Jenny's Lectures CS/IT NET&JRF", "Jennys Lectures"], "match": "contains", "tags": ["diploma_cs"] },
+  { "name": "Neso Academy", "tags": ["diploma_cs"] },
+  { "name": "KnowledgeGATE", "aliases": ["Knowledge Gate"], "match": "contains", "tags": ["diploma_cs"] },
+  { "name": "Easy Engineering Classes", "tags": ["diploma_cs"] },
+  { "name": "5 Minutes Engineering", "tags": ["diploma_cs"] },
+  { "name": "Last Moment Tuitions", "tags": ["diploma_cs"] },
+  { "name": "Abdul Bari", "tags": ["diploma_cs"] },
+  { "name": "Telusko", "tags": ["diploma_cs"] },
+  { "name": "Kunal Kushwaha", "tags": ["diploma_cs"] },
+  { "name": "Love Babbar", "tags": ["diploma_cs"] },
+  { "name": "freeCodeCamp.org", "aliases": ["freeCodeCamp"], "tags": ["diploma_cs"] },
+  { "name": "CS50", "tags": ["diploma_cs"] },
+  { "name": "Adda247", "match": "contains", "tags": ["govt"] },
+  { "name": "StudyIQ", "aliases": ["StudyIQ IAS", "StudyIQ Education"], "match": "contains", "tags": ["govt"] },
+  { "name": "Exampur", "match": "contains", "tags": ["govt"] },
+  { "name": "Wifistudy", "match": "contains", "tags": ["govt"] },
+  { "name": "Unacademy", "match": "contains", "tags": ["govt", "diploma_cs"] },
+  { "name": "Testbook", "match": "contains", "tags": ["govt"] },
+  { "name": "Careerwill", "match": "contains", "tags": ["govt"] },
+  { "name": "Rojgar with Ankit", "tags": ["govt"] },
+  { "name": "Parcham Classes", "tags": ["govt"] },
+  { "name": "Mahendras", "match": "contains", "tags": ["govt"] },
+  { "name": "Drishti IAS", "match": "contains", "tags": ["govt"] },
+  { "name": "Physics Wallah", "aliases": ["PhysicsWallah"], "match": "contains", "tags": ["govt", "diploma_cs"] },
+  { "name": "Khan GS Research Centre", "tags": ["govt"] }
+ ],
+ "music": [
+  { "name": "T-Series", "match": "contains" },
+  { "name": "Sony Music India", "match": "contains" },
+  { "name": "Zee Music Company" },
+  { "name": "Saregama", "match": "contains" },
+  { "name": "Tips Official" },
+  { "name": "Speed Records" },
+  { "name": "Desi Music Factory" },
+  { "name": "Lofi Girl" }
+ ],
+ "timepass": []
+},
+"title_words": {
+ "learning": ["lecture", "lectures", "tutorial", "class", "chapter", "unit", "syllabus", "explained", "explanation", "in hindi", "full course", "one shot", "crash course", "revision", "pyq", "previous year", "mock test", "practice set", "quant", "reasoning", "current affairs", "gk", "polity", "maths", "math", "physics", "chemistry", "dbms", "sql", "operating system", "computer networks", "data structure", "data structures", "algorithm", "algorithms", "programming", "python", "java", "c++", "c programming", "javascript", "html", "css", "coding", "interview questions", "ssc", "cgl", "chsl", "ibps", "sbi po", "rrb", "ntpc", "psc", "gate", "diploma", "polytechnic", "semester", "important questions", "notes", "lesson"],
+ "music": ["song", "songs", "lyrical", "lyrics", "full song", "video song", "audio", "jukebox", "lofi", "remix", "bhajan", "aarti", "qawwali", "music video", "ost", "slowed", "reverb", "mashup", "unplugged", "album"],
+ "timepass": ["prank", "roast", "funny", "comedy", "meme", "memes", "vlog", "reaction", "reacts", "challenge", "gameplay", "gaming", "trailer", "teaser", "viral", "gossip", "web series", "bigg boss", "highlights"]
+},
+"overrides": {}
+}

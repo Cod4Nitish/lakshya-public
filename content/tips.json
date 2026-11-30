@@ -1,0 +1,90 @@
+{
+ "schema": "lakshya-public/tips/v1",
+ "tips": [
+  {
+   "id": "pomodoro_start",
+   "tags": [
+    "padhai"
+   ],
+   "hi": "Shuru karna mushkil lage to sirf 10 minute ka timer lagao - aksar aap aage padhte rehte ho.",
+   "en": "If starting feels hard, set a 10-minute timer - you usually keep going."
+  },
+  {
+   "id": "phone_away",
+   "tags": [
+    "padhai",
+    "phone"
+   ],
+   "hi": "Padhai ke waqt phone ulta karke doosre kamre me ya bag me rakho - dekhna hi kam ho jaata hai.",
+   "en": "While studying keep the phone face down in another room or bag."
+  },
+  {
+   "id": "revision_next_day",
+   "tags": [
+    "padhai"
+   ],
+   "hi": "Kal jo padha, aaj 10 minute me dohra lo - yaad zyada din tak rehta hai.",
+   "en": "Revise yesterday's topic for 10 minutes today - it sticks longer."
+  },
+  {
+   "id": "water_morning",
+   "tags": [
+    "paani"
+   ],
+   "hi": "Uthte hi ek glass paani - din ka pehla aasaan goal.",
+   "en": "A glass of water right after waking up - the easiest first goal."
+  },
+  {
+   "id": "walk_after_meal",
+   "tags": [
+    "steps"
+   ],
+   "hi": "Khane ke baad 10 minute tehlo - steps bhi badhenge, neend bhi achhi.",
+   "en": "Walk 10 minutes after meals - more steps, better sleep."
+  },
+  {
+   "id": "screen_night",
+   "tags": [
+    "phone",
+    "neend"
+   ],
+   "hi": "Sone se 30 minute pehle phone charging pe door rakh do.",
+   "en": "Put the phone on charge away from the bed 30 minutes before sleep."
+  },
+  {
+   "id": "instrumental_focus",
+   "tags": [
+    "music",
+    "padhai"
+   ],
+   "hi": "Bol wale gaane dhyan kheenchte hain - padhai me instrumental / lofi try karo.",
+   "en": "Songs with lyrics pull attention - try instrumental / lofi while studying."
+  },
+  {
+   "id": "exam_sleep",
+   "tags": [
+    "exam",
+    "neend"
+   ],
+   "hi": "Paper se pehle ki raat poori neend - raat bhar jaagne se zyada kaam aati hai.",
+   "en": "A full night's sleep before a paper helps more than an all-nighter."
+  },
+  {
+   "id": "pyq_first",
+   "tags": [
+    "exam",
+    "padhai"
+   ],
+   "hi": "Exam se pehle pichhle saal ke paper (PYQ) pehle dekho - kya poochha jaata hai samajh aata hai.",
+   "en": "Look at previous years' papers first - you learn what gets asked."
+  },
+  {
+   "id": "small_win",
+   "tags": [
+    "mood"
+   ],
+   "hi": "Din ka sabse chhota kaam pehle khatam karo - aage ka mann ban jaata hai.",
+   "en": "Finish the smallest task first - it builds momentum."
+  }
+ ]
+}
