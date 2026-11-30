@@ -1,0 +1,12 @@
+.preview/
+node_modules/
+*.apk
+*.aab
+*.jks
+*.keystore
+.env
+.env.*
+*.db
+Thumbs.db
+.DS_Store
+publish.sh

@@ -1,0 +1,11 @@
+{
+  "version": "1.5.1",
+  "tag": "v1.5.1",
+  "version_code": 2,
+  "date": "2026-12-01",
+  "size_bytes": 3295684,
+  "size_label": "~3.3 MB",
+  "min_android": "8",
+  "sha256": "b1ed0323395d2590c7ae3df8a4a26d6824bb45290d69f906f7e139a607b09f65",
+  "apk_asset": "LakshyaPublic.apk"
+}
