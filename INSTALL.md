@@ -11,7 +11,7 @@ Zaroorat: Android 8.0 ya naya, ~3.3 MB jagah. Internet sirf download ke liye.
 
 ## Phone ke hisaab se background setting
 
-**realme / OPPO**: Settings → Apps → App management → Lakshya Public → Battery usage → "Allow background activity" + "Allow auto launch" on. Recent apps me app ko lock karo.
+**realme / OPPO**: Settings → App management → Lakshya Public → Battery usage → "Allow auto launch" + "Allow background activity" on. Phir battery optimisation me Lakshya Public ko "Don't optimise" karo. Recent apps me app ko lock karo. (1.5.5 se app me realme / OPPO card ye settings ek tap me kholta hai; on aapko khud karna hai, app inhe badal nahi sakta.)
 
 **Xiaomi / Redmi / POCO**: Settings → Apps → Manage apps → Lakshya Public → Autostart on, Battery saver → "No restrictions". Recent apps me card long-press karke lock karo.
 
@@ -21,7 +21,13 @@ Zaroorat: Android 8.0 ya naya, ~3.3 MB jagah. Internet sirf download ke liye.
 
 ## Update
 
-Naya APK purane ke upar install karo (uninstall mat karo), data bacha rahega. App khud batata hai jab naya version aaye (Settings → Help me abhi check bhi kar sakte ho).
+**1.5.3 ya purana ho to (ek baar):** naya APK haath se purane ke upar install karo (uninstall mat karo), data bacha rahega.
+
+**1.5.4 se aage:** app khud update hota hai. Naya version is website se dekhta hai, APK GitHub Releases se laata hai (default sirf Wi-Fi pe), file aur signature check karta hai, phir Android ke installer se install karta hai. Kabhi focus session ya exam slot ke beech me nahi.
+- Pehli baar Android "Install unknown apps" ki ijazat maangega: Lakshya Public ke liye "Allow" karo.
+- Android 8–11: har update pe Android ka "Update?" dialog aata hai, "Install" dabao.
+- Android 12+: pehle self-update pe dialog aata hai, uske baad bina poochhe.
+- Band karna ho: Settings → Updates → auto-update off (phir app sirf batayega). "Naya version check karo" bhi wahin hai.
 
 ## File check (optional)
 

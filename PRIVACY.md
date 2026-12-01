@@ -1,9 +1,9 @@
 # Lakshya Public: privacy policy
 
-Last updated: 1 December 2026 · App version 1.5.3 aur uske baad
+Last updated: 1 December 2026 · App version 1.5.4 aur uske baad
 Web version: https://cod4nitish.github.io/lakshya-public/privacy.html
 
-**Saar:** Lakshya Public aapka data aapke phone pe hi rakhta hai. Koi account nahi, koi Lakshya server nahi, koi analytics, ads ya tracker nahi. Internet sirf 4 kaamon ke liye: apni key se AI (aapki marzi pe), update check, signed content update, aur Connections (agar aap jodo).
+**Saar:** Lakshya Public aapka data aapke phone pe hi rakhta hai. Koi account nahi, koi Lakshya server nahi, koi analytics, ads ya tracker nahi. Internet sirf 4 kaamon ke liye: apni key se AI (aapki marzi pe), update check aur naye APK ka download, signed content update, aur Connections (agar aap jodo).
 
 ## 1. Kaunsa data banta hai (sirf phone pe)
 - Screen time: app-wise time, phone kitni baar khola, raat ka use, distraction score
@@ -20,7 +20,7 @@ Web version: https://cod4nitish.github.io/lakshya-public/privacy.html
 ## 3. Internet kab use hota hai
 Sirf in 4 cases me, seedha us service ko:
 - **AI (optional):** aapki apni key (OpenAI-compatible, Anthropic, Gemini) + consent, sirf aapke tap pe (ya aapka schedule). Summary me sirf numbers (~4 KB); "AI se samjhao" me sirf chuna hua paragraph (max 4 000 akshar, file ka naam nahi); date sheet ki photo sirf aapke tap pe (choti karke, jodne se pehle aap check karte ho); flashcards me sirf subject + topic. App timeline, contacts, calls, notes, app list kabhi nahi. "Kya bheja" log dikhta hai. "AI sirf Wi-Fi pe" option. Provider apni privacy policy ke hisaab se handle karta hai.
-- **Update check:** din me max do baar GitHub ke public releases page se latest version. Aapka koi data nahi jaata.
+- **App update (check + download):** app is website ki `release.json` (https://cod4nitish.github.io/lakshya-public/release.json) se naya version dekhta hai (har 6 ghante me max ek baar, ya aapke "Naya version check karo" pe), aur naya APK GitHub Releases se download karta hai (default sirf Wi-Fi pe). Sirf download, aapka koi data nahi jaata. Install se pehle SHA-256, size, package naam, bada version aur wahi signing certificate check hota hai; kuch galat = file delete. Settings → Updates me band kar sakte ho.
 - **Content update:** din me max ek baar is website (GitHub Pages) se signed content pack (lists, persona lines, syllabus fixes, Phone suraksha list). Sirf GET, aapka koi data nahi jaata; signature galat = pack use nahi hota.
 - **Connections (optional):** consent ke baad GitHub / Codeforces ki API se aapki activity (sirf username / handle, GitHub ke liye optional read-only token). Disconnect = us ka data phone se delete.
 
@@ -46,6 +46,7 @@ Har permission optional hai aur setup me samjhayi jaati hai. List: https://cod4n
 | Saare apps ki list (QUERY_ALL_PACKAGES) | Sirf Phone suraksha jaanch (phone pe hi) |
 | Display over other apps | Travel mode / focus lock / app limit ki block screen (optional) |
 | Internet + network state | Sirf section 3 ke 4 kaam |
+| Install unknown apps (REQUEST_INSTALL_PACKAGES) | Sirf Lakshya ke apne update install karna, Android ke installer se. Ek baar allow karna hota hai. Auto-update off ho to use nahi hota |
 | Alarm app kholna (SET_ALARM) | Sone ke time pe alarm sujhaav; alarm aap khud save karte ho |
 | Startup, battery, foreground service, exact alarm, wake lock | Restart ke baad tracking, focus timer, travel mode, pedometer, time pe reminders |
 | Uninstall request | Aapke tap pe system ka "Uninstall?" dialog |

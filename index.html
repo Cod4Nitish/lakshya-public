@@ -82,7 +82,7 @@
             </a>
             <a class="ghost" href="https://github.com/Cod4Nitish/lakshya-public/releases">Saare versions</a>
           </div>
-          <p class="meta">Version <b data-rel="version">1.5.3</b> · Size <b data-rel="size">~3.3 MB</b> · Android <b data-rel="min_android">8</b>+<span data-rel="date-wrap" hidden> · <span data-rel="date"></span></span></p>
+          <p class="meta">Version <b data-rel="version">1.5.4</b> · Size <b data-rel="size">~3.3 MB</b> · Android <b data-rel="min_android">8</b>+<span data-rel="date-wrap" hidden> · <span data-rel="date"></span></span></p>
           <p class="note">Ye Play Store pe nahi hai: APK seedha GitHub se aata hai. Download ke baad <a href="#install">install ke 6 steps</a> dekho.</p>
         </div>
         <img class="hero-icon" src="assets/icons/favicon.svg" width="180" height="180" alt="">
@@ -139,10 +139,12 @@
       <details>
         <summary>realme / OPPO (realme UI, ColorOS)</summary>
         <div><ol>
-          <li><span class="path">Settings → Apps → App management → Lakshya Public</span></li>
-          <li><b>Battery usage</b> → "Allow background activity" on, "Allow auto launch" on.</li>
+          <li><span class="path">Settings → App management → Lakshya Public</span></li>
+          <li><b>Battery usage</b> → "Allow auto launch" on, "Allow background activity" on.</li>
+          <li>Battery optimisation me Lakshya Public → <b>"Don't optimise"</b>.</li>
           <li>Recent apps me Lakshya ko neeche kheencho ya lock icon dabao ("Recents me lock karo").</li>
-        </ol></div>
+        </ol>
+        <p>1.5.5 se app me realme / OPPO card ye settings ek tap me kholta hai. On aapko khud karna hai: app inhe badal nahi sakta.</p></div>
       </details>
       <details>
         <summary>Xiaomi / Redmi / POCO (MIUI, HyperOS)</summary>
@@ -166,9 +168,9 @@
       </details>
       <details>
         <summary>File sahi hai, ye kaise check karein? (optional)</summary>
-        <div><p>Har release ke saath SHA-256 diya jaata hai. Version <b data-rel="version">1.5.3</b>:</p>
-          <p class="hash" data-rel="sha256">21d16638897d4111b9620201df4e39886f08810d15bf83fa93281d17908dc14d</p>
-          <p>Update ke time purana app uninstall mat karo: naya APK upar se install karo, data bacha rahega.</p></div>
+        <div><p>Har release ke saath SHA-256 diya jaata hai. Version <b data-rel="version">1.5.4</b>:</p>
+          <p class="hash" data-rel="sha256">d95b1d86bcd040e1a62b53448c5666661482810723150266df07d51c33d2bd97</p>
+          <p>1.5.3 se 1.5.4 ek baar haath se: purana app uninstall mat karo, naya APK upar se install karo, data bacha rahega. 1.5.4 se aage app khud update karta hai aur yahi SHA-256 khud check karta hai.</p></div>
       </details>
     </div>
   </section>
@@ -231,10 +233,11 @@
             <tr><th scope="row">Health Connect</th><td>Steps, neend, exercise, calories, heart rate, SpO2, weight, paani, khana padhna; paani / khana likhna (jahan available ho, jo aap allow karo).</td><td class="opt">Optional</td></tr>
             <tr><th scope="row">Saare apps ki list</th><td>Sirf Phone suraksha jaanch (QUERY_ALL_PACKAGES). List phone se bahar nahi jaati.</td><td class="opt">Haan</td></tr>
             <tr><th scope="row">Display over other apps</th><td>Travel mode, focus lock aur app limit ki block screen.</td><td class="opt">Optional</td></tr>
-            <tr><th scope="row">Internet</th><td>Sirf: aapka AI provider (aapki key, aapke tap pe), update check (GitHub), signed content update (is site se, koi data nahi jaata), aur jo Connections aap jodo.</td><td class="opt">Optional features</td></tr>
+            <tr><th scope="row">Internet</th><td>Sirf: aapka AI provider (aapki key, aapke tap pe), update check aur naye APK ka download (is site + GitHub Releases, koi data nahi jaata), signed content update (is site se, koi data nahi jaata), aur jo Connections aap jodo.</td><td class="opt">Optional features</td></tr>
             <tr><th scope="row">Alarm app kholna</th><td>Sone ke time pe alarm sujhaav (SET_ALARM). Alarm aap khud save karte ho.</td><td class="opt">Optional</td></tr>
             <tr><th scope="row">Startup, battery, alarms</th><td>Phone restart ke baad tracking chalu rakhna, focus timer / travel mode, reminders time pe dena.</td><td class="opt">Recommended</td></tr>
             <tr><th scope="row">Uninstall request</th><td>Phone suraksha me system ka "Uninstall?" dialog kholna. App khud kuch nahi hatata.</td><td class="opt">Sirf aapke tap pe</td></tr>
+            <tr><th scope="row">Install unknown apps</th><td>Sirf Lakshya ke apne update install karna (REQUEST_INSTALL_PACKAGES), Android ke installer se. Version, file aur signature pehle check hote hain.</td><td class="opt">Optional, auto-update ke liye</td></tr>
           </tbody>
         </table>
       </div>
@@ -247,8 +250,8 @@
       <p class="eyebrow">Update + madad</p>
       <h2 id="h-help">Update aur problem</h2>
       <div class="help">
-        <div class="card"><h3>Update khud pata chalega</h3>
-          <p>App din me ek-do baar dekhta hai ki naya version aaya ya nahi (<span class="path">Settings → Help</span> me abhi check bhi kar sakte ho). Naya APK upar se install karo: data bacha rahega.</p></div>
+        <div class="card"><h3>Update khud hota hai</h3>
+          <p>1.5.4 se app khud naya version laata hai (default sirf Wi-Fi pe), file check karta hai aur Android ke installer se install karta hai; data bacha rahega. Android 8–11 pe har baar, aur Android 12+ pe sirf pehli baar, "Update?" pe "Install" dabana hota hai. <span class="path">Settings → Updates</span> me band kar sakte ho. 1.5.3 se 1.5.4 ek baar haath se: naya APK upar se install karo.</p></div>
         <div class="card"><h3>"Problem batao"</h3>
           <p>App me <span class="path">Settings → Help → Problem batao</span>. Report pehle aapko dikhegi, phir aap khud share karte ho. Usme aapka personal data nahi hota.</p></div>
         <div class="card"><h3>GitHub Issues</h3>
@@ -261,7 +264,7 @@
 <footer>
   <div class="wrap">
     <p class="powered">Lakshya Public · <span>powered by Nitish · co-powered by Shivani</span></p>
-    <p>Version <span data-rel="version">1.5.3</span> · Android 8+ · Free</p>
+    <p>Version <span data-rel="version">1.5.4</span> · Android 8+ · Free</p>
     <ul>
       <li><a href="https://github.com/Cod4Nitish/lakshya-public/releases">Releases</a></li>
       <li><a href="privacy.html">Privacy policy</a></li>

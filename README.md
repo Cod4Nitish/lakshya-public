@@ -11,7 +11,7 @@ Website: https://cod4nitish.github.io/lakshya-public/
 - Android 8.0 ya naya, size ~3.3 MB
 - Purane versions: [Releases](https://github.com/Cod4Nitish/lakshya-public/releases)
 - Install kaise karein (Hinglish, step by step): [INSTALL.md](INSTALL.md)
-- Update: naya APK purane ke upar install karo, data bacha rahega. App khud bhi batata hai jab naya version aaye.
+- Update: 1.5.4 se app khud update hota hai (default sirf Wi-Fi pe, Settings → Updates se band kar sakte ho). 1.5.3 se 1.5.4 ek baar haath se: naya APK purane ke upar install karo, data bacha rahega.
 
 ## Kya karta hai
 
@@ -25,12 +25,14 @@ Website: https://cod4nitish.github.io/lakshya-public/
 - PDF / PPT / DOCX viewer
 - Phone suraksha: chhupe hue / tracking apps ki jaanch, phone pe hi
 - Optional AI, sirf aapki apni API key se
+- Khud update: naya version GitHub Releases se, SHA-256 + signature check ke baad, Android ke installer se (focus / exam ke beech kabhi nahi)
+- "Aapse kaise baat karein": Ladki (Female) / Ladka (Male) / Nahi batana (Neutral)
 - Halke phones aur 4G ke liye bana
 
 ## Privacy (saar)
 
 - Data phone pe hi. Koi account nahi, koi Lakshya server nahi, koi analytics / ads / tracker nahi.
-- Internet sirf 4 kaam: aapka AI provider (aapki key + consent, sirf summary numbers / chuna hua text), update check (GitHub), signed content update (is website se, sirf download), aur Connections jo aap jodo.
+- Internet sirf 4 kaam: aapka AI provider (aapki key + consent, sirf summary numbers / chuna hua text), update check + naye APK ka download (is website + GitHub Releases, sirf download), signed content update (is website se, sirf download), aur Connections jo aap jodo.
 - Keys / token Android Keystore me encrypted.
 - Export (JSON / CSV / HTML report) aur "Saara data delete karo" kabhi bhi.
 

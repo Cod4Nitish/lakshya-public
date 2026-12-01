@@ -39,9 +39,9 @@
     <div class="wrap prose">
       <p class="eyebrow">Privacy policy</p>
       <h1>Lakshya Public: privacy policy</h1>
-      <p class="mut">Last updated: 1 December 2026 · App version 1.5.3 aur uske baad</p>
+      <p class="mut">Last updated: 1 December 2026 · App version 1.5.4 aur uske baad</p>
 
-      <p><b>Chhota sa saar:</b> Lakshya Public aapka data aapke phone pe hi rakhta hai. Koi account nahi, koi Lakshya server nahi, koi analytics, ads ya tracker nahi. Internet sirf 4 kaamon ke liye: apni key se AI (aapki marzi pe), update check, signed content update, aur Connections (agar aap jodo).</p>
+      <p><b>Chhota sa saar:</b> Lakshya Public aapka data aapke phone pe hi rakhta hai. Koi account nahi, koi Lakshya server nahi, koi analytics, ads ya tracker nahi. Internet sirf 4 kaamon ke liye: apni key se AI (aapki marzi pe), update check aur naye APK ka download, signed content update, aur Connections (agar aap jodo).</p>
 
       <h2>1. Kaunsa data banta hai</h2>
       <p>Aapke chune hue features ke hisaab se, app ye cheezein <b>aapke phone pe</b> record karta hai:</p>
@@ -64,7 +64,7 @@
       <p>Sirf in chaar cases me, aur hamesha seedha us service ko (beech me Lakshya ka koi server nahi):</p>
       <ul>
         <li><b>AI (optional):</b> jab aap apni API key (OpenAI-compatible, Anthropic ya Gemini) daalo aur consent do, aur sirf jab aap button dabao (ya khud schedule ON karo). Roz / hafte ke summary me sirf numbers jaate hain (jaise "aaj 2h padhai, 5 000 kadam", ~4 KB). Document viewer ka "AI se samjhao": sirf wo paragraph jo aap chuno (max 4 000 akshar, file ka naam nahi). Exam date sheet ki photo: sirf aapke tap pe, choti karke, jodne se pehle aap check karte ho. Flashcards: sirf subject + topic ka naam. App timeline, contacts, calls, notes, app list kabhi nahi jaate. "Kya bheja" log me har request dikhti hai (photo sirf size ke roop me). "AI sirf Wi-Fi pe" option bhi hai. Wo provider aapki request ko apni privacy policy ke hisaab se handle karta hai.</li>
-        <li><b>Update check:</b> din me max do baar app GitHub ke public releases page se puchhta hai ki naya version hai ya nahi. Isme aapka koi data nahi jaata.</li>
+        <li><b>App update (check + download):</b> app is website ki <code>release.json</code> se naya version dekhta hai (har 6 ghante me max ek baar, ya aapke "Naya version check karo" pe), aur naya APK GitHub Releases se download karta hai (default sirf Wi-Fi pe). Ye sirf download hai, aapka koi data nahi jaata. Install se pehle app SHA-256, size, package naam, bada version aur wahi signing certificate check karta hai; kuch bhi galat ho to file delete, install nahi. Install Android ke apne installer se hota hai, aur kabhi focus session ya exam slot ke beech me nahi. <span class="path">Settings → Updates</span> me band kar sakte ho.</li>
         <li><b>Content update:</b> din me max ek baar app is website (GitHub Pages) se ek signed "content pack" laata hai: lists, persona lines, syllabus fixes, Phone suraksha ki list. Ye sirf ek GET request hai, aapka koi data nahi jaata. Signature galat ho to pack use nahi hota.</li>
         <li><b>Connections (optional):</b> GitHub ya Codeforces jodne pe (aur consent ke baad) app unki API se aapki activity padhta hai: sirf username / handle, aur GitHub ke liye optional read-only token. Disconnect karte hi us ka sab data phone se delete.</li>
       </ul>
@@ -90,6 +90,7 @@
         <li><b>Alarm app kholna (SET_ALARM):</b> "Sone ka time" me alarm ka sujhaav; alarm aap khud save karte ho.</li>
         <li><b>Startup, battery, foreground service, exact alarm, wake lock:</b> phone restart ke baad tracking, focus timer, travel mode, pedometer, time pe reminders.</li>
         <li><b>Internet + network state:</b> sirf upar section 3 ke 4 kaam.</li>
+        <li><b>Install unknown apps (REQUEST_INSTALL_PACKAGES):</b> sirf Lakshya ke apne update install karna, Android ke installer se. Ek baar allow karna hota hai. Auto-update off ho to use nahi hota.</li>
       </ul>
 
       <h2>7. Export, backup, delete</h2>
