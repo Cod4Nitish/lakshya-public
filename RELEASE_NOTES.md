@@ -2,17 +2,18 @@
 
 ## v1.5.2 (pehla public release · beta)
 
-> **Beta:** testing abhi chal rahi hai. Koi dikkat mile to app me Settings → Help → "Problem batao" ya GitHub Issue. Fix aate hi app khud update batayega.
+> **Beta:** testing chal rahi hai; jo dikkat milegi uska fix agle update me. Koi dikkat mile to app me Settings → Help → "Problem batao" ya GitHub Issue. Fix aate hi app khud update batayega.
 
 - Date: 1 December 2026
-- APK: `LakshyaPublic.apk` · size: 3.3 MB (3,296,160 bytes) · Android 8.0 ya naya
-- SHA-256: `859f6e90228aa2f0324e4874e1571fd6e98056c13fa8b8747ac52ccdb23e4856`
+- APK: `LakshyaPublic.apk` · size: 3.3 MB (3,261,840 bytes) · Android 8.0 ya naya
+- SHA-256: `21d16638897d4111b9620201df4e39886f08810d15bf83fa93281d17908dc14d`
 - Install kaise karein (step by step): https://github.com/Cod4Nitish/lakshya-public/blob/main/INSTALL.md
 
-Is release me theek kiya:
-- AI: naye default models (Claude Haiku 5.5, Gemini 3.5 Flash-Lite, OpenAI), purane retired model naam khud update ho jaate hain
-- AI: galat model naam ya AI ke mana karne pe saaf message ("Model ka naam check karo"), "network toot gaya" nahi
-- AI: apna local AI server (sirf phone ke andar / localhost) bhi jod sakte ho; baaki sab HTTPS hi
+Is release me badla (1.5.3 Lite):
+- **Play Protect ab install nahi rokega:** call log, Accessibility aur Notification access wale optional modules hata diye. Inhi ki wajah se Google Play Protect kuch phones pe install rok raha tha.
+- Iska asar: reels / feed ka alag time ab nahi dikhega (Instagram / YouTube ka kul screen time pehle jaisa milta rahega); gaana / call chal raha hai wali pehchaan ab sirf phone ki audio mode se; calls ka time (Baat-cheet) module nahi.
+- 1.5.2 ke AI fixes bhi isme hain (naye default models, saaf error message).
+- 1.5.2 ke upar install karo: aapka data bacha rahega.
 
 Kya hai:
 - **Aaj**: day score, streak, focus timer, screen time, kadam, paani aur padhai ek nazar me

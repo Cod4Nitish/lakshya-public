@@ -1,24 +1,21 @@
 # Lakshya Public: privacy policy
 
-Last updated: 1 December 2026 · App version 1.5.0 aur uske baad
+Last updated: 1 December 2026 · App version 1.5.3 aur uske baad
 Web version: https://cod4nitish.github.io/lakshya-public/privacy.html
 
 **Saar:** Lakshya Public aapka data aapke phone pe hi rakhta hai. Koi account nahi, koi Lakshya server nahi, koi analytics, ads ya tracker nahi. Internet sirf 4 kaamon ke liye: apni key se AI (aapki marzi pe), update check, signed content update, aur Connections (agar aap jodo).
 
 ## 1. Kaunsa data banta hai (sirf phone pe)
 - Screen time: app-wise time, phone kitni baar khola, raat ka use, distraction score
-- Kadam; Health Connect se steps / neend / paani / khana (aapki ijazat se)
+- Kadam; Health Connect se steps / neend / exercise / calories / heart rate / SpO2 / weight / paani / khana (aapki ijazat se)
 - Paani, khana, focus timer, padhai ke minute (study apps, document viewer, timer)
 - Goals, Level, exam dates, tuition slots, apne trackers
-- Optional modules (default off): calls ka time, Instagram / X / YouTube me reels ya feed ka time, gaana chal raha hai ya nahi
 - Phone suraksha ka result
 - Chhota app log / crash log (bina personal data ke), sirf "Problem batao" me aapke share karne pe jaata hai
 
 ## 2. Data kahan rehta hai
 - App ke private storage me, sirf aapke phone pe. Koi server ya cloud copy nahi.
-- Call log module: phone number phone pe hi hash ho jaata hai, asli number save nahi hota.
-- Accessibility module: sirf screen ka type (reels / feed), screen ka text kabhi nahi.
-- Notification access: sirf gaana / call chal raha hai ya nahi. Messages ya notification text nahi padha jaata.
+- Version 1.5.3 se app call log, Accessibility ya Notification access nahi maangta (ye modules hata diye gaye).
 
 ## 3. Internet kab use hota hai
 Sirf in 4 cases me, seedha us service ko:
@@ -45,12 +42,9 @@ Har permission optional hai aur setup me samjhayi jaati hai. List: https://cod4n
 | Usage access | App-wise screen time, unlocks |
 | Notifications | Reminders, nudges, Phone suraksha alerts |
 | Physical activity | Step sensor se kadam |
-| Health Connect | Steps / neend / paani / khana padhna-likhna (optional) |
+| Health Connect | Steps / neend / exercise / calories / heart rate / resting heart rate / SpO2 / weight / paani / khana padhna; paani / khana likhna; purana + background padhna (sab optional, jo aap allow karo) |
 | Saare apps ki list (QUERY_ALL_PACKAGES) | Sirf Phone suraksha jaanch (phone pe hi) |
 | Display over other apps | Travel mode / focus lock / app limit ki block screen (optional) |
-| Notification access | Sirf gaana / call chal raha hai (optional) |
-| Accessibility | Reels / feed ka time, text nahi (optional, default off) |
-| Call log | Calls ka time, number hash (optional, default off) |
 | Internet + network state | Sirf section 3 ke 4 kaam |
 | Alarm app kholna (SET_ALARM) | Sone ke time pe alarm sujhaav; alarm aap khud save karte ho |
 | Startup, battery, foreground service, exact alarm, wake lock | Restart ke baad tracking, focus timer, travel mode, pedometer, time pe reminders |
