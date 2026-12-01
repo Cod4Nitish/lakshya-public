@@ -230,9 +230,15 @@
     },
     {
      "id": "ga2",
-     "t": "U2: Chatbots (ChatGPT, Gemini, Copilot, Claude, Perplexity); email, resume, research, notes",
-     "h": 6,
-     "p": 9
+     "t": "U2: Chatbots (ChatGPT, Gemini, Copilot, Claude, Perplexity); email, resume, research",
+     "h": 5,
+     "p": 8
+    },
+    {
+     "id": "ga2b",
+     "t": "U2: AI-assisted note-taking",
+     "h": 1,
+     "p": 2
     },
     {
      "id": "ga3",
@@ -384,7 +390,7 @@
    "topics": [
     {
      "id": "cs1",
-     "t": "U1: Cyber safety, threats, cybercrime, safe internet, digital footprint, public Wi-Fi risks",
+     "t": "U1: Cyber safety, threats, cybercrime, safe internet, digital footprint, public Wi-Fi",
      "h": 5,
      "p": 8
     },
