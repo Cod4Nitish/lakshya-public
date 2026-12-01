@@ -2,35 +2,79 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<title>Padho: Exam notes</title>
-<style>:root{--bg:#F6F3EE;--card:#FFFDF9;--ink:#1B1F27;--muted:#5A5F6B;--gold:#7A5C17;--line:#E3DCCF;--code:#EFEAE1}
-@media (prefers-color-scheme:dark){:root{--bg:#0A0E17;--card:#111725;--ink:#EEF2F7;--muted:#A6AFBF;--gold:#D4B46A;--line:#263043;--code:#161E2E}}
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; style-src &#x27;unsafe-inline&#x27;; script-src &#x27;none&#x27;; connect-src &#x27;none&#x27;; img-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<title>Lakshya: Exam notes</title>
+<style>:root{--bg:#F6F3EE;--bub:#FFFDF9;--ink:#1B1F27;--mut:#5A5F6B;--gold:#7A5C17;--on-gold:#FFFDF9;--line:#E3DCCF;--code:#EFEAE1;--bar:rgba(246,243,238,.96)}
+@media (prefers-color-scheme:dark){:root{--bg:#0A0E17;--bub:#121A29;--ink:#EEF2F7;--mut:#A6AFBF;--gold:#D4B46A;--on-gold:#0A0E17;--line:#263043;--code:#0E1522;--bar:rgba(10,14,23,.96)}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
-main{max-width:720px;margin:0 auto;padding:16px}
-h1{font-size:1.45rem;line-height:1.3;margin:.4em 0}
-h2{font-size:1.2rem;line-height:1.35;color:var(--gold);margin:0 0 .5em}
-h3{font-size:1rem;margin:1.1em 0 .3em;color:var(--gold)}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
 a{color:var(--gold)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:16px 0}
-.muted{color:var(--muted);font-size:.9rem}
-.simple p{margin:.5em 0}
-ul{padding-left:1.2em;margin:.3em 0}
-li{margin:.25em 0}
-pre{background:var(--code);border:1px solid var(--line);border-radius:8px;padding:10px;overflow-x:auto;font:14px/1.45 ui-monospace,Consolas,Menlo,monospace;white-space:pre;margin:.3em 0}
-details{border-top:1px solid var(--line);padding:.5em 0}
-summary{cursor:pointer;font-weight:600}
-.tip{border-left:4px solid var(--gold);padding-left:10px}
-.toc li{margin:.4em 0}
-.date{font-weight:600;color:var(--gold)}
-footer{text-align:center;color:var(--muted);font-size:.85rem;padding:24px 16px}</style>
+button,input,textarea{font:inherit;color:inherit}
+.bar{position:sticky;top:0;z-index:5;background:var(--bar);border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;gap:4px;max-width:760px;margin:0 auto;padding:0 8px;min-height:56px}
+.back{display:flex;align-items:center;justify-content:center;min-width:48px;min-height:48px;font-size:22px;text-decoration:none;color:var(--ink)}
+.ttl{flex:1;min-width:0;line-height:1.25}.ttl b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ttl small{color:var(--mut)}
+.keyb{min-height:48px;min-width:48px;padding:0 12px;border:1px solid var(--line);border-radius:24px;background:none;color:var(--gold)}
+.chips{display:flex;gap:8px;overflow-x:auto;max-width:760px;margin:0 auto;padding:0 12px 8px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip,.sug{flex:none;display:inline-flex;align-items:center;min-height:48px;padding:0 16px;border:1px solid var(--line);border-radius:24px;background:var(--bub);color:var(--ink);text-decoration:none;white-space:nowrap;cursor:pointer}
+.chip.on{border-color:var(--gold);color:var(--gold);font-weight:600}
+main{max-width:760px;margin:0 auto;padding:8px 12px 24px}
+.js main{padding-bottom:170px}
+.topic{scroll-margin-top:120px}
+.div{display:flex;align-items:center;gap:10px;margin:24px 0 12px;color:var(--mut);font-size:.82rem;text-align:center}
+.div:before,.div:after{content:"";flex:1;border-top:1px solid var(--line)}
+.div span{max-width:80%}
+.msg{display:flex;flex-direction:column;align-items:flex-start;margin:8px 0;scroll-margin-top:120px}
+.msg.me{align-items:flex-end}
+.who{font-size:.78rem;font-weight:600;color:var(--gold);margin:0 0 2px 12px}
+.bub{max-width:92%;background:var(--bub);border:1px solid var(--line);border-radius:4px 18px 18px 18px;padding:10px 14px;overflow-wrap:anywhere}
+.me .bub{background:var(--gold);color:var(--on-gold);border-color:var(--gold);border-radius:18px 4px 18px 18px;white-space:pre-wrap}
+.bub p{margin:.35em 0}.bub ul,.bub ol{margin:.3em 0;padding-left:1.25em}.bub li{margin:.2em 0}
+.lab{font-weight:600;color:var(--gold);margin:0 0 .2em}
+.bub code{font:.9em ui-monospace,Consolas,Menlo,monospace;background:var(--code);border-radius:4px;padding:0 3px}
+pre{background:var(--code);border:1px solid var(--line);border-radius:10px;padding:10px;margin:.4em 0;overflow-x:auto;font:13.5px/1.45 ui-monospace,Consolas,Menlo,monospace;white-space:pre}
+pre code{background:none;padding:0}
+.cbar{display:flex;align-items:center;justify-content:space-between;color:var(--mut);font-size:.82rem}
+.copy{min-height:48px;min-width:64px;border:0;background:none;color:var(--gold);font-weight:600;cursor:pointer}
+details{margin-top:6px}
+summary{display:inline-flex;align-items:center;min-height:48px;padding:0 16px;border:1px solid var(--gold);border-radius:24px;color:var(--gold);cursor:pointer;list-style:none;font-weight:600}
+summary::-webkit-details-marker{display:none}
+details[open] summary{background:var(--gold);color:var(--on-gold)}
+.ans{margin:.5em 0 0}
+.err{color:var(--mut)}
+.act{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.act button{min-height:48px;padding:0 16px;border:1px solid var(--gold);border-radius:24px;background:none;color:var(--gold);cursor:pointer}
+.dots:after{content:"...";display:inline-block;animation:bl 1s steps(4) infinite;width:1.5em;overflow:hidden;vertical-align:bottom}
+@keyframes bl{0%{width:0}100%{width:1.5em}}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--bar);border-top:1px solid var(--line);padding:6px 0 calc(8px + env(safe-area-inset-bottom))}
+.sugs{display:flex;gap:8px;overflow-x:auto;max-width:760px;margin:0 auto;padding:2px 12px 8px;scrollbar-width:none}
+.sugs::-webkit-scrollbar{display:none}
+.cmp{display:flex;gap:8px;align-items:flex-end;max-width:760px;margin:0 auto;padding:0 12px}
+.cmp textarea{flex:1;min-height:48px;max-height:140px;resize:none;border:1px solid var(--line);border-radius:24px;background:var(--bub);padding:12px 16px}
+.send{min-width:48px;min-height:48px;border:0;border-radius:24px;background:var(--gold);color:var(--on-gold);font-size:20px;cursor:pointer}
+.send:disabled{opacity:.5}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:9;max-width:760px;margin:0 auto;background:var(--bub);border:1px solid var(--line);border-radius:18px 18px 0 0;padding:16px 16px calc(16px + env(safe-area-inset-bottom));box-shadow:0 -8px 30px rgba(0,0,0,.25)}
+.sheet h2{margin:0 0 4px;font-size:1.1rem}
+.sheet input{width:100%;min-height:48px;margin:8px 0;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.mut{color:var(--mut);font-size:.85rem}
+.card{display:block;min-height:48px;padding:14px 16px;margin:10px 0;border:1px solid var(--line);border-radius:18px;background:var(--bub);color:var(--ink);text-decoration:none}
+.card b{display:block}.card .d{color:var(--gold);font-weight:600}
+[hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+footer{text-align:center;color:var(--mut);font-size:.82rem;padding:8px 16px 24px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}</style>
 </head>
 <body>
+<header class="bar"><div class="top"><div class="ttl" style="padding-left:8px"><b>Lakshya</b><small>Exam notes, chat ki tarah</small></div></div></header>
 <main>
-<h1>Padho: Exam notes</h1><p class="muted">BTE Delhi Diploma CSE, 5th sem. Simple Hinglish notes, phone pe padhne ke liye.</p><nav class="card"><h2>Subjects aur exam dates</h2><ul class="toc"><li><span class="date">2 Dec 2026</span><br><a href="py.html">Python Programming (CSE-3-514-T)</a> <span class="muted">(8 lessons)</span></li><li><span class="date">3 Dec 2026</span><br><a href="dbms.html">Database Management System (CSE-3-501-T)</a> <span class="muted">(9 lessons)</span></li><li><span class="date">4 Dec 2026</span><br>GenAI Tools (CSE-3-504-T) <span class="muted">(notes jald aa rahe hain)</span></li><li><span class="date">5 Dec 2026</span><br>Software Engineering (CSE-3-503-T) <span class="muted">(notes jald aa rahe hain)</span></li><li><span class="date">7 Dec 2026</span><br><a href="cyber.html">Cyber Security (CSE-3-505-T)</a> <span class="muted">(6 lessons)</span></li><li><span class="date">12 Dec 2026</span><br><a href="iot.html">Internet of Things (CSE-3-510-T)</a> <span class="muted">(9 lessons)</span></li></ul></nav>
-</main>
+<div class="msg"><div class="who">Lakshya</div><div class="bub"><p>Namaste! Main Lakshya hoon, tumhara padhai dost.</p><p>Neeche apna subject chuno. Har subject me topic-wise simple Hinglish notes, examples, exam tips aur khud check karne wale sawaal hain. Exam dates bhi saath me likhi hain.</p></div></div>
+<div class="msg"><div class="bub" style="width:92%"><p class="lab">Subjects aur exam dates</p><a class="card" href="py.html"><span class="d">2 Dec 2026</span><b>Python Programming (CSE-3-514-T)</b><span class="mut">8 topics · padhna shuru karo &rarr;</span></a><a class="card" href="dbms.html"><span class="d">3 Dec 2026</span><b>Database Management System (CSE-3-501-T)</b><span class="mut">9 topics · padhna shuru karo &rarr;</span></a><a class="card" href="genai.html"><span class="d">4 Dec 2026</span><b>GenAI Tools (CSE-3-504-T)</b><span class="mut">9 topics · padhna shuru karo &rarr;</span></a><a class="card" href="se.html"><span class="d">5 Dec 2026</span><b>Software Engineering (CSE-3-503-T)</b><span class="mut">9 topics · padhna shuru karo &rarr;</span></a><a class="card" href="cyber.html"><span class="d">7 Dec 2026</span><b>Cyber Security (CSE-3-505-T)</b><span class="mut">6 topics · padhna shuru karo &rarr;</span></a><a class="card" href="iot.html"><span class="d">12 Dec 2026</span><b>Internet of Things (CSE-3-510-T)</b><span class="mut">9 topics · padhna shuru karo &rarr;</span></a></div></div>
 <footer>Simple study notes. Doubt ho to textbook / teacher se confirm karo.</footer>
+</main>
 </body>
 </html>
