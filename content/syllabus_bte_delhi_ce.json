@@ -1,146 +1,899 @@
 {
-"schema": "lakshya-public/syllabus/v1",
-"id": "bte_delhi_ce_final",
-"title": { "hi": "BTE Delhi - Diploma Computer Engg (final year: 5th + 6th sem)", "en": "BTE Delhi - Diploma Computer Engg (final year: 5th + 6th sem)" },
-"note": { "hi": "Verify karo: ye subjects BTE Delhi ke ek purane official third-year scheme se liye gaye hain. Revised curriculum (w.e.f. 2023-24, 1st sem se lagu) ke 5th/6th sem subjects alag ho sakte hain. Apne college notice / BTE Delhi ke official curriculum se milaao aur apne subjects edit kar lo. Exam dates aur date sheet khud daalo.", "en": "Verify: these subjects come from an older official BTE Delhi third-year scheme. The revised curriculum (w.e.f. 2023-24, starting from 1st sem) may have different 5th/6th sem subjects. Match with your college notice / the official BTE Delhi curriculum and edit your subjects. Enter exam dates and the date sheet yourself." },
-"verified": false,
-"sources": ["BTE Delhi, Computer Engineering detailed contents, third year (older official scheme copy)", "BTE Delhi revised first-semester curriculum w.e.f. 2023-24 (shows the scheme was revised)", "DTTE Delhi diploma admission bulletin (industrial training is part of the course)"],
-"subjects": [
- { "id": "ctm", "short": "CTM", "sem": 5, "verified": false, "title": { "hi": "Computer Troubleshooting & Maintenance", "en": "Computer Troubleshooting & Maintenance" },
-   "practice": { "hi": "short answers + diagrams", "en": "short answers + diagrams" },
-   "revision": { "hi": "SMPS block diagram, MTBF / MTTR definitions aur har peripheral ke symptom -> remedy ki table banao.", "en": "Make the SMPS block diagram, MTBF / MTTR definitions and a symptom -> remedy table per peripheral." },
-   "exam_tips": { "hi": "Pehle: preventive maintenance, fault finding methods, SMPS, virus types. Har answer me ek diagram / table.", "en": "First: preventive maintenance, fault-finding methods, SMPS, virus types. Add a diagram / table to each answer." },
-   "practical": { "hi": "Practical / viva: PC assemble-disassemble steps, diagnostics chalana, ports aur cards pehchaanna, virus scan. Practical file poori rakho.", "en": "Practical / viva: PC assembly-disassembly steps, running diagnostics, identifying ports and cards, virus scan. Keep the practical file complete." },
-   "topics": [ { "id": "ctm1", "t": "Servicing and maintenance concepts: reliability, MTBF, MTTR, preventive maintenance", "h": 3, "p": 6, "imp": true },
-     { "id": "ctm2", "t": "Breakdown maintenance and field servicing", "h": 2, "p": 3 },
-     { "id": "ctm3", "t": "Fault location: visual inspection, diagnostic software, error logging", "h": 3, "p": 5, "imp": true },
-     { "id": "ctm4", "t": "Symptoms and remedies: printer, monitor, hard disk, mouse, keyboard, motherboard", "h": 4, "p": 8, "imp": true },
-     { "id": "ctm5", "t": "Power supply: linear vs SMPS, power-good signal, SMPS troubleshooting", "h": 3, "p": 5, "imp": true },
-     { "id": "ctm6", "t": "Viruses: types, detection, prevention, removal; utility tools", "h": 2, "p": 4 } ] },
- { "id": "cn5", "short": "CN", "sem": 5, "verified": false, "title": { "hi": "Computer Network", "en": "Computer Network" },
-   "practice": { "hi": "questions + diagrams", "en": "questions + diagrams" },
-   "revision": { "hi": "OSI vs TCP/IP table, stop-and-wait / sliding window diagram, devices (hub, switch, router, gateway) ka farq.", "en": "OSI vs TCP/IP table, stop-and-wait / sliding-window diagram, differences between hub, switch, router, gateway." },
-   "exam_tips": { "hi": "Pehle: OSI + TCP/IP, topologies, data link protocols, devices, IEEE 802 standards, security basics.", "en": "First: OSI + TCP/IP, topologies, data-link protocols, devices, IEEE 802 standards, security basics." },
-   "practical": { "hi": "Practical / viva: cable crimping (straight / cross), NIC, LAN setup, IP configure karna, ping / ipconfig, network troubleshooting.", "en": "Practical / viva: cable crimping (straight / cross), NIC, LAN setup, configuring IP, ping / ipconfig, network troubleshooting." },
-   "topics": [ { "id": "cn51", "t": "Network needs, applications, topologies, protocols and interfaces", "h": 2, "p": 4 },
-     { "id": "cn52", "t": "OSI and TCP/IP reference models, comparison", "h": 3, "p": 5, "imp": true },
-     { "id": "cn53", "t": "Transmission media and switching techniques", "h": 3, "p": 4 },
-     { "id": "cn54", "t": "Data link layer: functions, stop-and-wait, sliding window", "h": 3, "p": 5, "imp": true },
-     { "id": "cn55", "t": "IEEE 802.3 / 802.4 / 802.5, Fast Ethernet, FDDI, fibre optics", "h": 3, "p": 4 },
-     { "id": "cn56", "t": "Network layer: routing, internetworking; repeater, hub, switch, bridge, router, gateway", "h": 3, "p": 5, "imp": true },
-     { "id": "cn57", "t": "Transport layer: services, sockets, UDP", "h": 2, "p": 3 },
-     { "id": "cn58", "t": "Broadband networks: ISDN, ATM, VSAT, ADSL", "h": 2, "p": 3 },
-     { "id": "cn59", "t": "Network security: cryptography, DES, public-key, firewalls", "h": 3, "p": 4, "imp": true } ] },
- { "id": "java", "short": "Java", "sem": 5, "verified": false, "title": { "hi": "Programming in Java", "en": "Programming in Java" },
-   "practice": { "hi": "programs", "en": "programs" },
-   "revision": { "hi": "Har unit ke 3 programs bina dekhe likho: class + constructor, inheritance + overriding, interface, try-catch, string / array.", "en": "Write 3 programs per unit from memory: class + constructor, inheritance + overriding, interface, try-catch, string / array." },
-   "exam_tips": { "hi": "Pehle: OOP concepts, classes / constructors, inheritance, packages + interfaces, exception handling. Programs saaf indentation me.", "en": "First: OOP concepts, classes / constructors, inheritance, packages + interfaces, exception handling. Write programs with clean indentation." },
-   "practical": { "hi": "Practical / viva: JDK se compile-run, JVM / bytecode, overloading vs overriding, abstract class vs interface, checked vs unchecked exceptions.", "en": "Practical / viva: compile-run with the JDK, JVM / bytecode, overloading vs overriding, abstract class vs interface, checked vs unchecked exceptions." },
-   "topics": [ { "id": "jv1", "t": "Java basics: features, architecture (JVM, bytecode), JDK, OOP concepts", "h": 3, "p": 4, "imp": true },
-     { "id": "jv2", "t": "Language basics: tokens, data types, type casting, operators, control flow", "h": 4, "p": 12 },
-     { "id": "jv3", "t": "Classes and objects: constructors, overloading, access modifiers, static, final, abstract", "h": 5, "p": 10, "imp": true },
-     { "id": "jv4", "t": "Inheritance and method overriding", "h": 3, "p": 6, "imp": true },
-     { "id": "jv5", "t": "Arrays, strings, StringBuffer, Vector, wrapper classes", "h": 4, "p": 10 },
-     { "id": "jv6", "t": "Packages and interfaces", "h": 3, "p": 5, "imp": true },
-     { "id": "jv7", "t": "Exception handling: try, catch, finally, throw, own exceptions", "h": 3, "p": 6, "imp": true },
-     { "id": "jv8", "t": "Applets and graphics basics", "h": 3, "p": 4 } ] },
- { "id": "edm", "short": "EDM", "sem": 5, "verified": false, "title": { "hi": "Entrepreneurship Development & Management", "en": "Entrepreneurship Development & Management" },
-   "practice": { "hi": "short / long answers", "en": "short / long answers" },
-   "revision": { "hi": "Support institutions (DIC, SIDBI, NABARD, NSIC) ki ek line wali list, business organisation types ki comparison table.", "en": "A one-line list of support institutions (DIC, SIDBI, NABARD, NSIC) and a comparison table of business organisation types." },
-   "exam_tips": { "hi": "Pehle: entrepreneur ke gun, support system, project report / feasibility, business organisation types, management ke functions.", "en": "First: qualities of an entrepreneur, support system, project report / feasibility, types of business organisation, functions of management." },
-   "practical": { "hi": "Is subject me practical nahi (purane scheme me). Viva ho to: apna ek business idea aur uski project report 2 minute me samjhaana.", "en": "No practical in the older scheme. If there is a viva: explain your own business idea and its project report in 2 minutes." },
-   "topics": [ { "id": "edm1", "t": "Entrepreneurship: concept, need, qualities of an entrepreneur", "h": 2, "p": 3, "imp": true },
-     { "id": "edm2", "t": "Support system: DIC, banks, SFC, SIDBI, NABARD, NSIC", "h": 2, "p": 3, "imp": true },
-     { "id": "edm3", "t": "Market survey and opportunity identification, starting a small-scale unit", "h": 3, "p": 3 },
-     { "id": "edm4", "t": "Project report: preliminary report, techno-economic feasibility, viability", "h": 3, "p": 3, "imp": true },
-     { "id": "edm5", "t": "Business organisations: proprietorship, partnership, company, cooperative", "h": 2, "p": 3, "imp": true },
-     { "id": "edm6", "t": "Management: principles and functions, production, inventory, finance, marketing, personnel", "h": 3, "p": 4 } ] },
- { "id": "cw3", "short": "Workshop III", "sem": 5, "verified": false, "title": { "hi": "Computer Workshop III (practical)", "en": "Computer Workshop III (practical)" },
-   "practice": { "hi": "lab exercises", "en": "lab exercises" },
-   "revision": { "hi": "Practical file ke har exercise ka output screenshot / likha hua rakho; HTML tags aur ek chhota C# program yaad rakho.", "en": "Keep the output of each practical-file exercise; remember the HTML tags and one small C# program." },
-   "exam_tips": { "hi": "Practical subject: file poori, har exercise khud chala ke dekho.", "en": "Practical subject: complete file, run every exercise yourself." },
-   "practical": { "hi": "Viva: HTML structure, forms / tables, XML kya hai, .NET framework ke parts, console vs windows app, C# data types.", "en": "Viva: HTML structure, forms / tables, what XML is, parts of the .NET framework, console vs windows app, C# data types." },
-   "topics": [ { "id": "cw31", "t": "Web pages with HTML: links, images, tables, forms, style sheets, DHTML", "h": 4, "p": 8 },
-     { "id": "cw32", "t": ".NET framework overview, base classes, console / windows / web forms", "h": 3, "p": 4 },
-     { "id": "cw33", "t": "XML overview and use", "h": 2, "p": 3 },
-     { "id": "cw34", "t": "Visual Studio IDE and C# basics: data types, control flow, classes", "h": 4, "p": 6 } ] },
- { "id": "cg", "short": "CG", "sem": 6, "verified": false, "title": { "hi": "Computer Graphics", "en": "Computer Graphics" },
-   "practice": { "hi": "algorithm dry runs + programs", "en": "algorithm dry runs + programs" },
-   "revision": { "hi": "DDA aur Bresenham ka ek-ek example haath se; transformation matrices ki sheet.", "en": "One hand-worked example each of DDA and Bresenham; a sheet of transformation matrices." },
-   "exam_tips": { "hi": "Pehle: display devices, line / circle algorithms, 2D transformations, clipping, window-viewport.", "en": "First: display devices, line / circle algorithms, 2D transformations, clipping, window-viewport." },
-   "practical": { "hi": "Practical / viva: line, circle, polygon draw karne ke programs; transformation ka program; algorithm step-by-step samjhaana.", "en": "Practical / viva: programs to draw lines, circles, polygons; a transformation program; explaining an algorithm step by step." },
-   "topics": [ { "id": "cg1", "t": "Display devices: raster vs random scan, CRT / flat panel basics", "h": 2, "p": 3 },
-     { "id": "cg2", "t": "Output primitives: DDA and Bresenham line, midpoint circle", "h": 4, "p": 8, "imp": true },
-     { "id": "cg3", "t": "2D transformations: translation, rotation, scaling, reflection, shear", "h": 4, "p": 8, "imp": true },
-     { "id": "cg4", "t": "Windowing, viewport, clipping (line, polygon)", "h": 3, "p": 5, "imp": true },
-     { "id": "cg5", "t": "3D basics and projections", "h": 3, "p": 3 },
-     { "id": "cg6", "t": "Curves and animation basics", "h": 2, "p": 2 } ] },
- { "id": "el_se", "short": "Elective: SE", "sem": 6, "verified": false, "title": { "hi": "Elective: Software Engineering", "en": "Elective: Software Engineering" },
-   "practice": { "hi": "diagrams + case studies", "en": "diagrams + case studies" },
-   "revision": { "hi": "SDLC models ke diagram + fayde / nuksaan; apne project ka DFD + SRS.", "en": "SDLC model diagrams + pros / cons; your project's DFD + SRS." },
-   "exam_tips": { "hi": "Elective sirf ek hota hai - jo aapka hai wahi rakho, baaki hata do.", "en": "You take only one elective - keep yours, remove the others." },
-   "topics": [ { "id": "ese1", "t": "SDLC and process models (waterfall, prototype, spiral, agile)", "h": 4, "p": 4, "imp": true },
-     { "id": "ese2", "t": "Requirements and SRS", "h": 2, "p": 2 }, { "id": "ese3", "t": "Design: DFD, ER, UML basics", "h": 3, "p": 4 },
-     { "id": "ese4", "t": "Testing: black box, white box, levels", "h": 3, "p": 3, "imp": true }, { "id": "ese5", "t": "Maintenance, estimation and quality basics", "h": 2, "p": 2 } ] },
- { "id": "el_aca", "short": "Elective: ACSA", "sem": 6, "verified": false, "title": { "hi": "Elective: Advanced Computer System Architecture", "en": "Elective: Advanced Computer System Architecture" },
-   "practice": { "hi": "questions + diagrams", "en": "questions + diagrams" },
-   "revision": { "hi": "Pipeline aur memory hierarchy ke diagram; RISC vs CISC table.", "en": "Pipeline and memory-hierarchy diagrams; RISC vs CISC table." },
-   "topics": [ { "id": "eac1", "t": "Instruction set design, RISC vs CISC", "h": 3, "p": 3 }, { "id": "eac2", "t": "Pipelining and hazards", "h": 4, "p": 4, "imp": true },
-     { "id": "eac3", "t": "Memory hierarchy and cache", "h": 3, "p": 3 }, { "id": "eac4", "t": "Parallel processing basics", "h": 3, "p": 2 } ] },
- { "id": "el_mm", "short": "Elective: Multimedia", "sem": 6, "verified": false, "title": { "hi": "Elective: Multimedia Application", "en": "Elective: Multimedia Application" },
-   "practice": { "hi": "questions + small projects", "en": "questions + small projects" },
-   "revision": { "hi": "Image / audio / video formats aur compression types ki table.", "en": "Table of image / audio / video formats and compression types." },
-   "topics": [ { "id": "emm1", "t": "Multimedia elements: text, image, audio, video, animation", "h": 3, "p": 3 }, { "id": "emm2", "t": "File formats and compression (lossy vs lossless)", "h": 3, "p": 3, "imp": true },
-     { "id": "emm3", "t": "Multimedia authoring tools", "h": 2, "p": 2 }, { "id": "emm4", "t": "Multimedia applications and hardware", "h": 2, "p": 2 } ] },
- { "id": "el_ns", "short": "Elective: NetSec", "sem": 6, "verified": false, "title": { "hi": "Elective: Network Security", "en": "Elective: Network Security" },
-   "practice": { "hi": "questions + diagrams", "en": "questions + diagrams" },
-   "revision": { "hi": "Attacks ki list, symmetric vs asymmetric table, firewall types.", "en": "List of attacks, symmetric vs asymmetric table, firewall types." },
-   "topics": [ { "id": "ens1", "t": "Security goals, threats and attacks", "h": 2, "p": 3 }, { "id": "ens2", "t": "Symmetric and public-key cryptography, digital signatures", "h": 4, "p": 4, "imp": true },
-     { "id": "ens3", "t": "Firewalls, IDS, VPN basics", "h": 3, "p": 3, "imp": true }, { "id": "ens4", "t": "Web and email security (SSL / TLS, HTTPS)", "h": 3, "p": 3 } ] }
-],
-"lists": {
- "project_milestones": [
-   { "id": "pm1", "hi": "Team + topic final, guide se baat", "en": "Team + topic final, talk to the guide" },
-   { "id": "pm2", "hi": "Synopsis / abstract likh ke approve karwao", "en": "Write the synopsis / abstract and get it approved" },
-   { "id": "pm3", "hi": "Requirements + design (SRS, DFD / ER, screens ka sketch)", "en": "Requirements + design (SRS, DFD / ER, screen sketches)" },
-   { "id": "pm4", "hi": "Module 1 bana ke chala ke dekho", "en": "Build module 1 and run it" },
-   { "id": "pm5", "hi": "Baaki modules + database jodo", "en": "Add the remaining modules + database" },
-   { "id": "pm6", "hi": "Testing: test cases likho, bugs theek karo", "en": "Testing: write test cases, fix bugs" },
-   { "id": "pm7", "hi": "Project report: chapters, diagrams, screenshots, references", "en": "Project report: chapters, diagrams, screenshots, references" },
-   { "id": "pm8", "hi": "PPT + demo ki practice (5-7 min)", "en": "PPT + demo practice (5-7 min)" },
-   { "id": "pm9", "hi": "Final submission (report + code ki copy / backup)", "en": "Final submission (report + a copy / backup of the code)" },
-   { "id": "pm10", "hi": "Viva: har member apna hissa samjha sake", "en": "Viva: every member can explain their own part" } ],
- "internship": [
-   { "id": "in1", "hi": "College T&P / training cell se rules aur duration poochho", "en": "Ask the college T&P / training cell for the rules and duration" },
-   { "id": "in2", "hi": "Jagah dhoondo: college list, NATS apprenticeship portal, local IT companies", "en": "Find a place: college list, NATS apprenticeship portal, local IT companies" },
-   { "id": "in3", "hi": "1 page resume + chhota cover message", "en": "1-page resume + a short cover message" },
-   { "id": "in4", "hi": "Offer / joining letter college me jama karo", "en": "Submit the offer / joining letter to the college" },
-   { "id": "in5", "hi": "Roz ki diary / logbook: kya kiya, kya seekha", "en": "Daily diary / logbook: what you did, what you learned" },
-   { "id": "in6", "hi": "Certificate lena na bhoolo", "en": "Don't forget the certificate" },
-   { "id": "in7", "hi": "Training report + presentation / viva", "en": "Training report + presentation / viva" } ],
- "revision_internal": [
-   { "id": "ri1", "hi": "Har subject ke class notes poore", "en": "Class notes complete for each subject" },
-   { "id": "ri2", "hi": "Assignments + practical file poori aur sign karwayi", "en": "Assignments + practical file complete and signed" },
-   { "id": "ri3", "hi": "Test wale units ke short notes (1 page / unit)", "en": "Short notes for the test units (1 page / unit)" },
-   { "id": "ri4", "hi": "Har subject ka 1 sample / pichhla paper solve", "en": "Solve 1 sample / previous paper per subject" },
-   { "id": "ri5", "hi": "Test se pehle raat: sirf short notes, time pe neend", "en": "Night before the test: only short notes, sleep on time" } ],
- "revision_endsem": [
-   { "id": "re1", "hi": "Date sheet app me daalo (har paper ki date)", "en": "Enter the date sheet in the app (each paper's date)" },
-   { "id": "re2", "hi": "Pass 1: har subject ke core / important topics", "en": "Pass 1: core / important topics of each subject" },
-   { "id": "re3", "hi": "Pass 2: pichhle saalon ke papers (PYQ) time laga ke", "en": "Pass 2: previous years' papers (PYQ), timed" },
-   { "id": "re4", "hi": "Pass 3: formula / diagram / definition sheet", "en": "Pass 3: formula / diagram / definition sheet" },
-   { "id": "re5", "hi": "Practical + viva ke common sawaal", "en": "Common practical + viva questions" },
-   { "id": "re6", "hi": "Paper se pehle raat: halka revision, 7+ ghante neend", "en": "Night before a paper: light revision, 7+ hours of sleep" } ],
- "exam_day": [
-   { "id": "ed1", "hi": "Admit card / ID card, pen (2), pencil, scale", "en": "Admit card / ID card, 2 pens, pencil, ruler" },
-   { "id": "ed2", "hi": "Paani ki bottle, halka nashta", "en": "Water bottle, light breakfast" },
-   { "id": "ed3", "hi": "Time se pehle pahuncho", "en": "Reach before time" },
-   { "id": "ed4", "hi": "Pehle poora paper padho, aasaan sawaal pehle", "en": "Read the whole paper first, easy questions first" },
-   { "id": "ed5", "hi": "Aakhri 10 min: answers check, numbering sahi", "en": "Last 10 min: check answers and numbering" } ]
-},
-"notes": {
- "pyq": { "hi": "PYQ solved tracker: har subject ke pichhle saalon ke papers - college library / seniors / college notice board se. Jo mile wahi solve karo; ginti app rakhega.", "en": "PYQ solved tracker: previous years' papers per subject - from the college library / seniors / notice board. Solve whatever you get; the app keeps the count." },
- "practical_viva": { "hi": "Practical / viva: file poori aur sign, har experiment ka aim + output yaad, 'kyun' wale sawaal (kyun ye command / ye algorithm) taiyaar.", "en": "Practical / viva: file complete and signed, aim + output of every experiment, ready for 'why' questions (why this command / algorithm)." },
- "industrial_training": { "hi": "Industrial training course ka hissa hota hai (aam taur pe kuch hafte). Kab aur kitne hafte - apne college se confirm karo.", "en": "Industrial training is part of the course (usually a few weeks). When and how many weeks - confirm with your college." }
-}
+ "schema": "lakshya-public/syllabus/v1",
+ "id": "bte_delhi_ce_final",
+ "title": {
+  "hi": "BTE Delhi - Diploma Computer Engg (5th sem revised + 6th sem)",
+  "en": "BTE Delhi - Diploma Computer Engg (5th sem revised + 6th sem)"
+ },
+ "note": {
+  "hi": "5th sem (revised scheme, codes CSE-3-5xx): Python, DBMS, GenAI Tools, Software Engg, Cyber Security, IoT - units aur hours official syllabus copy se. English aur Data Mining ka syllabus yahan nahi hai: apne notes se topics jodo. 6th sem subjects abhi purane scheme se hain (verify karo). Exam dates aur date sheet khud daalo.",
+  "en": "5th sem (revised scheme, codes CSE-3-5xx): Python, DBMS, GenAI Tools, Software Engg, Cyber Security, IoT - units and hours from an official syllabus copy. English and Data Mining syllabi are not here: add topics from your notes. 6th sem subjects are still from the older scheme (verify). Enter exam dates and the date sheet yourself."
+ },
+ "verified": false,
+ "sources": [
+  "BTE Delhi revised 5th sem syllabus copies (CSE-3-501-T, 503-T, 504-T, 505-T, 510-T, 514-T), checked unit by unit, Dec 2026",
+  "BTE Delhi, Computer Engineering detailed contents, third year (older official scheme copy)",
+  "BTE Delhi revised first-semester curriculum w.e.f. 2023-24 (shows the scheme was revised)",
+  "DTTE Delhi diploma admission bulletin (industrial training is part of the course)"
+ ],
+ "subjects": [
+  {
+   "id": "py",
+   "short": "Python",
+   "sem": 5,
+   "verified": true,
+   "title": {
+    "hi": "Python Programming (CSE-3-514-T)",
+    "en": "Python Programming (CSE-3-514-T)"
+   },
+   "practice": {
+    "hi": "short + long answers, definitions, examples",
+    "en": "short + long answers, definitions, examples"
+   },
+   "revision": {
+    "hi": "Har unit ke 5-5 chhote programs bina dekhe likho: data types, if/loops, list/dict methods, function + lambda, file read/write + try/except, class + inheritance.",
+    "en": "Write 5 short programs per unit without looking: data types, if/loops, list/dict methods, function + lambda, file read/write + try/except, class + inheritance."
+   },
+   "exam_tips": {
+    "hi": "Program wale sawaal me pehle logic 2 line me likho, phir code, phir sample output. Operators aur loop control (break/continue/pass) ke chhote examples yaad rakho.",
+    "en": "For program questions write the logic in 2 lines, then code, then sample output. Remember small examples of operators and loop control (break/continue/pass)."
+   },
+   "practical": {
+    "hi": "Practical / viva: list vs tuple vs set vs dict, mutable vs immutable, lambda, file modes (r/w/a), try-except-finally, constructor __init__, inheritance types.",
+    "en": "Practical / viva: list vs tuple vs set vs dict, mutable vs immutable, lambda, file modes (r/w/a), try-except-finally, constructor __init__, inheritance types."
+   },
+   "topics": [
+    {
+     "id": "py1a",
+     "t": "U1: Intro, features, scripting vs programming, variables, constants, indentation, comments",
+     "h": 3,
+     "p": 4
+    },
+    {
+     "id": "py1b",
+     "t": "U1: Data types (number, string, list, tuple, dict, set), input/output, all operators",
+     "h": 3,
+     "p": 4,
+     "imp": true
+    },
+    {
+     "id": "py2",
+     "t": "U2: if, if-else, elif, nested if; while, for, nested loops; break, continue, pass",
+     "h": 5,
+     "p": 8,
+     "imp": true
+    },
+    {
+     "id": "py3",
+     "t": "U3: Lists, tuples, sets, dictionaries: create, access, update, delete, built-in methods",
+     "h": 6,
+     "p": 9,
+     "imp": true
+    },
+    {
+     "id": "py4",
+     "t": "U4: Functions (arguments, return, lambda), modules, packages (NumPy, Matplotlib intro)",
+     "h": 6,
+     "p": 9,
+     "imp": true
+    },
+    {
+     "id": "py5a",
+     "t": "U5: File handling: open, read, write, modes, exception handling",
+     "h": 3,
+     "p": 4,
+     "imp": true
+    },
+    {
+     "id": "py5b",
+     "t": "U5: OOP: class, object, constructor, inheritance, polymorphism, encapsulation, abstraction",
+     "h": 4,
+     "p": 6,
+     "imp": true
+    }
+   ]
+  },
+  {
+   "id": "dbms",
+   "short": "DBMS",
+   "sem": 5,
+   "verified": true,
+   "title": {
+    "hi": "Database Management System (CSE-3-501-T)",
+    "en": "Database Management System (CSE-3-501-T)"
+   },
+   "practice": {
+    "hi": "short + long answers, definitions, examples",
+    "en": "short + long answers, definitions, examples"
+   },
+   "revision": {
+    "hi": "Normalization (1NF se BCNF) ka ek hi table pe step-by-step example banao; 10 SQL queries (joins, group by, having, sub-query) haath se likho; ACID ek line me.",
+    "en": "Make one step-by-step normalization example (1NF to BCNF) on a single table; hand-write 10 SQL queries (joins, group by, having, sub-query); ACID in one line each."
+   },
+   "exam_tips": {
+    "hi": "ER diagram wale sawaal me notation saaf rakho; relational algebra me symbol + example; SQL answer me query + output table.",
+    "en": "Keep ER notation clean; for relational algebra give symbol + example; for SQL give query + output table."
+   },
+   "practical": {
+    "hi": "Practical / viva: DDL vs DML vs DCL, primary vs foreign vs candidate key, join types, view, index, ACID, normal forms.",
+    "en": "Practical / viva: DDL vs DML vs DCL, primary vs foreign vs candidate key, join types, view, index, ACID, normal forms."
+   },
+   "topics": [
+    {
+     "id": "db1",
+     "t": "U1: DB vs files, concepts, architecture, Codd's 12 rules, independence, users, data models",
+     "h": 3,
+     "p": 4
+    },
+    {
+     "id": "db2",
+     "t": "U2: ER model, strong/weak entity, cardinality, extended ER, ER to table mapping",
+     "h": 4,
+     "p": 6,
+     "imp": true
+    },
+    {
+     "id": "db3",
+     "t": "U3: Relational model (schema, instance, keys, constraints), relational algebra queries",
+     "h": 5,
+     "p": 8,
+     "imp": true
+    },
+    {
+     "id": "db4",
+     "t": "U4: Functional dependency, inference rules, closure, normalization 1NF to 5NF and BCNF",
+     "h": 6,
+     "p": 9,
+     "imp": true
+    },
+    {
+     "id": "db5a",
+     "t": "U5: SQL DDL/DML/DCL, constraints, aggregate/numeric/string functions",
+     "h": 3,
+     "p": 4,
+     "imp": true
+    },
+    {
+     "id": "db5b",
+     "t": "U5: SQL group by, having, order by, joins, sub-queries, views",
+     "h": 3,
+     "p": 4,
+     "imp": true
+    },
+    {
+     "id": "db6a",
+     "t": "U6: Transactions: ACID, states, schedules, deadlocks; storage, indexing, backup, recovery",
+     "h": 3,
+     "p": 5,
+     "imp": true
+    },
+    {
+     "id": "db6b",
+     "t": "U6: NoSQL, MongoDB, data warehousing, OLAP, big data, cloud databases",
+     "h": 3,
+     "p": 4
+    }
+   ]
+  },
+  {
+   "id": "genai",
+   "short": "GenAI",
+   "sem": 5,
+   "verified": true,
+   "title": {
+    "hi": "GenAI Tools (CSE-3-504-T)",
+    "en": "GenAI Tools (CSE-3-504-T)"
+   },
+   "practice": {
+    "hi": "short + long answers, definitions, examples",
+    "en": "short + long answers, definitions, examples"
+   },
+   "revision": {
+    "hi": "Prompt types (zero/one/few-shot, role, chained) ke ek-ek example; har unit ke 2 tools + unka use; ethics ke 6 points (bias, hallucination, privacy, IP, misinformation, jobs).",
+    "en": "One example per prompt type (zero/one/few-shot, role, chained); 2 tools per unit with their use; the 6 ethics points (bias, hallucination, privacy, IP, misinformation, jobs)."
+   },
+   "exam_tips": {
+    "hi": "Comparison wale sawaal (traditional vs generative AI) table me likho; tool ke naam ke saath ek real use-case do.",
+    "en": "Write comparisons (traditional vs generative AI) as a table; give one real use-case with each tool name."
+   },
+   "practical": {
+    "hi": "Practical / viva: prompt engineering examples, AI se resume / email draft, image prompt, code explain karwana, AI code ke risks.",
+    "en": "Practical / viva: prompt engineering examples, AI resume / email draft, image prompt, code explanation, risks of AI code."
+   },
+   "topics": [
+    {
+     "id": "ga1",
+     "t": "U1: Intro to GenAI, traditional vs GenAI, applications, prompt engineering types",
+     "h": 5,
+     "p": 8,
+     "imp": true
+    },
+    {
+     "id": "ga2",
+     "t": "U2: AI chatbots (ChatGPT, Gemini, Copilot, Claude, Perplexity), email, resume, research",
+     "h": 6,
+     "p": 9
+    },
+    {
+     "id": "ga3",
+     "t": "U3: Multimedia GenAI: image, audio, video tools; posters and presentations",
+     "h": 7,
+     "p": 10
+    },
+    {
+     "id": "ga4",
+     "t": "U4: AI coding assistants, AI-assisted debugging, code explanation, risks of AI code",
+     "h": 6,
+     "p": 9,
+     "imp": true
+    },
+    {
+     "id": "ga5",
+     "t": "U5: Ethics: bias, misinformation, hallucination, privacy, IP / plagiarism, jobs",
+     "h": 6,
+     "p": 9,
+     "imp": true
+    }
+   ]
+  },
+  {
+   "id": "se",
+   "short": "SE",
+   "sem": 5,
+   "verified": true,
+   "title": {
+    "hi": "Software Engineering (CSE-3-503-T)",
+    "en": "Software Engineering (CSE-3-503-T)"
+   },
+   "practice": {
+    "hi": "short + long answers, definitions, examples",
+    "en": "short + long answers, definitions, examples"
+   },
+   "revision": {
+    "hi": "SDLC phases + 4 models (waterfall, prototype, spiral, incremental) ka diagram; cohesion vs coupling; testing levels + black vs white box ki table; maintenance ke 3 types.",
+    "en": "Diagram of SDLC phases + 4 models (waterfall, prototype, spiral, incremental); cohesion vs coupling; table of testing levels + black vs white box; 3 maintenance types."
+   },
+   "exam_tips": {
+    "hi": "Model wale sawaal me diagram + 2 merits + 2 demerits; DFD me level 0 saaf banao.",
+    "en": "For model questions give a diagram + 2 merits + 2 demerits; draw a clean level-0 DFD."
+   },
+   "practical": {
+    "hi": "Practical / viva: SRS ke parts, DFD, flowchart, version control (Git), unit vs integration testing, Agile.",
+    "en": "Practical / viva: parts of an SRS, DFD, flowchart, version control (Git), unit vs integration testing, Agile."
+   },
+   "topics": [
+    {
+     "id": "se1",
+     "t": "U1: Software, types, software crisis, SDLC phases",
+     "h": 4,
+     "p": 6
+    },
+    {
+     "id": "se2",
+     "t": "U2: SDLC models, requirement analysis, SRS, DFD, flowcharts",
+     "h": 6,
+     "p": 9,
+     "imp": true
+    },
+    {
+     "id": "se3",
+     "t": "U3: Quality parameters: reliability, efficiency, usability, maintainability, portability",
+     "h": 4,
+     "p": 6
+    },
+    {
+     "id": "se4",
+     "t": "U4: Design (modularity, cohesion, coupling), coding standards, documentation, versions",
+     "h": 6,
+     "p": 9,
+     "imp": true
+    },
+    {
+     "id": "se5",
+     "t": "U5: Testing levels, black box vs white box, debugging, SQA",
+     "h": 5,
+     "p": 8,
+     "imp": true
+    },
+    {
+     "id": "se6",
+     "t": "U6: Maintenance types, open source, IPR, Agile, cloud apps, AI-assisted dev tools",
+     "h": 5,
+     "p": 8
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "short": "Cyber Sec",
+   "sem": 5,
+   "verified": true,
+   "title": {
+    "hi": "Cyber Security (CSE-3-505-T)",
+    "en": "Cyber Security (CSE-3-505-T)"
+   },
+   "practice": {
+    "hi": "short + long answers, definitions, examples",
+    "en": "short + long answers, definitions, examples"
+   },
+   "revision": {
+    "hi": "Har unit ke 5 keywords ki definition + ek real example (phishing, QR scam, ransomware, MFA, UPI fraud); IT Act aur cybercrime report karne ke steps.",
+    "en": "Definition + one real example for 5 keywords per unit (phishing, QR scam, ransomware, MFA, UPI fraud); IT Act and the steps to report cybercrime."
+   },
+   "exam_tips": {
+    "hi": "Malware types table me (virus, worm, trojan, ransomware, spyware: kaise failta hai + bachaav); safety tips points me likho.",
+    "en": "Put malware types in a table (virus, worm, trojan, ransomware, spyware: spread + prevention); write safety tips as points."
+   },
+   "practical": {
+    "hi": "Practical / viva: strong password rules, MFA, phishing pehchaanna, browser security settings, cybercrime.gov.in pe report.",
+    "en": "Practical / viva: strong password rules, MFA, spotting phishing, browser security settings, reporting on cybercrime.gov.in."
+   },
+   "topics": [
+    {
+     "id": "cs1",
+     "t": "U1: Cyber threats, cybercrime, safe internet, digital footprint, public Wi-Fi risks",
+     "h": 5,
+     "p": 8
+    },
+    {
+     "id": "cs2",
+     "t": "U2: Passwords, OTP, MFA, phishing, QR code scams, online frauds, social media safety",
+     "h": 5,
+     "p": 8,
+     "imp": true
+    },
+    {
+     "id": "cs3",
+     "t": "U3: Malware (virus, worm, trojan, ransomware, spyware), antivirus, browser, USB safety",
+     "h": 5,
+     "p": 8,
+     "imp": true
+    },
+    {
+     "id": "cs4",
+     "t": "U4: UPI / banking safety, e-commerce security, secure email, protecting personal data",
+     "h": 5,
+     "p": 8,
+     "imp": true
+    },
+    {
+     "id": "cs5",
+     "t": "U5: Cyber ethics, cyber bullying, identity theft, IPR, IT Act, reporting cybercrime",
+     "h": 5,
+     "p": 8
+    },
+    {
+     "id": "cs6",
+     "t": "U6: Ethical hacking, AI in cybersecurity, IoT and cloud security, careers",
+     "h": 5,
+     "p": 8
+    }
+   ]
+  },
+  {
+   "id": "iot",
+   "short": "IoT",
+   "sem": 5,
+   "verified": true,
+   "title": {
+    "hi": "Internet of Things (CSE-3-510-T)",
+    "en": "Internet of Things (CSE-3-510-T)"
+   },
+   "practice": {
+    "hi": "short + long answers, definitions, examples",
+    "en": "short + long answers, definitions, examples"
+   },
+   "revision": {
+    "hi": "IoT layered architecture (4 layers) ka diagram; Arduino vs ESP32 vs Raspberry Pi ki table; MQTT ke 4 parts (broker, publisher, subscriber, topic) ek example se.",
+    "en": "Diagram of the 4-layer IoT architecture; Arduino vs ESP32 vs Raspberry Pi table; the 4 MQTT parts (broker, publisher, subscriber, topic) with one example."
+   },
+   "exam_tips": {
+    "hi": "Application wale sawaal me ek system ka block diagram (sensor -> controller -> cloud -> app); HTTP vs MQTT compare karo.",
+    "en": "For application questions draw one system block diagram (sensor -> controller -> cloud -> app); compare HTTP vs MQTT."
+   },
+   "practical": {
+    "hi": "Practical / viva: Arduino IDE, Wokwi / Tinkercad simulation, sensor read karna, LED / actuator control, MQTT publish-subscribe.",
+    "en": "Practical / viva: Arduino IDE, Wokwi / Tinkercad simulation, reading a sensor, LED / actuator control, MQTT publish-subscribe."
+   },
+   "topics": [
+    {
+     "id": "io1a",
+     "t": "U1: Intro to IoT, embedded systems vs IoT, applications (home, city, agriculture, health)",
+     "h": 5,
+     "p": 8
+    },
+    {
+     "id": "io1b",
+     "t": "U1: IoT components: sensors, actuators, gateways, cloud",
+     "h": 5,
+     "p": 8,
+     "imp": true
+    },
+    {
+     "id": "io2",
+     "t": "U2: Layered architecture (perception, network, processing, application), platforms",
+     "h": 5,
+     "p": 8,
+     "imp": true
+    },
+    {
+     "id": "io3a",
+     "t": "U3: Arduino, ESP8266, ESP32, Raspberry Pi; analog/digital I/O",
+     "h": 5,
+     "p": 8,
+     "imp": true
+    },
+    {
+     "id": "io3b",
+     "t": "U3: Sensors, sensor calibration; tools: Arduino IDE, Wokwi, Tinkercad",
+     "h": 5,
+     "p": 8,
+     "imp": true
+    },
+    {
+     "id": "io4",
+     "t": "U4: Wi-Fi IoT, HTTP/REST basics, MQTT (broker, publisher, subscriber, topic), Mosquitto",
+     "h": 10,
+     "p": 15,
+     "imp": true
+    },
+    {
+     "id": "io5",
+     "t": "U5: IoT data analytics, data collection with Python, basic AI/ML alerts, smart agriculture",
+     "h": 5,
+     "p": 8
+    }
+   ]
+  },
+  {
+   "id": "cg",
+   "short": "CG",
+   "sem": 6,
+   "verified": false,
+   "title": {
+    "hi": "Computer Graphics",
+    "en": "Computer Graphics"
+   },
+   "practice": {
+    "hi": "algorithm dry runs + programs",
+    "en": "algorithm dry runs + programs"
+   },
+   "revision": {
+    "hi": "DDA aur Bresenham ka ek-ek example haath se; transformation matrices ki sheet.",
+    "en": "One hand-worked example each of DDA and Bresenham; a sheet of transformation matrices."
+   },
+   "exam_tips": {
+    "hi": "Pehle: display devices, line / circle algorithms, 2D transformations, clipping, window-viewport.",
+    "en": "First: display devices, line / circle algorithms, 2D transformations, clipping, window-viewport."
+   },
+   "practical": {
+    "hi": "Practical / viva: line, circle, polygon draw karne ke programs; transformation ka program; algorithm step-by-step samjhaana.",
+    "en": "Practical / viva: programs to draw lines, circles, polygons; a transformation program; explaining an algorithm step by step."
+   },
+   "topics": [
+    {
+     "id": "cg1",
+     "t": "Display devices: raster vs random scan, CRT / flat panel basics",
+     "h": 2,
+     "p": 3
+    },
+    {
+     "id": "cg2",
+     "t": "Output primitives: DDA and Bresenham line, midpoint circle",
+     "h": 4,
+     "p": 8,
+     "imp": true
+    },
+    {
+     "id": "cg3",
+     "t": "2D transformations: translation, rotation, scaling, reflection, shear",
+     "h": 4,
+     "p": 8,
+     "imp": true
+    },
+    {
+     "id": "cg4",
+     "t": "Windowing, viewport, clipping (line, polygon)",
+     "h": 3,
+     "p": 5,
+     "imp": true
+    },
+    {
+     "id": "cg5",
+     "t": "3D basics and projections",
+     "h": 3,
+     "p": 3
+    },
+    {
+     "id": "cg6",
+     "t": "Curves and animation basics",
+     "h": 2,
+     "p": 2
+    }
+   ]
+  },
+  {
+   "id": "el_se",
+   "short": "Elective: SE",
+   "sem": 6,
+   "verified": false,
+   "title": {
+    "hi": "Elective: Software Engineering",
+    "en": "Elective: Software Engineering"
+   },
+   "practice": {
+    "hi": "diagrams + case studies",
+    "en": "diagrams + case studies"
+   },
+   "revision": {
+    "hi": "SDLC models ke diagram + fayde / nuksaan; apne project ka DFD + SRS.",
+    "en": "SDLC model diagrams + pros / cons; your project's DFD + SRS."
+   },
+   "exam_tips": {
+    "hi": "Elective sirf ek hota hai - jo aapka hai wahi rakho, baaki hata do.",
+    "en": "You take only one elective - keep yours, remove the others."
+   },
+   "topics": [
+    {
+     "id": "ese1",
+     "t": "SDLC and process models (waterfall, prototype, spiral, agile)",
+     "h": 4,
+     "p": 4,
+     "imp": true
+    },
+    {
+     "id": "ese2",
+     "t": "Requirements and SRS",
+     "h": 2,
+     "p": 2
+    },
+    {
+     "id": "ese3",
+     "t": "Design: DFD, ER, UML basics",
+     "h": 3,
+     "p": 4
+    },
+    {
+     "id": "ese4",
+     "t": "Testing: black box, white box, levels",
+     "h": 3,
+     "p": 3,
+     "imp": true
+    },
+    {
+     "id": "ese5",
+     "t": "Maintenance, estimation and quality basics",
+     "h": 2,
+     "p": 2
+    }
+   ]
+  },
+  {
+   "id": "el_aca",
+   "short": "Elective: ACSA",
+   "sem": 6,
+   "verified": false,
+   "title": {
+    "hi": "Elective: Advanced Computer System Architecture",
+    "en": "Elective: Advanced Computer System Architecture"
+   },
+   "practice": {
+    "hi": "questions + diagrams",
+    "en": "questions + diagrams"
+   },
+   "revision": {
+    "hi": "Pipeline aur memory hierarchy ke diagram; RISC vs CISC table.",
+    "en": "Pipeline and memory-hierarchy diagrams; RISC vs CISC table."
+   },
+   "topics": [
+    {
+     "id": "eac1",
+     "t": "Instruction set design, RISC vs CISC",
+     "h": 3,
+     "p": 3
+    },
+    {
+     "id": "eac2",
+     "t": "Pipelining and hazards",
+     "h": 4,
+     "p": 4,
+     "imp": true
+    },
+    {
+     "id": "eac3",
+     "t": "Memory hierarchy and cache",
+     "h": 3,
+     "p": 3
+    },
+    {
+     "id": "eac4",
+     "t": "Parallel processing basics",
+     "h": 3,
+     "p": 2
+    }
+   ]
+  },
+  {
+   "id": "el_mm",
+   "short": "Elective: Multimedia",
+   "sem": 6,
+   "verified": false,
+   "title": {
+    "hi": "Elective: Multimedia Application",
+    "en": "Elective: Multimedia Application"
+   },
+   "practice": {
+    "hi": "questions + small projects",
+    "en": "questions + small projects"
+   },
+   "revision": {
+    "hi": "Image / audio / video formats aur compression types ki table.",
+    "en": "Table of image / audio / video formats and compression types."
+   },
+   "topics": [
+    {
+     "id": "emm1",
+     "t": "Multimedia elements: text, image, audio, video, animation",
+     "h": 3,
+     "p": 3
+    },
+    {
+     "id": "emm2",
+     "t": "File formats and compression (lossy vs lossless)",
+     "h": 3,
+     "p": 3,
+     "imp": true
+    },
+    {
+     "id": "emm3",
+     "t": "Multimedia authoring tools",
+     "h": 2,
+     "p": 2
+    },
+    {
+     "id": "emm4",
+     "t": "Multimedia applications and hardware",
+     "h": 2,
+     "p": 2
+    }
+   ]
+  },
+  {
+   "id": "el_ns",
+   "short": "Elective: NetSec",
+   "sem": 6,
+   "verified": false,
+   "title": {
+    "hi": "Elective: Network Security",
+    "en": "Elective: Network Security"
+   },
+   "practice": {
+    "hi": "questions + diagrams",
+    "en": "questions + diagrams"
+   },
+   "revision": {
+    "hi": "Attacks ki list, symmetric vs asymmetric table, firewall types.",
+    "en": "List of attacks, symmetric vs asymmetric table, firewall types."
+   },
+   "topics": [
+    {
+     "id": "ens1",
+     "t": "Security goals, threats and attacks",
+     "h": 2,
+     "p": 3
+    },
+    {
+     "id": "ens2",
+     "t": "Symmetric and public-key cryptography, digital signatures",
+     "h": 4,
+     "p": 4,
+     "imp": true
+    },
+    {
+     "id": "ens3",
+     "t": "Firewalls, IDS, VPN basics",
+     "h": 3,
+     "p": 3,
+     "imp": true
+    },
+    {
+     "id": "ens4",
+     "t": "Web and email security (SSL / TLS, HTTPS)",
+     "h": 3,
+     "p": 3
+    }
+   ]
+  }
+ ],
+ "lists": {
+  "project_milestones": [
+   {
+    "id": "pm1",
+    "hi": "Team + topic final, guide se baat",
+    "en": "Team + topic final, talk to the guide"
+   },
+   {
+    "id": "pm2",
+    "hi": "Synopsis / abstract likh ke approve karwao",
+    "en": "Write the synopsis / abstract and get it approved"
+   },
+   {
+    "id": "pm3",
+    "hi": "Requirements + design (SRS, DFD / ER, screens ka sketch)",
+    "en": "Requirements + design (SRS, DFD / ER, screen sketches)"
+   },
+   {
+    "id": "pm4",
+    "hi": "Module 1 bana ke chala ke dekho",
+    "en": "Build module 1 and run it"
+   },
+   {
+    "id": "pm5",
+    "hi": "Baaki modules + database jodo",
+    "en": "Add the remaining modules + database"
+   },
+   {
+    "id": "pm6",
+    "hi": "Testing: test cases likho, bugs theek karo",
+    "en": "Testing: write test cases, fix bugs"
+   },
+   {
+    "id": "pm7",
+    "hi": "Project report: chapters, diagrams, screenshots, references",
+    "en": "Project report: chapters, diagrams, screenshots, references"
+   },
+   {
+    "id": "pm8",
+    "hi": "PPT + demo ki practice (5-7 min)",
+    "en": "PPT + demo practice (5-7 min)"
+   },
+   {
+    "id": "pm9",
+    "hi": "Final submission (report + code ki copy / backup)",
+    "en": "Final submission (report + a copy / backup of the code)"
+   },
+   {
+    "id": "pm10",
+    "hi": "Viva: har member apna hissa samjha sake",
+    "en": "Viva: every member can explain their own part"
+   }
+  ],
+  "internship": [
+   {
+    "id": "in1",
+    "hi": "College T&P / training cell se rules aur duration poochho",
+    "en": "Ask the college T&P / training cell for the rules and duration"
+   },
+   {
+    "id": "in2",
+    "hi": "Jagah dhoondo: college list, NATS apprenticeship portal, local IT companies",
+    "en": "Find a place: college list, NATS apprenticeship portal, local IT companies"
+   },
+   {
+    "id": "in3",
+    "hi": "1 page resume + chhota cover message",
+    "en": "1-page resume + a short cover message"
+   },
+   {
+    "id": "in4",
+    "hi": "Offer / joining letter college me jama karo",
+    "en": "Submit the offer / joining letter to the college"
+   },
+   {
+    "id": "in5",
+    "hi": "Roz ki diary / logbook: kya kiya, kya seekha",
+    "en": "Daily diary / logbook: what you did, what you learned"
+   },
+   {
+    "id": "in6",
+    "hi": "Certificate lena na bhoolo",
+    "en": "Don't forget the certificate"
+   },
+   {
+    "id": "in7",
+    "hi": "Training report + presentation / viva",
+    "en": "Training report + presentation / viva"
+   }
+  ],
+  "revision_internal": [
+   {
+    "id": "ri1",
+    "hi": "Har subject ke class notes poore",
+    "en": "Class notes complete for each subject"
+   },
+   {
+    "id": "ri2",
+    "hi": "Assignments + practical file poori aur sign karwayi",
+    "en": "Assignments + practical file complete and signed"
+   },
+   {
+    "id": "ri3",
+    "hi": "Test wale units ke short notes (1 page / unit)",
+    "en": "Short notes for the test units (1 page / unit)"
+   },
+   {
+    "id": "ri4",
+    "hi": "Har subject ka 1 sample / pichhla paper solve",
+    "en": "Solve 1 sample / previous paper per subject"
+   },
+   {
+    "id": "ri5",
+    "hi": "Test se pehle raat: sirf short notes, time pe neend",
+    "en": "Night before the test: only short notes, sleep on time"
+   }
+  ],
+  "revision_endsem": [
+   {
+    "id": "re1",
+    "hi": "Date sheet app me daalo (har paper ki date)",
+    "en": "Enter the date sheet in the app (each paper's date)"
+   },
+   {
+    "id": "re2",
+    "hi": "Pass 1: har subject ke core / important topics",
+    "en": "Pass 1: core / important topics of each subject"
+   },
+   {
+    "id": "re3",
+    "hi": "Pass 2: pichhle saalon ke papers (PYQ) time laga ke",
+    "en": "Pass 2: previous years' papers (PYQ), timed"
+   },
+   {
+    "id": "re4",
+    "hi": "Pass 3: formula / diagram / definition sheet",
+    "en": "Pass 3: formula / diagram / definition sheet"
+   },
+   {
+    "id": "re5",
+    "hi": "Practical + viva ke common sawaal",
+    "en": "Common practical + viva questions"
+   },
+   {
+    "id": "re6",
+    "hi": "Paper se pehle raat: halka revision, 7+ ghante neend",
+    "en": "Night before a paper: light revision, 7+ hours of sleep"
+   }
+  ],
+  "exam_day": [
+   {
+    "id": "ed1",
+    "hi": "Admit card / ID card, pen (2), pencil, scale",
+    "en": "Admit card / ID card, 2 pens, pencil, ruler"
+   },
+   {
+    "id": "ed2",
+    "hi": "Paani ki bottle, halka nashta",
+    "en": "Water bottle, light breakfast"
+   },
+   {
+    "id": "ed3",
+    "hi": "Time se pehle pahuncho",
+    "en": "Reach before time"
+   },
+   {
+    "id": "ed4",
+    "hi": "Pehle poora paper padho, aasaan sawaal pehle",
+    "en": "Read the whole paper first, easy questions first"
+   },
+   {
+    "id": "ed5",
+    "hi": "Aakhri 10 min: answers check, numbering sahi",
+    "en": "Last 10 min: check answers and numbering"
+   }
+  ]
+ },
+ "notes": {
+  "pyq": {
+   "hi": "PYQ solved tracker: har subject ke pichhle saalon ke papers - college library / seniors / college notice board se. Jo mile wahi solve karo; ginti app rakhega.",
+   "en": "PYQ solved tracker: previous years' papers per subject - from the college library / seniors / notice board. Solve whatever you get; the app keeps the count."
+  },
+  "practical_viva": {
+   "hi": "Practical / viva: file poori aur sign, har experiment ka aim + output yaad, 'kyun' wale sawaal (kyun ye command / ye algorithm) taiyaar.",
+   "en": "Practical / viva: file complete and signed, aim + output of every experiment, ready for 'why' questions (why this command / algorithm)."
+  },
+  "industrial_training": {
+   "hi": "Industrial training course ka hissa hota hai (aam taur pe kuch hafte). Kab aur kitne hafte - apne college se confirm karo.",
+   "en": "Industrial training is part of the course (usually a few weeks). When and how many weeks - confirm with your college."
+  }
+ }
 }
