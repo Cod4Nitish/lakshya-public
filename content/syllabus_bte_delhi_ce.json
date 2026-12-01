@@ -45,41 +45,48 @@
    "topics": [
     {
      "id": "py1a",
-     "t": "U1: Intro, features, scripting vs programming, variables, constants, indentation, comments",
-     "h": 3,
-     "p": 4
+     "t": "U1: Intro, features, scripting vs programming, identifiers, keywords, variables, constants",
+     "h": 2,
+     "p": 3
     },
     {
      "id": "py1b",
-     "t": "U1: Data types (number, string, list, tuple, dict, set), input/output, all operators",
-     "h": 3,
-     "p": 4,
+     "t": "U1: Indentation, comments; data types (number, string, list, tuple, dict, set)",
+     "h": 2,
+     "p": 3,
+     "imp": true
+    },
+    {
+     "id": "py1c",
+     "t": "U1: I/O; operators: arithmetic, relational, logical, assignment, membership, identity",
+     "h": 2,
+     "p": 3,
      "imp": true
     },
     {
      "id": "py2",
-     "t": "U2: if, if-else, elif, nested if; while, for, nested loops; break, continue, pass",
+     "t": "U2: if, if-else, elif ladder, nested if; while, for, nested loops; break, continue, pass",
      "h": 5,
      "p": 8,
      "imp": true
     },
     {
      "id": "py3",
-     "t": "U3: Lists, tuples, sets, dictionaries: create, access, update, delete, built-in methods",
+     "t": "U3: List, tuple, set, dict: create, access, update, delete, operations, built-in methods",
      "h": 6,
      "p": 9,
      "imp": true
     },
     {
      "id": "py4",
-     "t": "U4: Functions (arguments, return, lambda), modules, packages (NumPy, Matplotlib intro)",
+     "t": "U4: Functions (define, arguments, return, lambda), modules, packages (NumPy, Matplotlib)",
      "h": 6,
      "p": 9,
      "imp": true
     },
     {
      "id": "py5a",
-     "t": "U5: File handling: open, read, write, modes, exception handling",
+     "t": "U5: File handling: opening, reading, writing, modes, exceptions",
      "h": 3,
      "p": 4,
      "imp": true
@@ -121,50 +128,57 @@
    "topics": [
     {
      "id": "db1",
-     "t": "U1: DB vs files, concepts, architecture, Codd's 12 rules, independence, users, data models",
+     "t": "U1: DB vs files, DBMS concepts, architecture, Codd's 12 rules, data independence, models",
      "h": 3,
      "p": 4
     },
     {
      "id": "db2",
-     "t": "U2: ER model, strong/weak entity, cardinality, extended ER, ER to table mapping",
+     "t": "U2: ER model (entities, attributes, keys, cardinality, mapping), extended ER, ER to tables",
      "h": 4,
      "p": 6,
      "imp": true
     },
     {
      "id": "db3",
-     "t": "U3: Relational model (schema, instance, keys, constraints), relational algebra queries",
+     "t": "U3: Relational model (schema, instance, domains, keys, constraints), relational algebra",
      "h": 5,
      "p": 8,
      "imp": true
     },
     {
      "id": "db4",
-     "t": "U4: Functional dependency, inference rules, closure, normalization 1NF to 5NF and BCNF",
+     "t": "U4: Functional dependency, inference rules, closure; normalization 1NF to 5NF, BCNF",
      "h": 6,
      "p": 9,
      "imp": true
     },
     {
      "id": "db5a",
-     "t": "U5: SQL DDL/DML/DCL, constraints, aggregate/numeric/string functions",
-     "h": 3,
-     "p": 4,
+     "t": "U5: SQL DDL/DML/DCL; constraints (primary, foreign, unique, check)",
+     "h": 2,
+     "p": 3,
      "imp": true
     },
     {
      "id": "db5b",
-     "t": "U5: SQL group by, having, order by, joins, sub-queries, views",
-     "h": 3,
-     "p": 4,
+     "t": "U5: Functions: aggregate, numeric, date, string; group by, having, order by",
+     "h": 2,
+     "p": 3,
+     "imp": true
+    },
+    {
+     "id": "db5c",
+     "t": "U5: Joins, sub-queries, views",
+     "h": 2,
+     "p": 3,
      "imp": true
     },
     {
      "id": "db6a",
-     "t": "U6: Transactions: ACID, states, schedules, deadlocks; storage, indexing, backup, recovery",
+     "t": "U6: Transactions: ACID, states, deadlocks; indexing, backup, recovery, security",
      "h": 3,
-     "p": 5,
+     "p": 4,
      "imp": true
     },
     {
@@ -203,36 +217,55 @@
    "topics": [
     {
      "id": "ga1",
-     "t": "U1: Intro to GenAI, traditional vs GenAI, applications, prompt engineering types",
-     "h": 5,
-     "p": 8,
+     "t": "U1: Intro to GenAI, traditional vs GenAI, applications",
+     "h": 2,
+     "p": 3
+    },
+    {
+     "id": "ga1b",
+     "t": "U1: Prompt engineering: simple, role-based, chained, one-shot, zero-shot, few-shot",
+     "h": 3,
+     "p": 4,
      "imp": true
     },
     {
      "id": "ga2",
-     "t": "U2: AI chatbots (ChatGPT, Gemini, Copilot, Claude, Perplexity), email, resume, research",
+     "t": "U2: Chatbots (ChatGPT, Gemini, Copilot, Claude, Perplexity); email, resume, research, notes",
      "h": 6,
      "p": 9
     },
     {
      "id": "ga3",
-     "t": "U3: Multimedia GenAI: image, audio, video tools; posters and presentations",
-     "h": 7,
-     "p": 10
+     "t": "U3: Multimedia GenAI (DALL-E, Midjourney, Canva AI, ElevenLabs, Runway, Synthesia)",
+     "h": 4,
+     "p": 6
+    },
+    {
+     "id": "ga3b",
+     "t": "U3: Creating posters and presentations; limitations of AI",
+     "h": 3,
+     "p": 4,
+     "imp": true
     },
     {
      "id": "ga4",
-     "t": "U4: AI coding assistants, AI-assisted debugging, code explanation, risks of AI code",
+     "t": "U4: AI coding assistants (GitHub Copilot, CodeWhisperer, Replit AI), debugging, risks",
      "h": 6,
      "p": 9,
      "imp": true
     },
     {
      "id": "ga5",
-     "t": "U5: Ethics: bias, misinformation, hallucination, privacy, IP / plagiarism, jobs",
-     "h": 6,
-     "p": 9,
+     "t": "U5: Ethics: bias, misinformation, hallucination, privacy, IP / plagiarism",
+     "h": 3,
+     "p": 4,
      "imp": true
+    },
+    {
+     "id": "ga5b",
+     "t": "U5: AI regulations, impact on jobs and education, future trends",
+     "h": 3,
+     "p": 4
     }
    ]
   },
@@ -264,42 +297,62 @@
    "topics": [
     {
      "id": "se1",
-     "t": "U1: Software, types, software crisis, SDLC phases",
+     "t": "U1: Software, characteristics, types, software crisis, SDLC phases",
      "h": 4,
      "p": 6
     },
     {
      "id": "se2",
-     "t": "U2: SDLC models, requirement analysis, SRS, DFD, flowcharts",
-     "h": 6,
-     "p": 9,
+     "t": "U2: Process models (waterfall, prototype, spiral, incremental); requirement analysis",
+     "h": 3,
+     "p": 4,
+     "imp": true
+    },
+    {
+     "id": "se2b",
+     "t": "U2: SRS, DFD, flowcharts",
+     "h": 3,
+     "p": 4,
      "imp": true
     },
     {
      "id": "se3",
-     "t": "U3: Quality parameters: reliability, efficiency, usability, maintainability, portability",
+     "t": "U3: Quality: reliability, efficiency, usability, maintainability, portability",
      "h": 4,
      "p": 6
     },
     {
      "id": "se4",
-     "t": "U4: Design (modularity, cohesion, coupling), coding standards, documentation, versions",
-     "h": 6,
-     "p": 9,
+     "t": "U4: Design (modularity, cohesion, coupling), coding standards, documentation",
+     "h": 3,
+     "p": 4,
      "imp": true
     },
     {
+     "id": "se4b",
+     "t": "U4: Version control, error handling",
+     "h": 3,
+     "p": 4
+    },
+    {
      "id": "se5",
-     "t": "U5: Testing levels, black box vs white box, debugging, SQA",
+     "t": "U5: Testing: unit, integration, system, acceptance; black box, white box, debugging, SQA",
      "h": 5,
      "p": 8,
      "imp": true
     },
     {
      "id": "se6",
-     "t": "U6: Maintenance types, open source, IPR, Agile, cloud apps, AI-assisted dev tools",
-     "h": 5,
-     "p": 8
+     "t": "U6: Maintenance (corrective, adaptive, perfective), open source, IPR basics",
+     "h": 2,
+     "p": 3
+    },
+    {
+     "id": "se6b",
+     "t": "U6: Agile methodology, cloud-based apps, AI-assisted dev tools",
+     "h": 3,
+     "p": 4,
+     "imp": true
     }
    ]
   },
@@ -331,27 +384,27 @@
    "topics": [
     {
      "id": "cs1",
-     "t": "U1: Cyber threats, cybercrime, safe internet, digital footprint, public Wi-Fi risks",
+     "t": "U1: Cyber safety, threats, cybercrime, safe internet, digital footprint, public Wi-Fi risks",
      "h": 5,
      "p": 8
     },
     {
      "id": "cs2",
-     "t": "U2: Passwords, OTP, MFA, phishing, QR code scams, online frauds, social media safety",
+     "t": "U2: Passwords, MFA, OTP; phishing, fake websites, QR scams, online frauds, social media",
      "h": 5,
      "p": 8,
      "imp": true
     },
     {
      "id": "cs3",
-     "t": "U3: Malware (virus, worm, trojan, ransomware, spyware), antivirus, browser, USB safety",
+     "t": "U3: Malware (virus, worm, trojan, ransomware, spyware), antivirus, browser, USB, backups",
      "h": 5,
      "p": 8,
      "imp": true
     },
     {
      "id": "cs4",
-     "t": "U4: UPI / banking safety, e-commerce security, secure email, protecting personal data",
+     "t": "U4: Digital payments, UPI, e-commerce, online classes, secure email, personal data",
      "h": 5,
      "p": 8,
      "imp": true
@@ -364,7 +417,7 @@
     },
     {
      "id": "cs6",
-     "t": "U6: Ethical hacking, AI in cybersecurity, IoT and cloud security, careers",
+     "t": "U6: Ethical hacking, AI in cybersecurity, IoT and cloud security, careers, certifications",
      "h": 5,
      "p": 8
     }
@@ -398,48 +451,61 @@
    "topics": [
     {
      "id": "io1a",
-     "t": "U1: Intro to IoT, embedded systems vs IoT, applications (home, city, agriculture, health)",
-     "h": 5,
-     "p": 8
+     "t": "U1: IoT definition, scope, evolution; embedded vs IoT; applications",
+     "h": 4,
+     "p": 6
     },
     {
      "id": "io1b",
-     "t": "U1: IoT components: sensors, actuators, gateways, cloud",
-     "h": 5,
-     "p": 8,
+     "t": "U1: Components: sensors, actuators, gateways, cloud",
+     "h": 4,
+     "p": 6,
      "imp": true
     },
     {
+     "id": "io1c",
+     "t": "U1: Open-source IoT, simulation-first approach",
+     "h": 2,
+     "p": 3
+    },
+    {
      "id": "io2",
-     "t": "U2: Layered architecture (perception, network, processing, application), platforms",
+     "t": "U2: Architecture (perception, network, processing, application); platforms, dev boards",
      "h": 5,
      "p": 8,
      "imp": true
     },
     {
      "id": "io3a",
-     "t": "U3: Arduino, ESP8266, ESP32, Raspberry Pi; analog/digital I/O",
+     "t": "U3: Arduino, ESP8266, ESP32, Raspberry Pi; analog/digital I/O, sensors, actuators",
      "h": 5,
      "p": 8,
      "imp": true
     },
     {
      "id": "io3b",
-     "t": "U3: Sensors, sensor calibration; tools: Arduino IDE, Wokwi, Tinkercad",
+     "t": "U3: IDEs (Arduino IDE, PlatformIO), Wokwi, Tinkercad",
      "h": 5,
      "p": 8,
      "imp": true
     },
     {
-     "id": "io4",
-     "t": "U4: Wi-Fi IoT, HTTP/REST basics, MQTT (broker, publisher, subscriber, topic), Mosquitto",
-     "h": 10,
-     "p": 15,
+     "id": "io4a",
+     "t": "U4: Communication in IoT, Wi-Fi, HTTP/REST",
+     "h": 4,
+     "p": 6,
+     "imp": true
+    },
+    {
+     "id": "io4b",
+     "t": "U4: MQTT (broker, publisher, subscriber, topic), sending data via MQTT, Mosquitto",
+     "h": 6,
+     "p": 9,
      "imp": true
     },
     {
      "id": "io5",
-     "t": "U5: IoT data analytics, data collection with Python, basic AI/ML alerts, smart agriculture",
+     "t": "U5: IoT analytics with Python, basic AI/ML prediction, alerts, smart agri, temp monitoring",
      "h": 5,
      "p": 8
     }

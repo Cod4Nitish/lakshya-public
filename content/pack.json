@@ -1,6 +1,6 @@
 {
  "schema": "lakshya-public/content-pack/v1",
- "version": 3,
+ "version": 4,
  "min_app_version": "1.5.0",
  "created": "2026-12-01",
  "key_id": "dc417ae47fbe511d",
@@ -32,8 +32,8 @@
   {
    "name": "syllabus_bte_delhi_ce",
    "file": "syllabus_bte_delhi_ce.json",
-   "sha256": "74dcd65e56c31d4fddc3188a07745c50cf8a10887d2edb6b814c3f540963c1fd",
-   "bytes": 27201
+   "sha256": "466b46486f7ab2fe54b41246baf74d68d89a0d06b4bd45221825bbc06abe42b6",
+   "bytes": 28583
   },
   {
    "name": "syllabus_govt",
