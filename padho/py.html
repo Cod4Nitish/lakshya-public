@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Python Programming (CSE-3-514-T)</title>
+<style>:root{--bg:#F6F3EE;--card:#FFFDF9;--ink:#1B1F27;--muted:#5A5F6B;--gold:#7A5C17;--line:#E3DCCF;--code:#EFEAE1}
+@media (prefers-color-scheme:dark){:root{--bg:#0A0E17;--card:#111725;--ink:#EEF2F7;--muted:#A6AFBF;--gold:#D4B46A;--line:#263043;--code:#161E2E}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:720px;margin:0 auto;padding:16px}
+h1{font-size:1.45rem;line-height:1.3;margin:.4em 0}
+h2{font-size:1.2rem;line-height:1.35;color:var(--gold);margin:0 0 .5em}
+h3{font-size:1rem;margin:1.1em 0 .3em;color:var(--gold)}
+a{color:var(--gold)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:16px 0}
+.muted{color:var(--muted);font-size:.9rem}
+.simple p{margin:.5em 0}
+ul{padding-left:1.2em;margin:.3em 0}
+li{margin:.25em 0}
+pre{background:var(--code);border:1px solid var(--line);border-radius:8px;padding:10px;overflow-x:auto;font:14px/1.45 ui-monospace,Consolas,Menlo,monospace;white-space:pre;margin:.3em 0}
+details{border-top:1px solid var(--line);padding:.5em 0}
+summary{cursor:pointer;font-weight:600}
+.tip{border-left:4px solid var(--gold);padding-left:10px}
+.toc li{margin:.4em 0}
+.date{font-weight:600;color:var(--gold)}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:24px 16px}</style>
+</head>
+<body>
+<main>
+<div id="top"></div><p class="muted"><a href="index.html">&larr; Sab subjects</a></p>
+<h1>Python Programming (CSE-3-514-T)</h1>
+<p>Exam: <span class="date">2 Dec 2026</span></p>
+<nav class="card" aria-label="Contents"><h2>Topics (unit-wise)</h2><h3>Unit 1</h3><ul class="toc"><li><a href="#py1a">U1: Intro, features, scripting vs programming, identifiers, keywords, variables, constants</a></li><li><a href="#py1b">U1: Indentation, comments; data types (number, string, list, tuple, dict, set)</a></li><li><a href="#py1c">U1: I/O; operators: arithmetic, relational, logical, assignment, membership, identity</a></li></ul><h3>Unit 2</h3><ul class="toc"><li><a href="#py2">U2: if, if-else, elif ladder, nested if; while, for, nested loops; break, continue, pass</a></li></ul><h3>Unit 3</h3><ul class="toc"><li><a href="#py3">U3: List, tuple, set, dict: create, access, update, delete, operations, built-in methods</a></li></ul><h3>Unit 4</h3><ul class="toc"><li><a href="#py4">U4: Functions (define, arguments, return, lambda), modules, packages (NumPy, Matplotlib)</a></li></ul><h3>Unit 5</h3><ul class="toc"><li><a href="#py5a">U5: File handling: opening, reading, writing, modes, exceptions</a></li><li><a href="#py5b">U5: OOP: class, object, constructor, inheritance, polymorphism, encapsulation, abstraction</a></li></ul></nav>
+<section class="card" id="py1a"><p class="muted">Unit 1</p><h2>U1: Intro, features, scripting vs programming, identifiers, keywords, variables, constants</h2><div class="simple"><p>Socho tum ek nayi city me ho aur tumhe kisi se baat karni hai. Agar tum unki bhasha bolo to kaam jaldi ho jaata hai. Python bhi computer se baat karne ki ek aasaan bhasha hai. Isko Guido van Rossum ne banaya tha (1991 me release hui). Python ki sabse badi khoobi hai ki iska code English jaisa padhne me lagta hai.</p><p>Python ke main features: (1) Simple aur easy to learn. (2) Interpreted - code line by line chalta hai, alag se compile nahi karna padta. (3) Free aur open source. (4) Platform independent / portable - Windows, Linux, Mac sab pe chalta hai. (5) Dynamically typed - variable ka type khud decide hota hai, likhna nahi padta. (6) Object oriented bhi hai. (7) Bahut badi library hai (math, random, NumPy, Matplotlib).</p><p>Scripting vs programming: Scripting language ka code ek interpreter line by line chalata hai, chhote kaam automate karne ke liye (jaise Python, JavaScript, Shell). Programming language (jaise C, C++) me code pehle compiler se poora machine code me badalta hai, phir chalta hai. Python dono kaam kar leti hai - chhote scripts bhi aur bade programs bhi.</p><p>Identifier = kisi cheez ka naam (variable, function, class). Rules: letters, digits aur underscore (_) hi allowed; digit se shuru nahi ho sakta; space ya @, $, % jaise symbol nahi; keyword nahi ho sakta; case-sensitive hai (age aur Age alag).</p><p>Keywords = Python ke reserved words jinka matlab pehle se fix hai, jaise if, else, for, while, def, class, True, False, None. Python 3 (3.9+) me 35 keywords hain.</p><p>Variable ek dabba hai jisme value rakhte hain: age = 20. Dabbe pe label &#x27;age&#x27; hai, andar 20. Value badal sakti hai. Constant woh value jo badalni nahi chahiye. Python me asli constant nahi hota - convention hai ki naam CAPITAL me likho (PI = 3.14), taaki sab samjhein ki ise mat badlo.</p></div><h3>Examples</h3><ul><li>Valid identifiers: name, _count, roll_no, marks2. Invalid: 2marks (digit se shuru), roll no (space), my-name (hyphen), for (keyword).</li><li>Variable: city = &#x27;Delhi&#x27; ; baad me city = &#x27;Noida&#x27; - same dabba, nayi value.</li><li>Constant convention: GRAVITY = 9.8 , MAX_MARKS = 100</li></ul><h3>Code</h3><pre><code>import keyword
+PI = 3.14            # constant (convention: CAPITAL naam)
+radius = 5           # variable
+area = PI * radius * radius
+print(&quot;Area:&quot;, area)
+print(&quot;Total keywords:&quot;, len(keyword.kwlist))
+print(&quot;Is &#x27;for&#x27; a keyword?&quot;, keyword.iskeyword(&quot;for&quot;))
+print(&quot;Is &#x27;marks2&#x27; valid name?&quot;, &quot;marks2&quot;.isidentifier())
+print(&quot;Is &#x27;2marks&#x27; valid name?&quot;, &quot;2marks&quot;.isidentifier())
+age = 20
+Age = 30
+print(age, Age)     # case-sensitive: dono alag</code></pre><h3>Output</h3><pre><samp>Area: 78.5
+Total keywords: 35
+Is &#x27;for&#x27; a keyword? True
+Is &#x27;marks2&#x27; valid name? True
+Is &#x27;2marks&#x27; valid name? False
+20 30</samp></pre><h3>Yaad rakho</h3><ul><li>Features yaad karne ka trick &#x27;SIFPDOL&#x27;: Simple, Interpreted, Free, Portable, Dynamic typing, Object oriented, Large library.</li><li>Identifier: letter/_ se shuru, sirf letters-digits-_, keyword nahi, case-sensitive.</li><li>Python 3 me 35 keywords; True, False, None capital se shuru hote hain.</li><li>Python me real constant nahi hota - CAPITAL naam sirf convention hai.</li></ul><h3>Galti mat karna</h3><ul><li>&#x27;true&#x27; ya &#x27;none&#x27; likhna galat hai - sahi hai True aur None (capital T / N).</li><li>Ye mat likhna ki Python compiled language hai - exam me &#x27;interpreted language&#x27; likho.</li></ul><h3>Exam tip</h3><p class="tip">Features wale sawaal me 6-7 points heading + ek line explanation ke saath likho. Identifier rules ke saath 2 valid aur 2 invalid examples zaroor do.</p><h3>Khud check karo</h3><details><summary>&#x27;roll no&#x27; valid identifier kyun nahi hai?</summary><p>Kyunki identifier me space allowed nahi hai. roll_no likho.</p></details><details><summary>Python me constant kaise banate hain?</summary><p>Asli constant nahi hota; convention se naam CAPITAL me likhte hain, jaise PI = 3.14.</p></details><details><summary>Python interpreted hai ya compiled (exam answer)?</summary><p>Interpreted - code line by line interpreter se chalta hai.</p></details><p class="muted"><a href="#top">&uarr; Upar</a></p></section>
+<section class="card" id="py1b"><p class="muted">Unit 1</p><h2>U1: Indentation, comments; data types (number, string, list, tuple, dict, set)</h2><div class="simple"><p>Socho tumhari almari me alag-alag khaane hain: ek me kitaabein, ek me kapde, ek me jewellery. Har cheez ka apna khaana hai. Python me bhi har value ka ek &#x27;type&#x27; hota hai - number, text, list wagairah.</p><p>Pehle Indentation: Python me line ke shuru ki space (aam taur pe 4 spaces) batati hai ki kaunsi line kis block ke andar hai. C me hum { } lagate the, Python me indentation hi block hai. if, for, while, def, class ke baad colon (:) lagta hai aur agli lines andar khiski hoti hain. Galat indentation = IndentationError.</p><p>Comments: code me note likhne ke liye, Python unhe chalata nahi. Single line comment # se. Multi-line ke liye har line pe # ya triple quotes (&quot;&quot;&quot; ... &quot;&quot;&quot;) ka use hota hai (triple quotes asal me string hain, docstring ke liye kaam aate hain).</p><p>Data types:<br>1. Number: int (10, -5), float (3.14), complex (2+3j). bool bhi hai (True/False).<br>2. String (str): text, quotes me: &#x27;Delhi&#x27; ya &quot;Delhi&quot;. Index 0 se shuru. Immutable - ek baar bana to character badal nahi sakte.<br>3. List: [1, 2, 3] - square brackets, ordered, changeable (mutable), duplicate allowed.<br>4. Tuple: (1, 2, 3) - round brackets, ordered, immutable (badal nahi sakte), duplicate allowed.<br>5. Dictionary (dict): {&#x27;name&#x27;: &#x27;Riya&#x27;, &#x27;age&#x27;: 19} - key: value pairs, keys unique, mutable.<br>6. Set: {1, 2, 3} - unordered, duplicate apne aap hat jaate hain, mutable.</p><p>type() function se kisi bhi value ka type pata chalta hai. Mutable matlab badal sakte ho (list, dict, set); immutable matlab nahi badal sakte (int, float, str, tuple).</p></div><h3>Examples</h3><ul><li>Shopping list = list (cheezein badal sakti hain). Hafte ke 7 din = tuple (fix hain). Phone contacts = dict (naam: number). Class ke unique blood groups = set.</li><li>Empty set banana ho to set() likho; {} likhoge to empty dict banega.</li></ul><h3>Code</h3><pre><code># Ye ek comment hai
+a = 10
+b = 3.5
+c = 2 + 3j
+s = &quot;Python&quot;
+lst = [1, 2, 2, 3]
+tup = (1, 2, 3)
+d = {&quot;name&quot;: &quot;Riya&quot;, &quot;age&quot;: 19}
+st = {1, 2, 2, 3}
+for x in (a, b, c, s, lst, tup, d, st):
+    print(type(x).__name__, x)
+print(s[0], s[-1])        # pehla aur aakhri character
+print(type({}).__name__)  # {} khaali dict hai, set nahi
+try:
+    tup[0] = 100
+except TypeError:
+    print(&quot;Tuple badal nahi sakte (immutable)&quot;)</code></pre><h3>Output</h3><pre><samp>int 10
+float 3.5
+complex (2+3j)
+str Python
+list [1, 2, 2, 3]
+tuple (1, 2, 3)
+dict {&#x27;name&#x27;: &#x27;Riya&#x27;, &#x27;age&#x27;: 19}
+set {1, 2, 3}
+P n
+dict
+Tuple badal nahi sakte (immutable)</samp></pre><h3>Yaad rakho</h3><ul><li>Brackets: list [ ], tuple ( ), dict {key: value}, set { }.</li><li>Mutable: list, dict, set. Immutable: int, float, str, tuple.</li><li>Set duplicate hata deta hai; dict me keys unique hoti hain.</li><li>Block ke liye colon (:) + same indentation (4 spaces).</li></ul><h3>Galti mat karna</h3><ul><li>{} ko empty set mat samajhna - woh empty dict hai; empty set = set().</li><li>Ek hi block me kuch lines 4 space aur kuch 2 space - IndentationError aayega.</li></ul><h3>Exam tip</h3><p class="tip">List vs tuple vs set vs dict ki table banao: brackets, ordered?, mutable?, duplicate?, example. Ye table viva aur theory dono me kaam aati hai.</p><h3>Khud check karo</h3><details><summary>t = (1, 2, 3); t[0] = 5 likhne pe kya hoga?</summary><p>TypeError, kyunki tuple immutable hai.</p></details><details><summary>print(len({1, 1, 2, 2, 3})) ka output?</summary><p>3, kyunki set duplicates hata deta hai.</p></details><details><summary>Python me single line comment kis symbol se likhte hain?</summary><p># (hash) se.</p></details><p class="muted"><a href="#top">&uarr; Upar</a></p></section>
+<section class="card" id="py1c"><p class="muted">Unit 1</p><h2>U1: I/O; operators: arithmetic, relational, logical, assignment, membership, identity</h2><div class="simple"><p>Socho tum ek dukaan pe ho: tum dukaandaar ko kuch batate ho (input) aur woh tumhe bill deta hai (output). Program bhi aise hi user se data leta hai aur result dikhata hai.</p><p>Input: input() function keyboard se value leta hai. Dhyan do: input() hamesha STRING deta hai. Number chahiye to convert karo: age = int(input(&quot;Age: &quot;)) ya float(input()).<br>Output: print() screen pe dikhata hai. print(&quot;A&quot;, &quot;B&quot;) beech me space deta hai. sep se separator badlo, end se line ka end badlo (default end = new line). f-string se aasaan: print(f&quot;Naam {name}&quot;).</p><p>Operators - jo values pe kaam karte hain:<br>1. Arithmetic: + - * / (hamesha float deta hai), // (floor division), % (remainder), ** (power). 7/2 = 3.5, 7//2 = 3, 7%2 = 1, 2**3 = 8.<br>2. Relational / Comparison: == != &gt; &lt; &gt;= &lt;= ; answer True ya False.<br>3. Logical: and (dono True to True), or (ek bhi True to True), not (ulta).<br>4. Assignment: = , += , -= , *= , /= , //= , %= , **= . x += 5 matlab x = x + 5. Python me ++ ya -- nahi hota.<br>5. Membership: in, not in - check karta hai ki value kisi list/string/tuple me hai ya nahi.<br>6. Identity: is, is not - check karta hai ki dono naam SAME object (same memory) ko point kar rahe hain ya nahi.</p><p>== aur is ka farak bahut important hai: == value compare karta hai, is memory/object compare karta hai. Do alag list [1,2] == [1,2] True hai, par &#x27;is&#x27; False hai kyunki dono alag objects hain. None check karne ke liye &#x27;x is None&#x27; likhte hain.</p></div><h3>Examples</h3><ul><li>Bill: total = price * qty ; discount ke baad total -= 50 (assignment operator).</li><li>&#x27;a&#x27; in &#x27;apple&#x27; -&gt; True (membership). 5 not in [1, 2, 3] -&gt; True.</li><li>Even/odd check: n % 2 == 0 ho to even.</li></ul><h3>Code</h3><pre><code>x, y = 17, 5
+print(x + y, x - y, x * y)
+print(x / y, x // y, x % y, 2 ** 3)
+print(x &gt; y, x == y, x != y)
+print(x &gt; 10 and y &gt; 10, x &gt; 10 or y &gt; 10, not x &gt; 10)
+x += 3
+print(&quot;x after += 3:&quot;, x)
+print(&quot;a&quot; in &quot;apple&quot;, 4 not in [1, 2, 3])
+a = [1, 2]
+b = [1, 2]
+c = a
+print(a == b, a is b, a is c)
+age = int(&quot;19&quot;)   # keyboard input bhi string hota hai, int() se number banao
+print(&quot;Next year age:&quot;, age + 1)
+print(&quot;2026&quot;, &quot;12&quot;, &quot;02&quot;, sep=&quot;-&quot;)
+print(&quot;Hello&quot;, end=&quot; &quot;)
+print(f&quot;Lakshya, age {age}&quot;)</code></pre><h3>Output</h3><pre><samp>22 12 85
+3.4 3 2 8
+True False True
+False True False
+x after += 3: 20
+True True
+True False True
+Next year age: 20
+2026-12-02
+Hello Lakshya, age 19</samp></pre><h3>Yaad rakho</h3><ul><li>input() hamesha string deta hai - number ke liye int() / float() lagao.</li><li>/ = float answer, // = floor (decimal hata ke), % = remainder, ** = power.</li><li>== value compare, is same object compare.</li><li>6 types: Arithmetic, Relational, Logical, Assignment, Membership, Identity.</li></ul><h3>Galti mat karna</h3><ul><li>= (assign) aur == (compare) mix mat karna: if x = 5 galat hai, if x == 5 sahi.</li><li>x++ Python me nahi chalta - x += 1 likho.</li></ul><h3>Exam tip</h3><p class="tip">Har operator type ka naam + symbols + ek chhota example + output, table me likho. &#x27;is vs ==&#x27; pe 2 line ka example zaroor do.</p><h3>Khud check karo</h3><details><summary>print(10 / 4, 10 // 4, 10 % 4) ka output?</summary><p>2.5 2 2</p></details><details><summary>a = [1]; b = [1]; a == b aur a is b kya denge?</summary><p>a == b True (value same), a is b False (alag objects).</p></details><details><summary>n = input() me n ka type kya hoga?</summary><p>str (string), chahe user number type kare.</p></details><p class="muted"><a href="#top">&uarr; Upar</a></p></section>
+<section class="card" id="py2"><p class="muted">Unit 2</p><h2>U2: if, if-else, elif ladder, nested if; while, for, nested loops; break, continue, pass</h2><div class="simple"><p>Socho subah tum decide karti ho: &#x27;Agar baarish ho rahi hai to chhata lo, warna mat lo.&#x27; Ye decision hai. Aur &#x27;Jab tak homework khatam na ho, likhti raho&#x27; - ye repeat hai (loop). Python me dono ke liye statements hain.</p><p>Decision making (conditional statements):<br>1. if: condition True ho to block chalta hai.<br>2. if-else: True pe if wala block, False pe else wala.<br>3. elif ladder: kai conditions ek ke baad ek check hoti hain; jo pehli True mili wahi chalti hai, baaki skip. (Python me &#x27;else if&#x27; nahi, &#x27;elif&#x27; likhte hain.)<br>4. Nested if: ek if ke andar doosra if.</p><p>Loops (repeat karne ke liye):<br>1. while loop: jab tak condition True hai, chalta rahega. Counter badhana mat bhoolna warna infinite loop.<br>2. for loop: kisi sequence (list, string, range) ke har item pe chalta hai. range(start, stop, step) - stop wala number shaamil NAHI hota. range(1, 6) = 1,2,3,4,5.<br>3. Nested loop: loop ke andar loop - jaise pattern ya table banana.</p><p>Loop control statements:<br>- break: loop ko turant tod deta hai, bahar aa jaate hain.<br>- continue: is baar ka bacha hua kaam skip, agle round pe chale jao.<br>- pass: kuch nahi karta; sirf jagah bharta hai jab syntax ke hisaab se statement chahiye par abhi code nahi likhna (khaali if, function ya class me).</p><p>Ek chhoti baat: for aur while ke saath else bhi lag sakta hai - woh tab chalta hai jab loop bina break ke poora khatam ho.</p></div><h3>Examples</h3><ul><li>Grade: marks &gt;= 75 to &#x27;Distinction&#x27;, elif &gt;= 60 &#x27;First&#x27;, elif &gt;= 33 &#x27;Pass&#x27;, else &#x27;Fail&#x27;.</li><li>Lift: jab tak floor 10 na aaye, upar jao (while). Class ke har student ka naam bulao (for).</li><li>Pass: def future_feature(): pass - abhi khaali function, error nahi aayega.</li></ul><h3>Code</h3><pre><code>marks = 68
+if marks &gt;= 75:
+    print(&quot;Distinction&quot;)
+elif marks &gt;= 60:
+    print(&quot;First Division&quot;)
+elif marks &gt;= 33:
+    print(&quot;Pass&quot;)
+else:
+    print(&quot;Fail&quot;)
+
+n = 7
+if n &gt; 0:
+    if n % 2 == 0:
+        print(n, &quot;positive even&quot;)
+    else:
+        print(n, &quot;positive odd&quot;)
+
+i = 1
+while i &lt;= 3:
+    print(&quot;while round&quot;, i)
+    i += 1
+
+for k in range(1, 11):
+    if k == 3:
+        continue      # 3 skip
+    if k == 6:
+        break         # 6 pe loop khatam
+    print(k, end=&quot; &quot;)
+print()
+
+for r in range(1, 4):         # nested loop: star pattern
+    for c in range(r):
+        print(&quot;*&quot;, end=&quot;&quot;)
+    print()
+
+for x in range(3):
+    pass              # kuch nahi karta
+print(&quot;pass ke baad bhi program chalta raha&quot;)</code></pre><h3>Output</h3><pre><samp>First Division
+7 positive odd
+while round 1
+while round 2
+while round 3
+1 2 4 5 
+*
+**
+***
+pass ke baad bhi program chalta raha</samp></pre><h3>Yaad rakho</h3><ul><li>range(1, 6) me 6 nahi aata: 1 2 3 4 5.</li><li>break = loop khatam; continue = sirf ye round skip; pass = kuch nahi (placeholder).</li><li>Python me &#x27;elif&#x27; likhte hain, &#x27;else if&#x27; nahi; condition ke baad colon (:).</li><li>while me counter update karna zaroori, warna infinite loop.</li></ul><h3>Galti mat karna</h3><ul><li>continue aur pass ko same mat samajhna - continue agle round pe jump karta hai, pass bas aage badh jaata hai.</li><li>if ke baad colon (:) aur andar indentation bhoolna - SyntaxError / IndentationError.</li></ul><h3>Exam tip</h3><p class="tip">Program wale sawaal me: 2 line logic, phir code, phir sample output. break/continue/pass ka difference table + chhote example se likho.</p><h3>Khud check karo</h3><details><summary>for i in range(2, 10, 3): print(i) - kya print hoga?</summary><p>2, 5, 8 (alag lines me).</p></details><details><summary>break aur continue me kya farak hai?</summary><p>break poora loop khatam kar deta hai; continue sirf current round skip karke agle round pe jaata hai.</p></details><details><summary>pass statement kab use karte hain?</summary><p>Jab syntax ke liye statement chahiye par abhi koi code nahi likhna, jaise khaali function/if/class.</p></details><p class="muted"><a href="#top">&uarr; Upar</a></p></section>
+<section class="card" id="py3"><p class="muted">Unit 3</p><h2>U3: List, tuple, set, dict: create, access, update, delete, operations, built-in methods</h2><div class="simple"><p>Socho tumhare paas 4 tarah ke dabbe hain. Pehla ek line wali tray (list) - cheezein kram se, kabhi bhi badal sakti ho. Doosra seal pack dabba (tuple) - kram se, par seal hai, badal nahi sakte. Teesra ek jhola (set) - koi kram nahi, aur same cheez do baar nahi rehti. Chautha ek register (dict) - har naam (key) ke saamne uski value likhi hai.</p><p>1. LIST - [ ]<br>Create: marks = [70, 85, 60]. Access: marks[0] (pehla), marks[-1] (aakhri), slicing marks[0:2]. Update: marks[1] = 90. Delete: del marks[0], remove(value), pop(index), clear(). Methods: append(x) end me ek item, extend(list) kai items, insert(i, x) beech me, sort(), reverse(), index(x), count(x), copy(). Operations: + (jodna), * (repeat), in, len(), max(), min(), sum().</p><p>2. TUPLE - ( )<br>Create: days = (&#x27;Mon&#x27;, &#x27;Tue&#x27;). Ek item ka tuple: t = (5,) - comma zaroori, (5) sirf number hai. Access aur slicing list jaisi. Update/delete item NAHI kar sakte (immutable) - poora tuple &#x27;del t&#x27; se hata sakte ho. Sirf 2 methods: count() aur index(). Fast hai aur fixed data ke liye accha.</p><p>3. SET - { }<br>Create: s = {1, 2, 3} ya set(). Index se access nahi hota (unordered) - loop ya &#x27;in&#x27; se check karo. Methods: add(x), update([..]), remove(x) (item na ho to KeyError), discard(x) (error nahi deta), pop() (koi bhi item), clear(). Math operations: union | , intersection &amp; , difference - , symmetric difference ^.</p><p>4. DICTIONARY - {key: value}<br>Create: student = {&#x27;name&#x27;: &#x27;Riya&#x27;, &#x27;age&#x27;: 19}. Access: student[&#x27;name&#x27;] ya student.get(&#x27;name&#x27;) (get key na mile to None deta hai, error nahi). Update/Add: student[&#x27;age&#x27;] = 20 (key hai to update, nahi to naya add). update({...}). Delete: del student[&#x27;age&#x27;], pop(key), popitem() (aakhri pair), clear(). Methods: keys(), values(), items(), get(), update(), pop(), copy(). Keys unique aur immutable honi chahiye (string, number, tuple); values kuch bhi.</p><p>Python 3.7 se dict insertion order yaad rakhta hai. Set ka order fix nahi hota, isliye exam me set output likhte waqt sorted ya simple numbers ka example do.</p></div><h3>Examples</h3><ul><li>List: to-do list jisme kaam add/remove hote hain. Tuple: (latitude, longitude) ya hafte ke din.</li><li>Set: do classes ke common students = set1 &amp; set2 (intersection).</li><li>Dict: phone book {&#x27;Maa&#x27;: &#x27;98xxx&#x27;, &#x27;Papa&#x27;: &#x27;97xxx&#x27;} - naam se number dhoondo.</li></ul><h3>Code</h3><pre><code>marks = [70, 85, 60]
+marks.append(95)
+marks.insert(1, 50)
+marks[0] = 75
+print(&quot;List:&quot;, marks, &quot;slice:&quot;, marks[1:3])
+marks.remove(50)
+last = marks.pop()
+print(&quot;popped:&quot;, last, &quot;now:&quot;, marks)
+marks.sort()
+print(&quot;sorted:&quot;, marks, &quot;len:&quot;, len(marks), &quot;sum:&quot;, sum(marks), &quot;max:&quot;, max(marks))
+
+days = (&quot;Mon&quot;, &quot;Tue&quot;, &quot;Wed&quot;, &quot;Mon&quot;)
+print(&quot;Tuple:&quot;, days[1], days.count(&quot;Mon&quot;), days.index(&quot;Wed&quot;))
+one = (5,)
+print(type(one).__name__, type((5)).__name__)
+
+a = {1, 2, 3, 4}
+b = {3, 4, 5}
+a.add(10)
+a.discard(99)      # error nahi
+print(&quot;union:&quot;, sorted(a | b))
+print(&quot;intersection:&quot;, sorted(a &amp; b))
+print(&quot;difference:&quot;, sorted(a - b))
+
+student = {&quot;name&quot;: &quot;Riya&quot;, &quot;age&quot;: 19}
+student[&quot;age&quot;] = 20
+student[&quot;city&quot;] = &quot;Delhi&quot;
+print(student[&quot;name&quot;], student.get(&quot;phone&quot;))
+print(list(student.keys()))
+print(list(student.values()))
+del student[&quot;city&quot;]
+for k, v in student.items():
+    print(k, &quot;-&gt;&quot;, v)</code></pre><h3>Output</h3><pre><samp>List: [75, 50, 85, 60, 95] slice: [50, 85]
+popped: 95 now: [75, 85, 60]
+sorted: [60, 75, 85] len: 3 sum: 220 max: 85
+Tuple: Tue 2 2
+tuple int
+union: [1, 2, 3, 4, 5, 10]
+intersection: [3, 4]
+difference: [1, 2, 10]
+Riya None
+[&#x27;name&#x27;, &#x27;age&#x27;, &#x27;city&#x27;]
+[&#x27;Riya&#x27;, 20, &#x27;Delhi&#x27;]
+name -&gt; Riya
+age -&gt; 20</samp></pre><h3>Yaad rakho</h3><ul><li>List [ ] mutable, Tuple ( ) immutable, Set { } unordered + unique, Dict {k: v} keys unique.</li><li>Tuple ke sirf 2 methods: count() aur index(). Ek item tuple = (5,).</li><li>Set: remove() missing item pe KeyError, discard() chup rehta hai.</li><li>Dict: d[&#x27;x&#x27;] missing key pe KeyError, d.get(&#x27;x&#x27;) None deta hai.</li></ul><h3>Galti mat karna</h3><ul><li>append aur extend mix mat karna: [1].append([2,3]) -&gt; [1, [2, 3]], par extend -&gt; [1, 2, 3].</li><li>Set ya tuple me index se item badalne ki koshish (s[0] = 5) - error aata hai.</li></ul><h3>Exam tip</h3><p class="tip">Comparison table (list/tuple/set/dict: brackets, ordered, mutable, duplicates, indexing, example) + har ek ke 4-5 methods ek line example ke saath. Long answer me create-access-update-delete heading banao.</p><h3>Khud check karo</h3><details><summary>L = [1, 2]; L.append([3, 4]); print(len(L)) ka output?</summary><p>3, kyunki append poori list ko ek item ki tarah jodta hai.</p></details><details><summary>Set me remove() aur discard() me kya farak hai?</summary><p>Item na ho to remove() KeyError deta hai, discard() koi error nahi deta.</p></details><details><summary>d = {&#x27;a&#x27;: 1}; print(d.get(&#x27;b&#x27;)) kya dega?</summary><p>None (error nahi).</p></details><p class="muted"><a href="#top">&uarr; Upar</a></p></section>
+<section class="card" id="py4"><p class="muted">Unit 4</p><h2>U4: Functions (define, arguments, return, lambda), modules, packages (NumPy, Matplotlib)</h2><div class="simple"><p>Socho tumhari mummy roz chai banati hain. Har baar poori recipe sochne ki jagah ek &#x27;chai banane ka tareeka&#x27; yaad hai - paani, chai patti, doodh daalo. Function bhi yahi hai: code ka ek naam wala tukda jise baar-baar bula sakte ho.</p><p>Define: def keyword se. def greet(name): ... Call: greet(&quot;Riya&quot;). Function ke andar ka code tab chalta hai jab call karo.</p><p>Arguments (function ko di gayi values):<br>1. Positional (required): order se match hote hain - add(2, 3).<br>2. Keyword: naam se - add(b=3, a=2), order matter nahi karta.<br>3. Default: parameter ki default value - def greet(name, msg=&quot;Hello&quot;). Na do to default use hoga.<br>4. Variable length: *args (kitne bhi positional, tuple banta hai), **kwargs (kitne bhi keyword, dict banta hai).</p><p>return: function se result wapas bhejta hai aur function wahin ruk jaata hai. Ek se zyada values bhi return ho sakti hain (tuple ban ke). return na likho to function None deta hai.</p><p>Lambda: ek line ka bina naam wala (anonymous) function. lambda arguments: expression. square = lambda x: x * x. Isme sirf ek expression hota hai, return likhna nahi padta. Aksar map(), filter(), sorted() ke saath use hota hai.</p><p>Module: ek .py file jisme functions/variables hain. import math, phir math.sqrt(16). from math import pi. import math as m (alias). Built-in modules: math, random, datetime, os. Apna module bhi bana sakte ho: mymodule.py likho aur import mymodule.</p><p>Package: modules ka folder (bade project ke liye). Bahar ke packages pip se install hote hain: pip install numpy.<br>- NumPy: numbers aur arrays pe fast calculation. import numpy as np; a = np.array([1, 2, 3]); a * 2 -&gt; [2 4 6]. Matrix, mean, sum jaise kaam.<br>- Matplotlib: graph/chart banane ke liye. import matplotlib.pyplot as plt; plt.plot(x, y); plt.show(). Line, bar, pie chart bana sakte ho.</p></div><h3>Examples</h3><ul><li>Function: def area(l, b): return l * b ; area(4, 5) -&gt; 20.</li><li>Lambda + filter: list(filter(lambda x: x % 2 == 0, [1,2,3,4])) -&gt; [2, 4].</li><li>NumPy: np.array([10, 20, 30]).mean() -&gt; 20.0 ; Matplotlib: plt.bar([&#x27;A&#x27;,&#x27;B&#x27;], [5, 8]) se bar chart.</li></ul><h3>Code</h3><pre><code>import math
+from math import pi
+
+def add(a, b):
+    return a + b
+
+def greet(name, msg=&quot;Hello&quot;):
+    print(msg, name)
+
+def total(*args):
+    return sum(args)
+
+def info(**kwargs):
+    for k, v in kwargs.items():
+        print(k, &quot;=&quot;, v)
+
+def min_max(nums):
+    return min(nums), max(nums)
+
+def no_return():
+    x = 5
+
+print(add(2, 3), add(b=10, a=1))
+greet(&quot;Riya&quot;)
+greet(&quot;Aman&quot;, &quot;Good morning&quot;)
+print(total(1, 2, 3, 4))
+info(name=&quot;Riya&quot;, sem=5)
+lo, hi = min_max([4, 9, 1])
+print(lo, hi)
+print(no_return())
+
+square = lambda x: x * x
+print(square(6))
+print(list(map(lambda x: x * 2, [1, 2, 3])))
+print(list(filter(lambda x: x % 2 == 0, [1, 2, 3, 4, 5, 6])))
+
+print(math.sqrt(16), math.factorial(5), round(pi, 2))</code></pre><h3>Output</h3><pre><samp>5 11
+Hello Riya
+Good morning Aman
+10
+name = Riya
+sem = 5
+1 9
+None
+36
+[2, 4, 6]
+[2, 4, 6]
+4.0 120 3.14</samp></pre><h3>Yaad rakho</h3><ul><li>def naam(parameters): ... return value. return nahi to None.</li><li>Arguments 4 type: positional, keyword, default, variable length (*args tuple, **kwargs dict).</li><li>lambda = ek line, bina naam, sirf ek expression: lambda x: x * x.</li><li>Module = ek .py file; Package = modules ka folder. NumPy = arrays/maths, Matplotlib = graphs.</li></ul><h3>Galti mat karna</h3><ul><li>Default argument ke baad non-default mat rakhna: def f(a=1, b) SyntaxError hai; def f(b, a=1) sahi.</li><li>print aur return same nahi: print sirf dikhata hai, return value wapas deta hai jise use kar sakte ho.</li></ul><h3>Exam tip</h3><p class="tip">Function ka syntax + ek program (jaise factorial ya area) + output likho. Arguments ke 4 types ek-ek line example ke saath. NumPy/Matplotlib pe 3-4 points + 2 line code.</p><h3>Khud check karo</h3><details><summary>f = lambda a, b: a * b; print(f(3, 4)) ka output?</summary><p>12</p></details><details><summary>Jis function me return nahi hai, woh kya return karta hai?</summary><p>None</p></details><details><summary>*args aur **kwargs kis form me values milti hain?</summary><p>*args ko tuple milta hai, **kwargs ko dict.</p></details><p class="muted"><a href="#top">&uarr; Upar</a></p></section>
+<section class="card" id="py5a"><p class="muted">Unit 5</p><h2>U5: File handling: opening, reading, writing, modes, exceptions</h2><div class="simple"><p>Socho tumhari ek diary hai. Use padhne ke liye kholti ho, likhne ke liye kholti ho, aur kaam ke baad band kar deti ho. File handling bhi yahi hai: program ka data file me save karna, taaki program band hone ke baad bhi rahe.</p><p>Opening: f = open(&quot;notes.txt&quot;, &quot;mode&quot;). Kaam ke baad f.close(). Best tareeka: with open(&quot;notes.txt&quot;, &quot;r&quot;) as f: - block khatam hote hi file apne aap close ho jaati hai.</p><p>File modes:<br>- &quot;r&quot; read (default). File na ho to FileNotFoundError.<br>- &quot;w&quot; write. File nahi hai to banegi; hai to purana data MIT jayega (overwrite).<br>- &quot;a&quot; append. End me jodta hai, purana data safe; file na ho to banati hai.<br>- &quot;x&quot; exclusive create. Nayi file banata hai; file pehle se ho to FileExistsError.<br>- &quot;+&quot; read aur write dono (r+, w+, a+).<br>- &quot;b&quot; binary (images, audio): rb, wb. &quot;t&quot; text mode default hai.</p><p>Reading: read() poori file ek string me; read(5) pehle 5 characters; readline() ek line; readlines() saari lines ki list. Writing: write(string) (khud new line ke liye \n lagao), writelines(list).</p><p>Exceptions: program chalte waqt aane wali error (jaise 0 se divide, file na milna). Bina handle kiye program crash ho jaata hai. Handle karne ke liye:<br>- try: risky code<br>- except ErrorName: error aaye to ye chale<br>- else: error NA aaye to chale<br>- finally: HAMESHA chalta hai, error aaye ya na aaye (file close / cleanup ke liye).<br>raise se khud exception phenk sakte ho: raise ValueError(&quot;galat value&quot;).<br>Common exceptions: ZeroDivisionError, ValueError (int(&quot;abc&quot;)), TypeError (&quot;2&quot; + 2), IndexError, KeyError, NameError, FileNotFoundError.</p></div><h3>Examples</h3><ul><li>Attendance roz &#x27;a&#x27; mode me file me jodo - purani entries safe rahengi.</li><li>ATM: try me withdraw, except me &#x27;Balance kam hai&#x27;, finally me &#x27;Card nikaal lo&#x27; (hamesha).</li></ul><h3>Code</h3><pre><code>with open(&quot;notes.txt&quot;, &quot;w&quot;) as f:
+    f.write(&quot;Line 1: Python\n&quot;)
+    f.write(&quot;Line 2: File handling\n&quot;)
+
+with open(&quot;notes.txt&quot;, &quot;a&quot;) as f:
+    f.write(&quot;Line 3: appended\n&quot;)
+
+with open(&quot;notes.txt&quot;, &quot;r&quot;) as f:
+    print(f.read(), end=&quot;&quot;)
+
+with open(&quot;notes.txt&quot;) as f:
+    print(f.readline(), end=&quot;&quot;)
+    print(f.readlines())
+
+try:
+    open(&quot;notes.txt&quot;, &quot;x&quot;)
+except FileExistsError:
+    print(&quot;x mode: file pehle se hai&quot;)
+
+try:
+    open(&quot;nahi_hai.txt&quot;, &quot;r&quot;)
+except FileNotFoundError:
+    print(&quot;r mode: file nahi mili&quot;)
+
+for d in (2, 0):
+    try:
+        r = 10 / d
+    except ZeroDivisionError:
+        print(&quot;0 se divide nahi kar sakte&quot;)
+    else:
+        print(&quot;Result:&quot;, r)
+    finally:
+        print(&quot;finally hamesha chalta hai&quot;)
+
+try:
+    n = int(&quot;abc&quot;)
+except ValueError as e:
+    print(&quot;ValueError:&quot;, e)</code></pre><h3>Output</h3><pre><samp>Line 1: Python
+Line 2: File handling
+Line 3: appended
+Line 1: Python
+[&#x27;Line 2: File handling\n&#x27;, &#x27;Line 3: appended\n&#x27;]
+x mode: file pehle se hai
+r mode: file nahi mili
+Result: 5.0
+finally hamesha chalta hai
+0 se divide nahi kar sakte
+finally hamesha chalta hai
+ValueError: invalid literal for int() with base 10: &#x27;abc&#x27;</samp></pre><h3>Yaad rakho</h3><ul><li>Modes: r read, w overwrite, a append, x new only, + read+write, b binary.</li><li>w purana data mita deta hai; a end me jodta hai.</li><li>try -&gt; except (error pe) -&gt; else (no error) -&gt; finally (hamesha).</li><li>with open(...) as f: file apne aap close kar deta hai.</li></ul><h3>Galti mat karna</h3><ul><li>Data bachaana ho to &#x27;w&#x27; mode mat lagao - pura content mit jayega, &#x27;a&#x27; use karo.</li><li>write() khud new line nahi lagata - \n khud likho.</li></ul><h3>Exam tip</h3><p class="tip">File modes ki table (mode, kaam, file na ho to, file ho to) + try-except-else-finally ka syntax diagram aur ek chhota program (divide by zero) output ke saath.</p><h3>Khud check karo</h3><details><summary>File na ho to &#x27;r&#x27; aur &#x27;w&#x27; mode me kya hoga?</summary><p>&#x27;r&#x27; me FileNotFoundError; &#x27;w&#x27; nayi khaali file bana deta hai.</p></details><details><summary>finally block kab chalta hai?</summary><p>Hamesha - exception aaye ya na aaye.</p></details><details><summary>int(&#x27;abc&#x27;) kaunsa exception deta hai?</summary><p>ValueError</p></details><p class="muted"><a href="#top">&uarr; Upar</a></p></section>
+<section class="card" id="py5b"><p class="muted">Unit 5</p><h2>U5: OOP: class, object, constructor, inheritance, polymorphism, encapsulation, abstraction</h2><div class="simple"><p>Socho ek car company ke paas car ka ek design (blueprint) hai. Usi design se hazaaron cars banti hain - har car ka colour, number alag, par design ek. Design = class, har asli car = object. Isi soch ko OOP (Object Oriented Programming) kehte hain.</p><p>Class: blueprint/template, class keyword se banti hai. Isme attributes (data, jaise name, colour) aur methods (functions, jaise drive()) hote hain.<br>Object: class ka asli instance. c1 = Car(&quot;Red&quot;). Ek class se kai objects ban sakte hain.<br>self: method ka pehla parameter, current object ko point karta hai. self.name = us object ka name.</p><p>Constructor: __init__(self, ...) special method jo object bante hi apne aap chalta hai; attributes set karta hai. (Destructor __del__ object hatne pe chalta hai.)</p><p>Inheritance: ek class (child/derived) doosri class (parent/base) ke attributes aur methods le leti hai - code reuse. Syntax: class Dog(Animal):. super() se parent ka method/constructor bulate hain. Types:<br>1. Single: A -&gt; B<br>2. Multiple: A, B -&gt; C (ek child, do parents)<br>3. Multilevel: A -&gt; B -&gt; C (dada-papa-beta)<br>4. Hierarchical: A -&gt; B, A -&gt; C (ek parent, kai children)<br>5. Hybrid: upar walon ka mix.</p><p>Polymorphism: &#x27;ek naam, kai roop&#x27;. Jaise ek insaan ghar me beti, college me student. Python me:<br>- Method overriding: child class parent ke method ko apne tareeke se dobara likhti hai.<br>- Operator overloading: + numbers ko jodta hai, strings ko joint karta hai; __add__ jaise magic methods se apni class ke liye bhi.<br>- Same method naam alag classes me (duck typing).<br>Dhyan do: Python me Java jaisa true method overloading NAHI hota - same naam ka doosra method pehle wale ko replace kar deta hai. Iski jagah default arguments ya *args use karte hain.</p><p>Encapsulation: data aur methods ko ek class me band karna aur data ko seedha bahar se chhedne se bachana. Python me: public (name), protected _name (convention), private __name (name mangling - bahar se obj.__name seedha nahi milta). Private data ko getter/setter methods se access karte hain. Jaise ATM - balance seedha nahi badal sakte, sirf deposit/withdraw se.</p><p>Abstraction: sirf zaroori cheez dikhana, andar ki complexity chhupana. Car chalate ho par engine ka andar ka kaam nahi pata. Python me abc module: class Shape(ABC) aur @abstractmethod. Abstract class ka object nahi banta (TypeError); child class ko abstract method define karna padta hai.</p></div><h3>Examples</h3><ul><li>Class Student: attributes name, roll; method show(). s1 = Student(&#x27;Riya&#x27;, 1), s2 = Student(&#x27;Aman&#x27;, 2) - do objects.</li><li>Multilevel: Grandfather -&gt; Father -&gt; Son. Hierarchical: Vehicle -&gt; Car, Vehicle -&gt; Bike.</li><li>Encapsulation: Bank account ka __balance private, sirf deposit() / get_balance() se access.</li></ul><h3>Code</h3><pre><code>from abc import ABC, abstractmethod
+
+class Shape(ABC):                  # abstraction
+    @abstractmethod
+    def area(self):
+        pass
+
+class Rectangle(Shape):            # single inheritance
+    def __init__(self, l, b):      # constructor
+        self.l = l
+        self.b = b
+    def area(self):
+        return self.l * self.b
+
+class Square(Rectangle):           # multilevel: Shape -&gt; Rectangle -&gt; Square
+    def __init__(self, side):
+        super().__init__(side, side)
+
+class Circle(Shape):
+    def __init__(self, r):
+        self.r = r
+    def area(self):                # overriding
+        return round(3.14 * self.r * self.r, 2)
+
+for s in (Rectangle(4, 5), Square(3), Circle(1)):   # polymorphism
+    print(type(s).__name__, &quot;area =&quot;, s.area())
+
+try:
+    Shape()
+except TypeError:
+    print(&quot;Abstract class ka object nahi banta&quot;)
+
+class Account:                     # encapsulation
+    def __init__(self, balance):
+        self.__balance = balance   # private
+    def deposit(self, amt):
+        if amt &gt; 0:
+            self.__balance += amt
+    def get_balance(self):
+        return self.__balance
+
+acc = Account(1000)
+acc.deposit(500)
+print(&quot;Balance:&quot;, acc.get_balance())
+print(hasattr(acc, &quot;__balance&quot;))  # private seedha nahi milta
+
+class Calc:                        # no true method overloading
+    def add(self, a, b):
+        return a + b
+    def add(self, a, b, c=0):      # ye pehle wale ko replace karta hai
+        return a + b + c
+
+print(Calc().add(1, 2), Calc().add(1, 2, 3))
+print(issubclass(Square, Shape), isinstance(Square(2), Rectangle))</code></pre><h3>Output</h3><pre><samp>Rectangle area = 20
+Square area = 9
+Circle area = 3.14
+Abstract class ka object nahi banta
+Balance: 1500
+False
+3 6
+True True</samp></pre><h3>Yaad rakho</h3><ul><li>OOP ke 4 pillars: Encapsulation, Abstraction, Inheritance, Polymorphism (trick: &#x27;A PIE&#x27;).</li><li>Constructor = __init__(self), object bante hi apne aap chalta hai.</li><li>Inheritance 5 types: single, multiple, multilevel, hierarchical, hybrid.</li><li>Python me true method overloading nahi - last definition jeet-ti hai; overriding hota hai.</li></ul><h3>Galti mat karna</h3><ul><li>Method me self pehla parameter likhna mat bhoolna: def show(self):</li><li>Overloading aur overriding mix mat karna: overriding = child me parent ka method dobara likhna (same naam); overloading = same class me same naam, alag parameters (Python me directly support nahi).</li></ul><h3>Exam tip</h3><p class="tip">Har concept: definition + real-life example + 4-6 line code. Inheritance types ke chhote block diagrams (A -&gt; B) banao. Class vs object aur overloading vs overriding ki table do.</p><h3>Khud check karo</h3><details><summary>Constructor ka naam kya hota hai aur kab chalta hai?</summary><p>__init__ ; object create hote hi apne aap chalta hai.</p></details><details><summary>A -&gt; B -&gt; C kaunsa inheritance hai?</summary><p>Multilevel inheritance.</p></details><details><summary>Python me ek class me same naam ke do methods likhne pe kya hota hai?</summary><p>Baad wala method pehle wale ko replace kar deta hai (true method overloading nahi hota).</p></details><p class="muted"><a href="#top">&uarr; Upar</a></p></section>
+</main>
+<footer>Simple study notes. Doubt ho to textbook / teacher se confirm karo.</footer>
+</body>
+</html>
