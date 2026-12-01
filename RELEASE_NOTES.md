@@ -1,6 +1,6 @@
 # Release notes
 
-## v1.5.2 (pehla public release · beta)
+## v1.5.3 Lite (beta)
 
 > **Beta:** testing chal rahi hai; jo dikkat milegi uska fix agle update me. Koi dikkat mile to app me Settings → Help → "Problem batao" ya GitHub Issue. Fix aate hi app khud update batayega.
 
@@ -10,7 +10,7 @@
 - Install kaise karein (step by step): https://github.com/Cod4Nitish/lakshya-public/blob/main/INSTALL.md
 
 Is release me badla (1.5.3 Lite):
-- **Play Protect ab install nahi rokega:** call log, Accessibility aur Notification access wale optional modules hata diye. Inhi ki wajah se Google Play Protect kuch phones pe install rok raha tha.
+- **Play Protect ki rukawat ki wajah hatayi:** call log, Accessibility aur Notification access wale optional modules hata diye. Inhi ki wajah se Google Play Protect kuch phones pe install rok raha tha.
 - Iska asar: reels / feed ka alag time ab nahi dikhega (Instagram / YouTube ka kul screen time pehle jaisa milta rahega); gaana / call chal raha hai wali pehchaan ab sirf phone ki audio mode se; calls ka time (Baat-cheet) module nahi.
 - 1.5.2 ke AI fixes bhi isme hain (naye default models, saaf error message).
 - 1.5.2 ke upar install karo: aapka data bacha rahega.
