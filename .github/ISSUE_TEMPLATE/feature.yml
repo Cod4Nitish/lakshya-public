@@ -1,0 +1,17 @@
+name: Idea / naya feature
+description: App me kya aur hona chahiye
+labels: [idea]
+body:
+  - type: markdown
+    attributes:
+      value: "**Dhyan do: Issues public hain.** Naam, phone number ya personal baatein mat daalo."
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea kya hai?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Isse kya fayda hoga?

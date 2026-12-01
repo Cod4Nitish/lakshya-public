@@ -1,0 +1,43 @@
+name: Problem / bug
+description: App me kuch galat ho raha hai
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Dhyan do: Issues public hain.** Apna naam, phone number, email ya personal screenshot mat daalo.
+        Privacy ya security ki baat ho to yahan mat likho, [privately report karo](https://github.com/Cod4Nitish/lakshya-public/security/advisories/new).
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Settings → Help me likha hota hai (jaise 1.5.2)
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone model + Android version
+      placeholder: jaise realme C25Y, Android 11
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Kya hua?
+      description: Kya hona chahiye tha, aur kya hua
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Kaise dobara ho sakta hai? (steps)
+      placeholder: |
+        1. App kholo
+        2. ...
+  - type: textarea
+    id: log
+    attributes:
+      label: Report text (optional)
+      description: App me Settings → Help → "Problem batao" ka text. Pehle khud padh lo, personal kuch ho to hata do.
+      render: text

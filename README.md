@@ -30,7 +30,7 @@ Website: https://cod4nitish.github.io/lakshya-public/
 ## Privacy (saar)
 
 - Data phone pe hi. Koi account nahi, koi Lakshya server nahi, koi analytics / ads / tracker nahi.
-- Internet sirf: aapka AI provider (aapki key + consent, sirf summary numbers), Connections jo aap jodo, aur update check (GitHub).
+- Internet sirf 4 kaam: aapka AI provider (aapki key + consent, sirf summary numbers / chuna hua text), update check (GitHub), signed content update (is website se, sirf download), aur Connections jo aap jodo.
 - Keys / token Android Keystore me encrypted.
 - Export (JSON / CSV / HTML report) aur "Saara data delete karo" kabhi bhi.
 
