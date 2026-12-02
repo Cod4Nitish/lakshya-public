@@ -1,5 +1,23 @@
 # Release notes
 
+## v1.6.1 (beta)
+
+- Date: 3 December 2026
+- APK: `LakshyaPublic.apk` · size: 4.0 MB (3,960,479 bytes) · Android 8.0 ya naya
+- SHA-256: `3120696b59ea54d3dde6544ec753e19f61945efe0ef3b16d5f8ca409781b22d1`
+- Install kaise karein (step by step): https://github.com/Cod4Nitish/lakshya-public/blob/main/INSTALL.md
+
+Is release me badla (1.6.1):
+- **Back dabane pe jagah wahi rahegi:** niche ka section khol ke wapas aao to list upar nahi bhaagti (Padhai, Settings, Madad, sab jagah).
+- **Code wale users ke liye premium look:** saaf cards, ek hi mascot, har world me padhne layak text.
+- **Exam kit:** paper wale din ka card (checklist, 15 min last revision), beech ke din ka plan, BTE syllabus ke topics. Paper khatam hote hi card hat jaata hai aur agla paper dikhta hai.
+- **Date sheet code se apne aap update:** naye ya badle hue papers khud aa jaate hain; aapke apne daale papers kabhi nahi hatte.
+- **Exam ke baad:** aakhri paper ke baad exam kit khud hat jaata hai; chhuttiyon ka halka mode (padhai ka pressure nahi) aur break kit.
+- **Updates:** ab mobile data pe kisi bhi size ka update aata hai; update hone pe notification me time aur "kya naya" dikhta hai.
+- **Focus lock:** ab social apps khulte hi sahi se block hote hain (pehle kabhi-kabhi app badalna miss ho jaata tha; Travel mode me bhi).
+- **Theek kiya:** Aaj ke upar wale cards ab jaldi aur pakke aate hain; exam ke baad paani card me galat number dikhta tha; Padho chat kabhi-kabhi band ho jaata tha; Grow cards me "Band karo" pe padhai ka time save nahi hota tha; steps counter se app band ho sakta tha.
+- Aapka data sirf aapke phone pe; update me kuch nahi jaata. 1.6.0 ke upar install karo: data bacha rahega.
+
 ## v1.6.0 (beta)
 
 - Date: 2 December 2026
