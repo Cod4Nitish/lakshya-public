@@ -1,17 +1,26 @@
 # Lakshya Public: Track · Seekho · Badho
 
+[![Release](https://img.shields.io/github/v/release/Cod4Nitish/lakshya-public?include_prereleases&label=release)](https://github.com/Cod4Nitish/lakshya-public/releases/latest)
+![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
+[![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)](LICENSE)
+[![Website](https://img.shields.io/badge/website-live-0A66C2)](https://cod4nitish.github.io/lakshya-public/)
+
 Lakshya Public ek free Android app hai: screen time, kadam (steps), paani-khana, padhai, exam mode aur aapke goals, sab ek jagah. **Saara data sirf aapke phone pe rehta hai.**
 
+*A free Android app for screen time, steps, water and food, study, exam prep and goals. All data stays on your phone.*
+
 Website: https://cod4nitish.github.io/lakshya-public/
+
+<!-- TODO: add app screenshots here once the placeholder WebPs in assets/screens/ are replaced with real captures (see assets/screens/README.md). -->
 
 ## Download
 
 **[LakshyaPublic.apk download karo](https://github.com/Cod4Nitish/lakshya-public/releases/latest/download/LakshyaPublic.apk)** (latest version)
 
-- Android 8.0 ya naya, size ~3.3 MB
-- Purane versions: [Releases](https://github.com/Cod4Nitish/lakshya-public/releases)
+- Android 8.0 ya naya, size ~3.8 MB (v1.6.0)
+- Purane versions: [Releases](https://github.com/Cod4Nitish/lakshya-public/releases) · kya badla: [RELEASE_NOTES.md](RELEASE_NOTES.md)
 - Install kaise karein (Hinglish, step by step): [INSTALL.md](INSTALL.md)
-- Update: 1.5.4 se app khud update hota hai (default sirf Wi-Fi pe, Settings → Updates se band kar sakte ho). 1.5.3 se 1.5.4 ek baar haath se: naya APK purane ke upar install karo, data bacha rahega.
+- Update: 1.5.4 se app khud update hota hai (Settings → Updates se band kar sakte ho); 1.6.0 se mobile data pe bhi (15 MB tak), focus session ke beech kabhi nahi. 1.5.3 se 1.5.4 ek baar haath se: naya APK purane ke upar install karo, data bacha rahega.
 
 ## Kya karta hai
 
@@ -42,6 +51,19 @@ Poori policy: [PRIVACY.md](PRIVACY.md) · [privacy page](https://cod4nitish.gith
 
 - App me: **Settings → Help → Problem batao** (report pehle aap dekhte ho, phir khud share karte ho)
 - Ya [GitHub Issue kholo](https://github.com/Cod4Nitish/lakshya-public/issues). Issues **public** hain: naam, phone number ya personal screenshot mat daalo.
+- Security issue: [SECURITY.md](SECURITY.md)
+
+## Is repo me kya hai
+
+App ka source code yahan nahi hai. Ye repo website aur release channel hai:
+
+| Path | Kaam |
+|---|---|
+| `index.html`, `privacy.html`, `padho/` | Website (GitHub Pages) |
+| `release.json` | Latest version, size, SHA-256 aur signer: app isi se update check karta hai |
+| `content/` | Signed content pack (`pack.json` + `pack.sig`): syllabus, tips, goal templates |
+| `assets/` | Icons, site CSS, screenshots |
+| `INSTALL.md`, `PRIVACY.md`, `RELEASE_NOTES.md` | Install guide, privacy policy, release notes |
 
 ## License
 
