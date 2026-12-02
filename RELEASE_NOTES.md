@@ -1,5 +1,23 @@
 # Release notes
 
+## v1.6.0 (beta)
+
+- Date: 2 December 2026
+- APK: `LakshyaPublic.apk` · size: 3.8 MB (3,840,515 bytes) · Android 8.0 ya naya
+- SHA-256: `d925cf9a61686cc7ffcc060ac270ed9972449bd0e6618ef1960b64ffa4fa4bd7`
+- Install kaise karein (step by step): https://github.com/Cod4Nitish/lakshya-public/blob/main/INSTALL.md
+
+Is release me badla (1.6.0):
+- **Naya design:** saaf, kam text wala UI; Aaj pe ek "Abhi zaroori" card, summary tiles aur kadam card.
+- **Padhai:** exam date sheet (Hinglish dates), agla paper, Dobara padho (revision), Taiyaari, chhota session, doubt diary, practice + mock, Padho notebook.
+- **Health + Madad:** Madad card Health ke upar; helplines (112, 181, 1930, 14416), blackmail / account security / UPI help; aaj ki exercise.
+- **Search:** poore app me khojo (Hinglish shabd bhi chalte hain).
+- **Settings:** 7 tiles, har ek pe abhi ka status.
+- **Free AI + Lakshya code:** code daalo to extra cheezein khulti hain.
+- **Updates ab mobile data pe bhi** (15 MB tak); focus session ke beech kabhi nahi.
+- **Permissions ek hi jagah:** "Sab chalu karo (1 baar)". Android 11 pe beech me app band hone wali dikkat theek ki; "Install unknown apps" ab sirf update aane pe poocha jaata hai.
+- Aapka data sirf aapke phone pe; update me kuch nahi jaata. 1.5.4 ke upar install karo: data bacha rahega.
+
 ## v1.5.4 (beta)
 
 > **Beta:** testing chal rahi hai; jo dikkat milegi uska fix agle update me. Koi dikkat mile to app me Settings → Help → "Problem batao" ya GitHub Issue.
