@@ -1,5 +1,22 @@
 # Release notes
 
+## v1.6.2 (beta)
+
+- Date: 3 December 2026
+- APK: `LakshyaPublic.apk` · size: 4.3 MB (4,286,842 bytes) · Android 8.0 ya naya
+- SHA-256: `30bf6ce1e3fa4daafb30774db621ce55bbef68c2e21e15c912a05fd2bfe13aa1`
+- Install kaise karein (step by step): https://github.com/Cod4Nitish/lakshya-public/blob/main/INSTALL.md
+
+Is release me badla (1.6.2):
+- **Notebook jaisa timetable:** Exam aur Study ke upar ek hi card (Date | Din | Time | Paper); ho chuke papers kate hue dikhte hain.
+- **Aaj ke AI cards (code users):** "Aaj ye karo" aur "Ye mat karo / improve karo", aapke apne data se; net na ho to offline lines.
+- **Padhai videos:** har subject ki YouTube playlist aur topic-wise videos.
+- **Code users ke liye naye sections:** Mere scores, Aaj ka timetable, Mann corner (mood, chhota journal, 60 sec calm), Kharcha diary, Mere baare me.
+- **Date sheet paste behtar:** "2 PM", "10am", "10 baje", "10 AM to 1 PM" sab samajh aata hai; WhatsApp se copy kiya code bhi chalta hai.
+- **Privacy:** mood aur tracker notifications lock screen pe nahi dikhte; cycle ki details Settings me nahi likhi jaatin.
+- **Theek kiya:** reminder sounds wapas aaye (1.6.1 me band the); "2 sawaal" sheet ke Haan/Nahi ab screen pe dikhte hain; paper ke baad exam card agle paper pe chala jaata hai; Free AI "Dobara dekho" sach me dobara check karta hai; Data Saver on ho to update Wi-Fi ka wait karta hai.
+- Aapka data sirf aapke phone pe; update me kuch nahi jaata. 1.6.1 ke upar install karo: data bacha rahega.
+
 ## v1.6.1 (beta)
 
 - Date: 3 December 2026
