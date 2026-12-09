@@ -1,5 +1,20 @@
 # Release notes
 
+## v1.6.3 (beta)
+
+- Date: 9 December 2026
+- APK: `LakshyaPublic.apk` · size: 4.3 MB (4,286,842 bytes) · Android 8.0 ya naya
+- SHA-256: `cef5fe41dee991d91bbf6c1115434c7afb70e94e4c93f14ed7a3fd3464a9cab4`
+- Install kaise karein (step by step): https://github.com/Cod4Nitish/lakshya-public/blob/main/INSTALL.md
+
+Is release me badla (1.6.3):
+- **WhatsApp ab 2 ghante:** exam-mode "sakht" me WhatsApp ka roz ka limit 30 min se 2 ghante ho gaya (baat-cheet bhi kaam hai). Instagram / YouTube / baaki social 30 min hi rahenge.
+- **Purana 30 min limit apne aap 2 ghante:** agar WhatsApp pe 2 ghante se kam ka limit laga tha to ek baar 2 ghante kar diya; uske baad aap jo set karo wahi chalega (app ke page se).
+- **WhatsApp chat = doomscroll nahi:** lambi WhatsApp baat pe ab "doomscroll" alert nahi aata (Insta / YouTube scroll pe hi aata hai). Screen-time hisaab me WhatsApp pehle jaisa ginta hai.
+- **Mindful open:** WhatsApp seedha khulta hai, "phir bhi kholna hai?" wala 5 sec ka gate nahi.
+- Focus timer chalte waqt "Focus me social apps roko" on ho to WhatsApp pehle jaisa block rahega (padhai ka time aapne khud chuna hai). Chahiye to WhatsApp ke app page pe "Focus me hamesha allow" on karo.
+- Aapka data sirf aapke phone pe; update me kuch nahi jaata. 1.6.2 ke upar install karo: data bacha rahega.
+
 ## v1.6.2 (beta)
 
 - Date: 3 December 2026

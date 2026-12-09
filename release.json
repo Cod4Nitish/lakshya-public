@@ -1,12 +1,12 @@
 {
-  "version": "1.6.2",
-  "tag": "v1.6.2",
-  "version_code": 12,
-  "date": "2026-12-03",
+  "version": "1.6.3",
+  "tag": "v1.6.3",
+  "version_code": 13,
+  "date": "2026-12-09",
   "size_bytes": 4286842,
   "size_label": "~4.3 MB",
   "min_android": "8",
-  "sha256": "30bf6ce1e3fa4daafb30774db621ce55bbef68c2e21e15c912a05fd2bfe13aa1",
+  "sha256": "cef5fe41dee991d91bbf6c1115434c7afb70e94e4c93f14ed7a3fd3464a9cab4",
   "apk_asset": "LakshyaPublic.apk",
   "package": "app.lakshya.pub",
   "signer_sha256": "61436e33e3f68a6ce116cce0fd62b92efc556dff093768abbcfae74bed4bc762"
